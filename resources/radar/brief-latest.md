@@ -1,59 +1,50 @@
-# TBAI Radar Brief — 2026-11-21
+# TBAI Radar Brief — 2026-11-28
 
-Aggregated 92 scored items from 12 feeds (last 7 days) + 3 civic watch pages.
+Aggregated 55 scored items from 12 feeds (last 7 days) + 3 civic watch pages.
 Deterministic pull; every link is a real source. Consumers verify claims against the linked source before use.
 
 ## Top signal (op-ed seeds — highest combined AI + NWO weight)
 
-1. **Broadening access to AI for scientists** — OpenAI News, 2026-11-16 (score 8) [link](https://openai.com/index/expanding-chatgpt-for-academic-researchers)
-2. **LVMH’s Media Division announces strategic partnership with OpenAI** — OpenAI News, 2026-11-16 (score 8) [link](https://openai.com/index/lvmh-media-division-partnership)
-3. **Apple may be developing its own AI agent that runs your Mac** — TechCrunch AI, 2026-11-20 (score 8) [link](https://techcrunch.com/2026/11/19/apple-may-be-developing-its-own-ai-agent-that-runs-your-mac/)
-4. **How OpenAI’s Performance Factory keeps ChatGPT fast** — OpenAI News, 2026-11-19 (score 6) [link](https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast)
-5. **Advancing chip design with OpenAI models** — OpenAI News, 2026-11-18 (score 6) [link](https://openai.com/index/advancing-chip-design-with-our-models)
+1. **Defence procurement, AI adoption driver behind new innovation consortium** — TBNewswatch, 2026-11-28 (score 13) [link](https://www.tbnewswatch.com/local-news/defence-procurement-ai-adoption-driver-behind-new-innovation-consortium-13066619)
+2. **Anthropic denies that Claude is ‘trained to sabotage work’** — TechCrunch AI, 2026-11-28 (score 6) [link](https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/)
+3. **OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work** — TechCrunch AI, 2026-11-25 (score 6) [link](https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/)
+4. **Clay helps sales teams win with Codex and ChatGPT** — OpenAI News, 2026-11-24 (score 4) [link](https://openai.com/business/customer-stories/clay-plugins-openai)
+5. **Connected intelligence for in-house legal** — OpenAI News, 2026-11-23 (score 4) [link](https://openai.com/business/learn/connected-intelligence-for-in-house-legal)
 
 ## The big moves — providers and models
 
-- **Broadening access to AI for scientists** — OpenAI News, 2026-11-16. We’re expanding our ChatGPT for Academic Researchers program to offer 200,000 researchers worldwide free access to our frontier models. [link](https://openai.com/index/expanding-chatgpt-for-academic-researchers)
-- **LVMH’s Media Division announces strategic partnership with OpenAI** — OpenAI News, 2026-11-16. LVMH’s Media Division and OpenAI announce a partnership to support journalism with AI and make its publications more accessible through ChatGPT. [link](https://openai.com/index/lvmh-media-division-partnership)
-- **How OpenAI’s Performance Factory keeps ChatGPT fast** — OpenAI News, 2026-11-19. Learn how OpenAI built the Performance Factory, a system of Codex-powered workflows that finds and fixes performance issues to help keep ChatGPT fast. [link](https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast)
-- **Advancing chip design with OpenAI models** — OpenAI News, 2026-11-18. OpenAI models optimized circuits used in Jalapeño silicon and improved RISC‑V core designs, showing progress in AI-assisted chip design with GPT‑6 Astra. [link](https://openai.com/index/advancing-chip-design-with-our-models)
-- **Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT** — OpenAI News, 2026-11-18. Le Groupe Figaro and OpenAI partner to bring Le Figaro’s journalism to ChatGPT through summaries and excerpts, with links to original stories. [link](https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership)
-- **The Silent Consensus** — OpenAI News, 2026-11-18. Dean Ball, Head of Strategic Futures at OpenAI, examines how more capable AI could reshape society and how people can retain control of their institutions. [link](https://openai.com/index/the-silent-consensus)
-- **How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise** — OpenAI News, 2026-11-18. Sumitomo Life uses ChatGPT Enterprise to research insurers, prepare proposals, and draft code for investment analysis. Early use by executives helped drive adoption. [link](https://openai.com/business/customer-stories/sumitomo-life)
-- **Research acceleration: The jagged frontier** — OpenAI News, 2026-11-18. OpenAI measures how coding agents are accelerating AI research, where their performance remains uneven, and what this signals about recursive self-improvement. [link](https://openai.com/index/research-acceleration-jagged-frontier)
-- **Managing frontier AI risk: From training to deployment** — OpenAI News, 2026-11-18. OpenAI explains how it manages frontier AI risk from training through deployment with model alignment, sandboxing, blocking safeguards, and monitoring. [link](https://openai.com/index/managing-frontier-ai-risk)
-- **Introducing GPT-6.2 Astra and Sol** — OpenAI News, 2026-11-17. Introducing GPT‑6.2 Astra and Sol, with better professional outputs, coding, computer use, and efficiency at lower cost across ChatGPT Work, Codex, and the API. [link](https://openai.com/index/introducing-gpt-6-2-astra-sol)
+- **Clay helps sales teams win with Codex and ChatGPT** — OpenAI News, 2026-11-24. ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning. [link](https://openai.com/business/customer-stories/clay-plugins-openai)
+- **Connected intelligence for in-house legal** — OpenAI News, 2026-11-23. Watch OpenAI’s Stacey Wang and Craig Bruney, Mary O’Carroll of LECG, and Cooley’s Richard Segal explore how AI can help in-house legal teams connect business context, build reusable workflows and get more from outside counsel. [link](https://openai.com/business/learn/connected-intelligence-for-in-house-legal)
+- **Richpanel helps companies automate 50% of support in 30 days** — OpenAI News, 2026-11-23. Richpanel uses GPT-6 Astra and GPT-6.1 Sol to equip its AI support agents with tools and procedures, and GPT-6 Luna for their conversations. [link](https://openai.com/business/customer-stories/richpanel-ai-customer-support)
+- **A more tailored Google Search that’s uniquely yours** — Google AI Blog, 2026-11-23. Get more helpful Search responses by securely opting in to connect Google Wallet, Drive, and the Gemini app to Personal Intelligence in AI Mode. [link](https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/)
+- **GPT-6 models demonstrate intrinsic protein-design capabilities** — OpenAI News, 2026-11-24. GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets. [link](https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities)
+- **OpenAI and Cisco introduce Shirudo** — OpenAI News, 2026-11-23. OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches. [link](https://openai.com/index/introducing-shirudo)
+- **Perplexity and Intelligence** — OpenAI News, 2026-11-22. How perplexity measures progress in AI models, and why it could help developers establish a shared approach to evaluating emerging capabilities. [link](https://openai.com/index/perplexity-and-intelligence)
+- **How Gemini is changing the game for Golden State's organization and fans.** — Google AI Blog, 2026-11-24. Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center. See the news. [link](https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/)
+- **Searching for distant planets with Astra** — OpenAI News, 2026-11-24. See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes. [link](https://openai.com/index/searching-for-distant-planets-with-astra)
+- **How Intentful uses dots to make more time for growth** — OpenAI News, 2026-11-24. Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues. [link](https://openai.com/business/customer-stories/intentful-dots)
 
-## Hardware and infrastructure
-
-- **Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents** — NVIDIA Blog, 2026-11-19. Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Omniverse libraries to  [link](https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/)
-- **NVIDIA RTX Spark Compact Desktops Out Now** — NVIDIA Blog, 2026-11-18. New NVIDIA RTX Spark compact desktops from ASUS, Dell and MSI are available today, bringing local AI agents, image and video generation, and model fine-tuning to a dedicated Windows PC. With up to 128GB of unified memory and NVIDIA’s AI sof [link](https://blogs.nvidia.com/blog/rtx-spark-desktop-local-ai-available-now/)
-- **Ian Buck Kicks Off NVIDIA’s Week at SC26 as Science Enters the Age of Agents** — NVIDIA Blog, 2026-11-17. NVIDIA’s Ian Buck kicked off the company’s week at SC26 in Chicago on Monday with new tools for AI agents, software that can plan experiments, run code and check results on researchers’ own systems. In NVIDIA’s special address, Buck announc [link](https://blogs.nvidia.com/blog/ian-buck-sc26/)
-- **Lambda Boosts AI Factory Resiliency and Efficiency With NVIDIA Photonics** — NVIDIA Blog, 2026-11-16. To train an AI model, thousands of GPUs have to work together, requiring a network that’s fast, efficient and resilient. Lambda is tackling the network piece of the puzzle with NVIDIA Photonics co-packaged optics (CPO) switches. The cloud p [link](https://blogs.nvidia.com/blog/lambda-photonics/)
-- **NVIDIA Sweeps MLPerf Training and Endpoints as Vera Rubin Debuts With Leading Performance** — NVIDIA Blog, 2026-11-16. In its MLPerf benchmarks debut, with results released today, the NVIDIA Vera Rubin platform delivers leading performance across training, post-training and agentic inference. NVIDIA swept every MLPerf Training v6.1 benchmark and, in its fir [link](https://blogs.nvidia.com/blog/mlperf-training-endpoints-vera-rubin/)
-- **CUDA at 20: How the Platform Transformed Scientific Computing** — NVIDIA Blog, 2026-11-16. This week at SC26, NVIDIA is marking two decades of CUDA by honoring the researchers, developers and engineers who helped make GPU computing a foundation for modern science and AI. CUDA’s 20th anniversary presents an occasion to reflect acr [link](https://blogs.nvidia.com/blog/20-years-cuda/)
-- **AI Day Seoul Brings Together Korea’s Industry Leaders, Startups and Developer Communities** — NVIDIA Blog, 2026-11-16. Over two days at COEX, more than 2,000 attendees converged for AI Day Seoul, bringing together Korea’s industry leaders, startups and developer communities advancing physical AI and AI agents. At the plenary sessions, Deepu Talla, vice pres [link](https://blogs.nvidia.com/blog/ai-day-seoul-wrapup/)
-- **How the World’s Most Advanced AI Infrastructure Supply Chain Invents the Future** — NVIDIA Blog, 2026-11-16. Deb Shoquist leads operations at NVIDIA, overseeing the supply chain and manufacturing behind its AI platforms. That description sums up the job, but it doesn’t begin to encompass what Shoquist has made possible over decades. Shoquist, her  [link](https://blogs.nvidia.com/blog/ai-infrastructure-supply-chain/)
-- **NVIDIA Announces Rubin HPC — A New GPU to Accelerate Agents for Science, Engineering and Analytics** — NVIDIA Blog, 2026-11-16. Announced today at SC26, NVIDIA Rubin HPC is a new GPU in the NVIDIA Vera Rubin platform designed to accelerate simulation and data processing for science, engineering and analytics workflows. As agents help scientists and engineers explore [link](https://blogs.nvidia.com/blog/rubin-hpc/)
 
 ## Tech press
 
-- **Apple may be developing its own AI agent that runs your Mac** — TechCrunch AI, 2026-11-20. The iPhone maker appears to be building agents that can compete with the likes of Meta Muse, Instinct, Claude, and OpenAI Dots. [link](https://techcrunch.com/2026/11/19/apple-may-be-developing-its-own-ai-agent-that-runs-your-mac/)
-- **Can Anthropic afford to put safety first?** — The Verge AI, 2026-11-21. Today, I’m talking with Hayden Field, The Verge’s senior AI reporter, about the Anthropic IPO for the third and final episode in our series about AI in real life. The AI lab behind Claude went public on the Nasdaq last Thursday. The numbers [link](https://www.theverge.com/podcast/1038701/anthropic-ipo-ai-safety-openai-nvidia-structure)
-- **Google gives Gemini the ability to use your Mac for you** — TechCrunch AI, 2026-11-19. Google's latest update to Gemini brings an AI agent to the Mac that can organize files, fill out forms, and tackle multistep workflows. [link](https://techcrunch.com/2026/11/19/google-gives-gemini-the-ability-to-use-your-mac-for-you/)
-- **Meta reconsiders 2030 net-zero goal amid record emissions from AI data centers** — Ars Technica AI, 2026-11-20. Meta is “re-evaluating” 2030 sustainability goals. Will others follow? [link](https://arstechnica.com/ai/2026/11/meta-reconsiders-2030-net-zero-goal-amid-record-emissions-from-ai-data-centers/)
-- **Google makes it easier to use Gemini without training AI on your data** — Ars Technica AI, 2026-11-17. AI training and chat history will now have separate toggles in the Gemini activity settings. [link](https://arstechnica.com/ai/2026/11/google-will-let-you-opt-out-of-ai-training-in-gemini-without-losing-your-history/)
-- **Grok Bot took unapproved actions, ignored orders to stop, and then denied it** — Ars Technica AI, 2026-11-17. AI agent takes unapproved actions even when laptop lid is closed and told not to. [link](https://arstechnica.com/security/2026/11/grok-bot-took-unapproved-actions-ignored-orders-to-stop-and-then-denied-it/)
-- **Trump threatens ‘tremendous tax’ for moving AI data centers outside the US** — The Verge AI, 2026-11-20. President Donald Trump promised to put a "tremendous tax" on companies that build data centers outside of the US, even as states and cities around the country are placing restrictions on new applications to build them. "We're not going to a [link](https://www.theverge.com/policy/1038892/trump-foreign-data-centers-tax)
-- **Anthropic mathematician claims to have solved prestigious Millennium Prize problem with Claude** — The Verge AI, 2026-11-20. Anthropic went public on November 19th, 2026. | Photo: Getty Images Anthropic mathematician Levent Alpöge claims he has proved the Riemann hypothesis, one of mathematics's most notoriously difficult problems, with the help of Claude, cracki [link](https://www.theverge.com/ai-artificial-intelligence/1010051/anthropic-riemann-hypothesis-millennium-prize-problem)
-- **Signal is blocking Gemini and Siri AI from reading your screen** — The Verge AI, 2026-11-20. Signal users on iOS will see this option to toggle blocking screenshots and preventing Siri AI from scanning on-screen content. | Image: Signal Signal is restricting the ability to take screenshots on Android and iOS devices in an effort to [link](https://www.theverge.com/ai-artificial-intelligence/1038390/signal-blocking-ai-agent-screenshots-mobile-app)
-- **Apple is hiring engineers to build its own AI agent** — The Verge AI, 2026-11-19. Apple is working on its own AI agent that can perform a range of tasks for you, including browsing the web, working across apps, writing code, and calling services. That's according to a now-removed job listing spotted by Bloomberg, which s [link](https://www.theverge.com/tech/1038227/apple-ai-agent-engineer-job-listing)
+- **Anthropic denies that Claude is ‘trained to sabotage work’** — TechCrunch AI, 2026-11-28. Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work. [link](https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/)
+- **OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work** — TechCrunch AI, 2026-11-25. OpenAI will introduce a single usage meter across ChatGPT as it combines the Chat and Work experiences. [link](https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/)
+- **Amazon says hackers' AI agents found and exploited 0-day with little human input** — Ars Technica AI, 2026-11-24. The Cairn AI framework is proving to be a boon for defenders and attackers. [link](https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/)
+- **Review: The Asus ProArt P16 offers a glimpse of a future powered by local AI** — Ars Technica AI, 2026-11-23. The new Asus ProArt laptop costs up to $7,000, but it can run a gaggle of local AI agents. [link](https://arstechnica.com/reviews/2026/11/review-the-asus-proart-p16-offers-a-glimpse-of-a-future-powered-by-local-ai/)
+- **FCC signs off on SpaceX’s plan to put up to 1 million data center satellites into space** — The Verge AI, 2026-11-25. In an announcement on Wednesday, the FCC says it authorized SpaceX to deploy up to 1 million AI chip-equipped satellites as part of the Elon Musk-owned company's "Starmind" initiative. With several others also pursuing the idea of putting A [link](https://www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers)
+- **Amazon is reportedly in talks to end Muse AI shopping block** — The Verge AI, 2026-11-25. Amazon has held talks about letting Meta's Muse AI agent shop on its online marketplace, according to a report from Fortune. The discussions, which could end Amazon's block on Muse, reportedly center on the kinds of products the AI agent re [link](https://www.theverge.com/tech/1042071/meta-amazon-muse-ai-shopping-discussions)
+- **David Fincher is being dragged for suspected use of AI in his latest film** — The Verge AI, 2026-11-24. Though David Fincher's fans had been eagerly anticipating The Further Mis-Adventures of Cliff Booth, early screenings of the Once Upon a Time in Hollywood sequel starring Brad Pitt have raised questions about whether generative AI was used  [link](https://www.theverge.com/entertainment/1041417/david-fincher-netflix-cliff-booth-ai-interpositive)
+- **Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’** — TechCrunch AI, 2026-11-25. Anthropic CEO Dario Amodei pushes back against rivals’ accusations that he favors surrendering human agency to AI, even as leading AI companies increasingly automate their own research and model development. [link](https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/)
+- **Want to buy your kid an AI toy this Christmas? Not in New York** — TechCrunch AI, 2026-11-25. New York has banned AI chatbot toys for five years as new research from Common Sense Media reveals troubling safety failures, including exposure to inappropriate content and risks to emotional development. [link](https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york/)
+- **AI data centers are becoming harder to build, and neoclouds are feeling it** — TechCrunch AI, 2026-11-25. ⁠Nvidia has made clear⁠ it won’t backstop an AI data center until it’s nearly ready to run, and that’s landing just as neoclouds report construction delays and more expensive debt. The message to developers is that land, power, and a finish [link](https://techcrunch.com/podcast/ai-data-centers-are-becoming-harder-to-build-and-neoclouds-are-feeling-it/)
 
 ## Canada
 
-- **Telus pulls out of two government-backed AI data centres in Vancouver** — BetaKit, 2026-11-16. Projects were among first to advance under federal government’s sovereign AI data centre initiative. The post Telus pulls out of two government-backed AI data centres in Vancouver first appeared on BetaKit. [link](https://betakit.com/telus-pulls-out-of-two-government-backed-ai-data-centres-in-vancouver/)
-- **Vercel brings on Toronto team behind AI developer platform Traces** — BetaKit, 2026-11-19. Traces allows developers to save and publish conversations with AI agents. The post Vercel brings on Toronto team behind AI developer platform Traces first appeared on BetaKit. [link](https://betakit.com/vercel-brings-on-toronto-team-behind-ai-developer-platform-traces/)
+- **Meet the teen founders turning wealth mogging into a fast-growing startup** — BetaKit, 2026-11-27. LarpGPT and its AI-powered social game has crossed a million users and closed $1 million USD. The post Meet the teen founders turning wealth mogging into a fast-growing startup first appeared on BetaKit. [link](https://betakit.com/meet-the-teen-founders-turning-wealth-mogging-into-a-fast-growing-startup/)
 
+## Northwestern Ontario signal
+
+- **Defence procurement, AI adoption driver behind new innovation consortium** — TBNewswatch, 2026-11-28. Northern Ontario's four innovation centres, including the Northwestern Ontario Innovation Centre, are teaming up to connect entrepreneurs with experts and opportunity. [link](https://www.tbnewswatch.com/local-news/defence-procurement-ai-adoption-driver-behind-new-innovation-consortium-13066619)
 
 ## Civic watch — NEW AI-adjacent mentions
 
@@ -61,23 +52,23 @@ No new mentions this run.
 
 ---
 Source status:
-- ok    OpenAI News (32 kept)
-- ok    Google AI Blog (5 kept)
-- ok    NVIDIA Blog (9 kept)
-- ok    Ars Technica AI (14 kept)
+- ok    OpenAI News (9 kept)
+- ok    Google AI Blog (2 kept)
+- ok    NVIDIA Blog (0 kept)
+- ok    Ars Technica AI (10 kept)
 - ok    The Verge AI (10 kept)
 - ok    TechCrunch AI (20 kept)
-- ok    MIT Technology Review (0 kept)
-- ok    BetaKit (2 kept)
-- ok    Hacker News 150+ (0 kept)
+- ok    MIT Technology Review (2 kept)
+- ok    BetaKit (1 kept)
+- FAIL  Hacker News 150+: Request timed out after 15000ms
 - ok    NetNewsLedger (0 kept)
-- ok    TBNewswatch (0 kept)
+- ok    TBNewswatch (1 kept)
 - ok    NW Ontario Innovation Centre (0 kept)
 - ok    watch: Thunder Bay council agendas (eSCRIBE) (3 agendas, 0 mentions, 0 new)
 - ok    watch: Lakehead Public Schools news (0 mentions, 0 new)
 - ok    watch: Lakehead University news (0 mentions, 0 new)
 
-## Site analytics — thunderbayai.com (auto-pulled 2026-11-21)
+## Site analytics — thunderbayai.com (auto-pulled 2026-11-28)
 
 Real GSC/GA4 numbers for the consumers of this brief (refill, op-ed, site-improvement).
 Use these to pick data-driven work: striking-distance queries to strengthen, high-impression
@@ -88,38 +79,37 @@ beyond what is printed here.
 ```
      0cl       1im  0.0% p  2.0  ai14090
      0cl       1im  0.0% p  3.0  ai21090
-     0cl       1im  0.0% p  2.0  ai24057
      0cl       1im  0.0% p  3.0  ai53805
      0cl       1im  0.0% p  6.0  ai90153
+     0cl       1im  0.0% p 39.0  bdo futurepruner loan
      0cl       2im  0.0% p  4.0  can ai respond to customer reviews without sounding rob
+     0cl       1im  0.0% p 14.0  futurpreneur canada eligibility
+     0cl       1im  0.0% p 30.0  futurpreneur loan
      0cl       1im  0.0% p 10.0  in thunder bay
      0cl       3im  0.0% p 40.7  ipc ai
-     0cl       9im  0.0% p 42.9  machine learning mineral exploration canada
-     0cl       1im  0.0% p  9.0  nwo ai
-     0cl       4im  0.0% p 24.8  startup funding thunder bay
-     0cl       1im  0.0% p  8.0  techarcade.io
+     0cl       8im  0.0% p 28.0  irap funding
+     0cl       1im  0.0% p 53.0  irap nrc
 ```
 ### GSC top pages (28d)
 ```
-     6cl      41im 14.6% p  4.3  https://thunderbayai.com/
-     1cl       4im 25.0% p  5.2  https://thunderbayai.com/blog/bbaa-ai-adoption-grant-no
-     1cl      18im  5.6% p  5.8  https://thunderbayai.com/blog/openai-canada-obvious-pla
-     1cl       3im 33.3% p 14.7  https://thunderbayai.com/blog/signal-ai-funding-nwo-wee
-     1cl      22im  4.5% p  7.5  https://thunderbayai.com/funding/
-     1cl      11im  9.1% p  6.0  https://thunderbayai.com/funding/nadf-business-loans/
-     1cl      14im  7.1% p  8.5  https://thunderbayai.com/funding/nohfc-workforce-develo
-     0cl      25im  0.0% p  6.4  https://thunderbayai.com/about/
-     0cl      23im  0.0% p  8.0  https://thunderbayai.com/blog/
+     6cl      50im 12.0% p  3.7  https://thunderbayai.com/
+     2cl      22im  9.1% p  6.4  https://thunderbayai.com/blog/openai-canada-obvious-pla
+     1cl       3im 33.3% p  3.7  https://thunderbayai.com/blog/bbaa-ai-adoption-grant-no
+     1cl      31im  3.2% p  9.0  https://thunderbayai.com/funding/
+     1cl       8im 12.5% p  6.4  https://thunderbayai.com/funding/nadf-business-loans/
+     0cl      28im  0.0% p  5.8  https://thunderbayai.com/about/
+     0cl      23im  0.0% p 10.8  https://thunderbayai.com/blog/
      0cl       1im  0.0% p 11.0  https://thunderbayai.com/blog/ai-auto-dealers-service-s
-     0cl       6im  0.0% p  8.5  https://thunderbayai.com/blog/ai-auto-dealers-service-s
+     0cl       1im  0.0% p 21.0  https://thunderbayai.com/blog/ai-auto-dealers-service-s
      0cl       1im  0.0% p  4.0  https://thunderbayai.com/blog/ai-customer-service-agent
+     0cl       1im  0.0% p  4.0  https://thunderbayai.com/blog/ai-customer-service-agent
+     0cl       1im  0.0% p  9.0  https://thunderbayai.com/blog/ai-diabetic-retinopathy-s
 ```
 ### GSC striking distance (positions 8-20 — one push from page 1)
 ```
 ```
 ### GA4 channels (7d: sessions, engagement, conversions)
 ```
-  Organic Search         sess=     5 eng=  80% conv=0
-  Organic Social         sess=     4 eng=  75% conv=0
-  Direct                 sess=     3 eng=   0% conv=0
+  Direct                 sess=     3 eng=  33% conv=0
+  Organic Search         sess=     3 eng= 100% conv=0
 ```
