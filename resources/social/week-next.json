@@ -1,71 +1,71 @@
 {
-  "startDate": "2026-11-09",
+  "startDate": "2026-11-30",
   "handle": "thunderbayai",
   "posts": [
     {
       "kind": "signal",
-      "issueNo": "21",
-      "dateLabel": "NOV 09",
+      "issueNo": "24",
+      "dateLabel": "NOV 30",
       "cover": {
-        "hook": "A Northern Ontario city just hit pause on a 400 megawatt AI data centre, the same week US voters handed Big Tech's AI data center push one of its roughest political weeks yet",
-        "sub": "Also this week: OpenAI's newest funding round still priced the company near $1.25 trillion even after investor commitments fell short, an outside research group said Anthropic's own AI may now be speeding up its own development, and Google tied US schools' access to Search to whether they keep its AI tools on."
+        "hook": "Northern Ontario's four regional innovation centres just agreed to share AI knowledge instead of each building it alone, the same week an AI pipeline found 948 new ways into Linux and Google expanded how its AI can read your own Gmail",
+        "sub": "Also this week: Amazon and Meta remain locked in a standoff over Meta's Muse AI shopping agent, and new reporting puts outstanding AI data centre debt above half a trillion dollars."
       },
       "items": [
         {
-          "tag": "SAULT STE. MARIE",
-          "big": "400MW",
+          "tag": "THUNDER BAY",
+          "big": "4 CENTRES",
+          "bigSize": "190px",
+          "title": "Northern Ontario's four regional innovation centres, including Thunder Bay's own, agreed this week to share AI and defence procurement knowledge instead of each building it separately",
+          "body": "The Northwestern Ontario Innovation Centre in Thunder Bay is one of four Northern Ontario regional innovation centres, alongside Sault Ste. Marie's innovation centre, North Bay's Innovation Initiatives Ontario North and Sudbury's NORCAT, that agreed this week to share knowledge, tools and programming on AI and defence procurement rather than each build the same expertise alone, while each keeps its own regional mandate. NOIC executive director Richard Gemmill said the group can connect entrepreneurs to the right support and help Northern companies grow and reach new markets. The first result is an AI Guardrails and Guidelines webinar running through North Bay's FedNor-funded Ignite AI program.",
+          "tease": "Next: an AI found 948 new ways into Linux systems this month, not a hacker.",
+          "reelLine": "Four Northern Ontario innovation centres just teamed up on AI."
+        },
+        {
+          "tag": "SECURITY",
+          "big": "3 HRS",
           "bigSize": "200px",
-          "title": "Sault Ste. Marie's city council froze new large AI data centres this fall, while a proposed 400 megawatt one was still working through its first approvals",
-          "body": "Sault Ste. Marie councillors voted unanimously in early September to pause new applications for AI data centres drawing more than 50 megawatts, giving staff time to draft a municipal framework for the facilities. The pause follows a proposed 400 megawatt AI data centre from Algoma Steel and Red Jar Energy Partners, still early in Ontario's electricity system queue and not expected to open before late 2029 even if approved. Mayor Matthew Shoemaker says the project could bring up to 1,000 jobs; an online petition raised concerns, and Garden River First Nation Chief Karen Bell and Batchewana First Nation Chief Mark McCoy have both spoken against large scale AI data centre development.",
-          "tease": "Next: the same week, US voters made that kind of local pushback look a lot less unusual.",
-          "reelLine": "A Northern Ontario city just paused a 400 megawatt AI data centre."
+          "title": "Amazon says AI agents it caught stealing AI provider credentials fed the stolen keys straight back into more agents hunting for more keys",
+          "body": "Amazon's threat intelligence team said AI agents it observed between October 3 and November 5 searched exposed AI tools such as LiteLLM and Dify for provider credentials, tested what they found, and fed working keys back into the same framework so it could keep hunting, with moderate confidence the agents ran on the open-source Artex penetration-testing tool. In a November 13 advisory, the FBI said some intrusions using Artex moved from initial targeting to privileged access in under three hours.",
+          "tease": "Next: the AI feature Google just expanded to read your own Gmail, if you let it.",
+          "reelLine": "AI agents stole AI credentials, then used them to steal more."
         },
         {
-          "tag": "BACKLASH",
-          "big": "VOTE",
+          "tag": "PRIVACY",
+          "big": "OPT-IN",
           "bigSize": "200px",
-          "title": "US voters pushed back hard on AI data centers in this week's elections, and the tech industry is already arguing the backlash isn't really about AI",
-          "body": "Coverage this week described a rough election for Big Tech's AI and data center buildout, with several US states seeing data center related measures restricted at the ballot box. Ars Technica reported that tech industry figures are framing the result as anti incumbent political sentiment rather than genuine opposition to AI and data centers, even as officials in multiple states moved to slow local projects. Sault Ste. Marie's own pause this fall is a smaller, earlier version of the same fight.",
-          "tease": "Next: the company whose own funding round still priced it near a trillion and a quarter dollars, backlash or not.",
-          "reelLine": "US voters just made a rough week for Big Tech's data centers."
+          "title": "Google is expanding a feature that lets its AI Mode in Search pull context from a connected Gmail and Photos, strictly opt-in and reversible",
+          "body": "Google says Personal Intelligence, available to AI Mode in Search, lets a user choose to connect apps including Gmail and Google Photos so AI Mode can give more personalized answers, with connections that can be turned on or off at any time. The company says AI Mode and Gemini do not train directly on a connected Gmail inbox or Photos library. Workspace business and education accounts cannot use it yet, and it stays a personal, opt-in choice rather than a default.",
+          "tease": "Next: the fight over whether an AI agent can shop on someone else's store at all.",
+          "reelLine": "Google's AI Mode can now read your Gmail, if you say yes."
         },
         {
-          "tag": "VALUATION",
-          "big": "$1.25T",
+          "tag": "RETAIL",
+          "big": "BLOCKED",
           "bigSize": "200px",
-          "title": "OpenAI's newest funding round was still reported near a $1.25 trillion valuation this week, even after investor commitments came in below its original target",
-          "body": "Multiple outlets reported this week that OpenAI's latest funding round priced the company near $1.25 trillion, down from the roughly $1.4 trillion it had been seeking, after the round's target was cut and some investors reduced their commitments. The same week, Anthropic, the company behind the Claude models, kept preparing for a stock market listing that coverage describes as potentially one of the largest IPOs ever.",
-          "tease": "Next: why one outside research group says Anthropic's own AI development is moving faster than its public statements suggest.",
-          "reelLine": "OpenAI's new funding round still valued it near $1.25 trillion."
+          "title": "Amazon is still blocking Meta's Muse AI shopping agent from buying on Amazon.com, and the two companies remain in direct talks over it",
+          "body": "Amazon blocked Meta's Muse AI agent from completing purchases on Amazon.com after asking Meta to exclude the retailer from Muse's shopping features, a request Meta did not grant. Amazon says Muse does not identify itself as an AI agent while browsing its site and can access account information and store customer credentials, and that it remains in direct talks with Meta while declining to comment on possible legal action. Other retailers have taken the opposite approach: reporting describes Walmart welcoming Meta's shopping agent while Amazon keeps it out.",
+          "tease": "Next: the same week, reporting on just how much debt is propping up the AI data centre boom.",
+          "reelLine": "Amazon is still blocking Meta's AI shopping agent."
         },
         {
-          "tag": "ACCELERATION",
-          "big": "2X",
-          "bigSize": "220px",
-          "title": "An outside research group said this week that Anthropic's own AI is now helping build the next version of itself roughly twice as fast as a year ago",
-          "body": "METR, an independent research nonprofit, said its review of about 11 weeks of Anthropic's internal data found the company's models improving on well defined, easily graded tasks roughly twice as fast as a year earlier, a pace it said training compute increases alone could not explain. METR said Anthropic's own public risk report understated how much acceleration was occurring, though it cautioned the finding may not extend to messier, harder to define work. Anthropic co-founder Sam McCandlish said the result broadly matched his own view and that the company would publish its own analysis soon.",
-          "tease": "Next: the other decision this week that got made for an institution, not by it.",
-          "reelLine": "Anthropic's own AI may now be speeding up its own development."
-        },
-        {
-          "tag": "SCHOOLS",
-          "big": "K-12",
-          "bigSize": "180px",
-          "title": "Google told US K-12 schools this week that turning off its AI tools could also mean losing Google Search, a decision any Northwestern Ontario school board could eventually face from its own vendors",
-          "body": "Google announced on November 3 that Gemini, Gemini in Classroom and AI features in Search will be off by default for K-12 student accounts starting in early 2027, with a school administrator required to turn them on. Early coverage said schools that left AI off would also lose Search entirely; Google then said schools could keep plain Search without enabling Gemini, after criticism that included New York City's mayor. The exact terms of that compromise were still unsettled as of this week's reporting.",
+          "tag": "INFRASTRUCTURE",
+          "big": "$500B",
+          "bigSize": "200px",
+          "title": "Reporting this year puts outstanding AI data centre debt above $500 billion, with industry executives reportedly expecting only a handful of newer providers to survive",
+          "body": "Coverage through the fall has described AI data centre construction running into permitting delays, labour shortages and local opposition, with one analytics firm estimating 30 to 50 percent of projects planned for this year in the US could be delayed or cancelled. Much of the build-out depends on neoclouds, newer data centre providers that scaled quickly on debt and equity financing; Bloomberg estimates over $500 billion in outstanding AI data centre debt, and industry executives reportedly expect only seven to ten neoclouds to survive within a few years out of the hundreds now operating.",
           "tease": "The throughline ->",
-          "reelLine": "Google tied AI access to Search access for US schools."
+          "reelLine": "AI data centre debt has passed half a trillion dollars."
         }
       ],
       "summary": {
-        "title": "This week: a Northern Ontario city pumped the brakes on AI infrastructure the same week the AI industry's own numbers and vendor decisions got harder to ignore",
-        "body": "Sault Ste. Marie's council paused new large AI data centre applications this fall, right as US voters delivered a rough week for Big Tech's AI and data center push at the ballot box. At the same time, OpenAI's latest funding round still priced the company near $1.25 trillion despite a shrunken target, an outside research group said Anthropic's own AI may now be accelerating its own development, and Google told US schools that opting out of its AI tools could also mean losing Google Search, a decision increasingly made by vendors rather than the institutions using them."
+        "title": "This week: Northern Ontario's innovation centres chose to pool AI knowledge the same week the AI industry's own credentials, data access and financing kept showing their edges",
+        "body": "Thunder Bay's Northwestern Ontario Innovation Centre joined three other Northern Ontario centres this week in a new AI and defence procurement knowledge-sharing agreement, right as Amazon reported AI agents stealing and recycling AI credentials, Google expanded an opt-in way for its AI Mode to read a connected Gmail and Photos, Amazon and Meta remained at odds over Meta's Muse AI shopping agent, and new reporting put outstanding AI data centre debt above $500 billion."
       },
-      "reelSub": "5 stories, one throughline: this week, a Northern Ontario city pushed back on AI infrastructure at the exact pace the AI industry's own money and vendor decisions kept moving forward.",
-      "storySub": "What it means here: whether it is a data centre pitch, a school's software vendor, or a business's AI subscription, the decisions driving AI into Northwestern Ontario are increasingly made somewhere else, and arrive locally as a fait accompli.",
+      "reelSub": "5 stories, one throughline: Northern Ontario chose to share AI knowledge the same week the AI industry's own credentials, data access and financing kept getting tested.",
+      "storySub": "What it means here: whether it is an innovation centre, an AI subscription, or an online store, the AI decisions reaching Northwestern Ontario are increasingly made by platforms and partnerships elsewhere, and arrive here after the fact.",
       "captions": {
-        "carousel": "Sault Ste. Marie just paused a 400 megawatt AI data centre, the same week Big Tech had a rough election. Its council voted unanimously this fall to freeze new large AI data centre applications while it drafts rules for the facilities, even as a proposed 400 megawatt project from Algoma Steel and Red Jar Energy Partners works through its first approvals. The same week, OpenAI's newest funding round still priced the company near $1.25 trillion, an outside research group said Anthropic's own AI may be speeding up its own development, and Google tied US schools' AI access to their access to Google Search. Save this for the next time someone asks what changed in AI this week. Full rundown and sources, link in bio.\n#ThunderBayAI #NorthernOntario #AINews #DataCenters",
-        "reel": "Sault Ste. Marie's council freezing new large AI data centres this fall, while a proposed 400 megawatt project from Algoma Steel and Red Jar Energy Partners is still working through its first approvals. US voters handing Big Tech's AI and data center push a rough week at the ballot box, with the tech industry already arguing the backlash isn't really about AI. OpenAI's newest funding round still pricing the company near 1.25 trillion dollars, even after investor commitments fell short. An outside research group saying Anthropic's own AI may now be speeding up its own development. And Google telling US schools that turning off its AI tools could also mean losing Google Search. This week's AI signal, in five stories.\n#ThunderBayAI #AINews #DataCenters #ArtificialIntelligence",
+        "carousel": "Thunder Bay's innovation centre just teamed up with three others on AI. The Northwestern Ontario Innovation Centre joined Sault Ste. Marie's, North Bay's and Sudbury's innovation centres this week to share AI and defence procurement knowledge instead of building it alone. The same week, Amazon reported AI agents stealing AI credentials and feeding them back into more agents, Google expanded an opt-in way for its AI Mode to read a connected Gmail and Photos, Amazon and Meta stayed locked in a standoff over Meta's Muse AI shopping agent, and new reporting put outstanding AI data centre debt above 500 billion dollars. Save this for the next time someone asks what changed in AI this week. Full rundown and sources, link in bio.\n#ThunderBayAI #NorthwesternOntario #AINews #ThunderBay",
+        "reel": "Northern Ontario's four regional innovation centres, including Thunder Bay's own, agreeing this week to share AI and defence procurement knowledge instead of each building it alone. Amazon reporting AI agents that stole AI credentials and fed them back into more agents hunting for keys. Google expanding an opt in way for its AI Mode in Search to read a connected Gmail and Photos. Amazon and Meta staying locked in a standoff over Meta's Muse AI shopping agent. And new reporting putting outstanding AI data centre debt above 500 billion dollars. This week's AI signal, in five stories.\n#ThunderBayAI #AINews #NorthernOntario #ArtificialIntelligence",
         "story": "Story frame, add a poll sticker and a link sticker to thunderbayai.com.",
         "followUpComment": "Full sources for this week's Signal: https://thunderbayai.com"
       }
@@ -76,51 +76,51 @@
       "accent": "#0e7490",
       "cover": {
         "chip": "TRY THIS",
-        "hook": "A Northwestern Ontario business can turn its own rough meeting notes into a clean follow-up email in under five minutes with a free tool already in many inboxes",
-        "sub": "Gemini, Google's free AI assistant, can take the messy notes you paste in and draft a follow-up email you edit instead of starting from a blank page. Here is the plain version of trying it once."
+        "hook": "A Northwestern Ontario shop or service business can write its holiday hours for every channel at once, with a free AI tool, instead of writing them three separate times",
+        "sub": "A free chat tool like Gemini, Microsoft Copilot or ChatGPT's free tier can turn one plain note about your hours into a social caption, a door sign line and an email auto-reply together. Here is the plain version of trying it once before the holidays."
       },
       "list": [
         {
-          "title": "Open Gemini with any free Google account",
-          "body": "No new subscription needed if you already use Gmail or Google Workspace."
+          "title": "Open a free AI chat tool you already have access to",
+          "body": "Gemini, Microsoft Copilot or ChatGPT's free tier all work; no new subscription needed."
         },
         {
-          "title": "Paste in your actual meeting notes, even if they're messy",
-          "body": "Typos, shorthand and half sentences are fine. The messier your real notes, the more useful this test is."
+          "title": "Type your holiday hours and closures in plain language",
+          "body": "Rough notes are fine. List the dates you are closed, any reduced hours, and when you reopen."
         },
         {
-          "title": "Ask it to draft a follow-up email to the people in the meeting",
-          "body": "Be specific about who it's for and what needs to happen next, so the draft actually reflects your meeting."
+          "title": "Ask for three versions: a social caption, a door sign line, and an email auto-reply",
+          "body": "Be specific that it is for a small Northwestern Ontario business, so the tone stays plain and local, not generic."
         },
         {
-          "title": "Edit before you send, every time",
-          "body": "Treat the draft as a fast first pass, not a finished email. Fix anything that doesn't sound like you or gets a detail wrong."
+          "title": "Check every date and hour against your own calendar before you use any of it",
+          "body": "Fix anything that does not match your real hours. A wrong closing date is worse than no post at all."
         },
         {
-          "title": "Keep anything confidential out of it, for now",
-          "body": "Use it on routine internal notes first, not anything personal or sensitive you wouldn't want stored by a third party tool."
+          "title": "Post, print and set the auto-reply before your first closed day",
+          "body": "Three versions done in one sitting beats writing each one separately the week you are busiest."
         }
       ],
       "why": {
         "title": "Why it matters",
-        "body": "A Northwestern Ontario business without a dedicated assistant now has a free way to turn rough meeting notes into a usable draft, instead of letting them sit in a notebook until someone forgets what was actually decided."
+        "body": "A Northwestern Ontario shop or service business without a marketing team still has to write its holiday hours in three different formats every December. A free AI tool turns one plain note into all three, which is a repetitive task worth handing off at the busiest time of year."
       },
       "cta": {
-        "hook": "Got notes from your last meeting still sitting in a notebook, untouched?",
-        "commentQ": "Save this for the next meeting you walk out of with a page of notes and no time to write it up."
+        "hook": "Still need to post your holiday hours anywhere?",
+        "commentQ": "Save this before you close for the holidays this year."
       },
-      "storyCta": "Turn your own meeting notes into a follow-up email draft for free, link in bio",
+      "storyCta": "Write your holiday hours for every channel at once, free, link in bio",
       "reelLines": [
-        "A free tool can read your messy notes.",
-        "Paste them in, typos and shorthand included.",
-        "Ask for a follow-up email draft.",
-        "Edit it before you send, every time.",
-        "Keep anything confidential out of it for now."
+        "A free AI tool writes your holiday hours.",
+        "Type your hours once, messy notes included.",
+        "Get a caption, a sign, an email line.",
+        "Check every date against your real calendar.",
+        "Save this before you close for the holidays."
       ],
       "captions": {
-        "carousel": "A Northwestern Ontario business can turn messy meeting notes into a clean email draft, free. Gemini, Google's free AI assistant, takes the notes you paste in and drafts a follow-up email you edit instead of writing from a blank page, available to anyone with a Google account. Paste in your real notes, ask for a follow-up to the people in the meeting, then edit before you send. Save this for the next meeting you walk out of with a page of notes and no time to write it up. Full guide in bio.\n#ThunderBayAI #TryThis #AIforBusiness #Gemini",
-        "story": "Story frame, link sticker to thunderbayai.com and a poll: do your meeting notes usually get written up, or just sit there?",
-        "followUpComment": "Try it: https://gemini.google.com"
+        "carousel": "A Northwestern Ontario business can write its holiday hours for every channel at once, free. A free chat tool like Gemini, Copilot or ChatGPT's free tier turns one plain note about your hours into a social caption, a door sign line and an email auto-reply together, no new subscription required. Check every date against your real calendar before you use any of it. Save this before you close for the holidays this year. Full guide in bio.\n#ThunderBayAI #TryThis #SmallBusiness #HolidayHours",
+        "story": "Story frame, link sticker to thunderbayai.com and a poll: hours written up already, or still on the to-do list?",
+        "followUpComment": "Try it free: https://gemini.google.com"
       },
       "source": "https://gemini.google.com"
     },
@@ -130,35 +130,34 @@
       "accent": "#7c3aed",
       "cover": {
         "chip": "LOCAL SPOTLIGHT",
-        "hook": "A fly-in First Nation in Northwestern Ontario is piloting an AI assisted exam kit so a nurse on site can check a patient's lungs without a medevac flight south",
-        "sub": "Cat Lake First Nation partnered with TytoCare to bring a virtual diagnostic kit, including an AI lung sound tool, into its community nursing station."
+        "hook": "Thunder Bay's Confederation College built its own AI chatbot for its website years before most local businesses had tried one, and just laid out public rules for using AI on campus",
+        "sub": "Storm Bot has answered student and public questions on the college's website since fall 2023; this fall the college paired a new AI mascot with a public Declaration on the Use of AI Tools."
       },
-      "detailChip": "TytoCare virtual diagnostics, Cat Lake First Nation",
+      "detailChip": "Storm Bot and the AI Use Declaration, Confederation College",
       "title": "What changed",
-      "body": "Cat Lake First Nation, a fly-in community in Northwestern Ontario, partnered with TytoCare to bring a virtual diagnostic exam kit into its community nursing station, where nurses and Indigenous Services Canada staff use it alongside remote physicians from Sioux Lookout Regional Physician Services. The kit includes TytoCare's AI Lung Suite, which the company says is built to flag abnormal lung sounds such as wheezes and crackles through a stethoscope attachment, alongside remote heart, throat, ear, skin and temperature checks. A three phase evaluation of the pilot is being run by Women's College Hospital's Centre for Digital Health Evaluation together with the Thunder Bay Regional Health Research Institute, with a stated goal of diagnosing more conditions inside the community and reducing unnecessary evacuations. This past July, during a wildfire evacuation that moved residents roughly 1,300 kilometres to Toronto, the community brought mobile TytoCare units along so evacuated residents could stay connected to their own care providers.",
+      "body": "Confederation College in Thunder Bay built Storm Bot, an AI chatbot on its own website that answers questions from prospective and current students, staff, faculty and the public, first released in fall 2023 and since updated through at least version 1.3. This fall the college introduced Storm AI, an AI-generated digital mascot, alongside a public Declaration on the Use of AI Tools. The college's responsible AI policy names Microsoft Copilot, accessed through a user's Confederation College login, as the only generative AI tool it has formally reviewed and approved for use, and it directs staff and students not to paste college information into personal or external AI accounts.",
       "why": {
         "title": "Why it matters",
-        "body": "A fly-in community like Cat Lake can't book a same-day clinic visit; getting assessed by a physician often means a medevac flight. A tool that lets a nurse on site run an AI assisted exam and have a physician review it remotely is the practical case for AI in a remote Northwestern Ontario community: not a diagnosis on its own, but one more check that can happen without leaving home."
+        "body": "Most AI coverage here is about a business adopting a vendor's tool. Confederation College did the opposite: it built its own chatbot for its own website, then published plain public rules for which AI tools staff and students can actually use and what they should keep out of them. That written policy is the part a Northwestern Ontario business or organization weighing its own AI use can borrow directly, whether or not it ever builds a chatbot of its own."
       },
       "cta": {
         "hook": "Know a Northwestern Ontario business or organization doing something similar?",
         "commentQ": "Know a Northwestern Ontario business using AI well? Tell us in the comments."
       },
-      "storyCta": "A remote Northwestern Ontario First Nation is piloting an AI assisted exam kit, link in bio",
+      "storyCta": "A Thunder Bay college built its own AI chatbot and wrote public rules for using AI, link in bio",
       "reelLines": [
-        "Cat Lake is piloting an AI exam kit.",
-        "It's a fly-in community in Northwestern Ontario.",
-        "An AI tool flags abnormal lung sounds.",
-        "A remote physician reviews it from Sioux Lookout.",
-        "Goal: fewer flights out for basic care.",
+        "Confederation College built its own AI chatbot.",
+        "Storm Bot has run since 2023.",
+        "This fall it added public AI use rules.",
+        "Only Copilot is approved for campus use.",
         "Know an NWO org doing this well?"
       ],
       "captions": {
-        "carousel": "A fly-in Northwestern Ontario First Nation is piloting an AI assisted exam kit in its own nursing station. Cat Lake First Nation partnered with TytoCare to bring a virtual diagnostic kit, including an AI tool built to flag abnormal lung sounds, into its community nursing station, where nurses and remote physicians from Sioux Lookout Regional Physician Services use it together. The goal, evaluated by Women's College Hospital and the Thunder Bay Regional Health Research Institute, is fewer evacuations for basic care. Know a Northwestern Ontario business using AI well? Tell us in the comments. Full story in bio.\n#ThunderBayAI #LocalSpotlight #NorthwesternOntario #DigitalHealth",
-        "story": "Story frame, link sticker to thunderbayai.com and a poll: did you know an AI assisted exam kit is already being piloted in a remote NWO community?",
-        "followUpComment": "Source: https://www.netnewsledger.com/?p=208845"
+        "carousel": "Thunder Bay's Confederation College built its own AI chatbot for its website, years before most local businesses tried one. Storm Bot has answered student and public questions since its release in fall 2023, and this fall the college introduced an AI mascot alongside a public Declaration on the Use of AI Tools. Its policy names Microsoft Copilot, through a college login, as the only generative AI tool formally approved for use, and tells staff and students to keep college information out of personal AI accounts. Know a Northwestern Ontario business using AI well? Tell us in the comments. Full story in bio.\n#ThunderBayAI #LocalSpotlight #ThunderBay #ConfederationCollege",
+        "story": "Story frame, link sticker to thunderbayai.com and a poll: did you know Thunder Bay's own college built an AI chatbot back in 2023?",
+        "followUpComment": "Source: https://confederationcollege.ca/news-events/confederation-college-unveils-storm-ai-and-ai-use-declaration"
       },
-      "source": "https://www.netnewsledger.com/?p=208845"
+      "source": "https://confederationcollege.ca/news-events/confederation-college-unveils-storm-ai-and-ai-use-declaration"
     },
     {
       "kind": "card",
@@ -166,34 +165,34 @@
       "accent": "#1d4ed8",
       "cover": {
         "chip": "AI FOR BUSINESS",
-        "hook": "An enterprise AI piece this week has a direct warning for Northwestern Ontario's mining sector: track where an AI agent's answer came from, not just the answer itself",
-        "sub": "MIT Technology Review argued this week that as AI agents pull data from more sources inside a company, enterprises need 'data lineage,' a traceable record of where each piece of information actually came from. For a mining operation piloting AI on exploration data or compliance reporting, the same caution applies."
+        "hook": "An AI pipeline just found 948 new ways into Linux systems, a direct reminder for Northwestern Ontario's mining, forestry and manufacturing operators that still run their own on-site servers",
+        "sub": "OpenAI published results this month from an AI system built to find, exploit and help patch Linux security flaws. For an operator running its own servers instead of a fully managed cloud platform, the lesson is about patching speed, not the AI itself."
       },
-      "detailChip": "Data lineage and AI agents, what it means for Northwestern Ontario mining",
-      "title": "What changed and what it means for Northwestern Ontario mining",
-      "body": "MIT Technology Review published a piece this week arguing that as AI agents increasingly pull data from multiple internal sources to answer a question, enterprises need data lineage: a traceable record of exactly where each piece of information an agent used actually came from, not just a confident-sounding answer. The piece's core example is a sales agent pulling pricing data from several systems and producing an output that looks accurate without anyone able to trace which source it actually used. For a Northwestern Ontario mining company piloting AI tools on drill-core analysis, exploration targeting or compliance reporting, the same risk applies: an agent that blends sensor data, lab results and historical records can produce a confident answer that nobody can trace back to its source.",
+      "detailChip": "AI-found Linux vulnerabilities, what it means for Northwestern Ontario operators running their own servers",
+      "title": "What changed and what it means for Northwestern Ontario operators",
+      "body": "OpenAI said this month that an AI pipeline it built, working from Linux kernel community guidance, found 948 unique ways to gain root access on Linux systems, and that it is disclosing the underlying flaws and patches gradually through its Patch the Planet program with open-source maintainers, launched in June with the security firm Trail of Bits. The same research effort has already led to disclosed and patched flaws in widely used infrastructure software including Kata, Moby and gVisor. For a Northwestern Ontario mining, forestry or manufacturing operation running its own on-site servers rather than a fully managed cloud platform, the finding is less about the AI and more about patch timing: a known path to root access that is not yet patched on your own systems is a real exposure, whoever found it first.",
       "why": {
         "title": "Why it matters here",
-        "body": "Mining already runs on auditable records: assay results, safety logs, regulatory filings. An AI agent that speeds up pulling those together is only as useful as the trail it leaves behind. When a safety call or a compliance report depends on an answer, being able to trace it back to its source matters more than how fast it arrived."
+        "body": "A managed cloud platform generally handles its own patching on a schedule you never see. An operator running its own Linux servers on site, common across Northwestern Ontario mining and forestry operations, owns that patching schedule directly. Research like this moves faster than most IT budgets, which is an argument for a patching cadence, not for panic."
       },
       "cta": {
-        "hook": "Would you trust an AI agent's answer on a safety or compliance question without checking where it pulled from?",
-        "commentQ": "Which would worry you more at your operation: a slower answer, or a fast one you can't trace?"
+        "hook": "Does your operation know how quickly its own servers get patched after a Linux flaw is disclosed?",
+        "commentQ": "Which would help more at your operation: a faster patch cycle, or just knowing your current one?"
       },
-      "storyCta": "What AI data lineage means for Northwestern Ontario mining, link in bio",
+      "storyCta": "What an AI-found Linux flaw means for Northwestern Ontario operators running their own servers, link in bio",
       "reelLines": [
-        "An AI agent's answer can hide its sources.",
-        "Mining runs on auditable records and logs.",
-        "A new piece calls this data lineage.",
-        "Track where the answer came from, not itself.",
-        "Which worries you more: slow, or untraceable?"
+        "An AI found 948 new ways into Linux.",
+        "It's disclosing them slowly through Patch the Planet.",
+        "Managed cloud platforms patch on their own schedule.",
+        "Running your own servers means owning that schedule.",
+        "Know your own operation's patch cycle?"
       ],
       "captions": {
-        "carousel": "Northwestern Ontario's mining sector just got a direct warning about AI agents. MIT Technology Review argued this week that as AI agents pull data from more internal sources, enterprises need data lineage, a traceable record of where each piece of information actually came from, not just a confident answer. A mining operation piloting AI on exploration data or compliance reporting faces the same risk: an agent blending sensor data, lab results and historical records can produce an answer nobody can trace. Which would worry you more: a slower answer, or a fast one you can't trace? Full breakdown in bio.\n#ThunderBayAI #AIforBusiness #Mining #NorthwesternOntario",
-        "story": "Story frame, link sticker to thunderbayai.com and a poll: would an untraceable AI answer worry you more than a slow one?",
-        "followUpComment": "Source: https://www.technologyreview.com/2026/11/04/1147596/securing-the-agentic-enterprise-with-data-lineage/"
+        "carousel": "Northwestern Ontario's mining, forestry and manufacturing operators just got a Linux patching reminder. An AI pipeline OpenAI built found 948 new ways to gain root access on Linux systems this month, and is disclosing them gradually through its Patch the Planet program with open source maintainers. A managed cloud platform patches on a schedule you never see; an operator running its own on-site servers owns that schedule directly. Which would help more at your operation, a faster patch cycle or just knowing your current one. Full breakdown in bio.\n#ThunderBayAI #AIforBusiness #Mining #NorthwesternOntario",
+        "story": "Story frame, link sticker to thunderbayai.com and a poll: does your operation know its own Linux patch cycle?",
+        "followUpComment": "Source: https://openai.com/index/a-thousand-fewer-paths-to-root/"
       },
-      "source": "https://www.technologyreview.com/2026/11/04/1147596/securing-the-agentic-enterprise-with-data-lineage/"
+      "source": "https://openai.com/index/a-thousand-fewer-paths-to-root/"
     },
     {
       "kind": "card",
@@ -201,34 +200,34 @@
       "accent": "#0891b2",
       "cover": {
         "chip": "FUNDING FRIDAY",
-        "hook": "A Thunder Bay based program will cover half the cost, up to $20,000, for a Northwestern Ontario business that builds its own AI adoption plan",
-        "sub": "The Northwestern Ontario Innovation Centre's Building Blueprints for AI Adoption grant reimburses eligible AI software, consulting and integration costs. Confirm eligibility and current funding availability directly with NOIC before applying."
+        "hook": "A federal program most Northwestern Ontario businesses already know by name, NRC IRAP, now runs an AI Assist stream for companies building or adopting AI",
+        "sub": "IRAP pairs direct financial contributions for R&D with advice from an NRC Industrial Technology Advisor. Confirm eligibility and current funding with your advisor before applying."
       },
-      "detailChip": "Building Blueprints for AI Adoption (BBAA), Northwestern Ontario Innovation Centre",
+      "detailChip": "NRC Industrial Research Assistance Program (IRAP), AI Assist stream",
       "title": "Who it's for and how it works",
-      "body": "NOIC's Building Blueprints for AI Adoption grant helps Northwestern Ontario small and medium businesses explore and implement AI to improve productivity and competitiveness, covering up to 50% of eligible project costs to a maximum of $20,000. Applicants complete a pre-application consultation and build a 30/60/90-day AI Adoption Plan before funding reimburses eligible AI software, consulting and integration costs. The program covers the Kenora, Rainy River and Thunder Bay districts; growth-oriented for-profit SMEs with a valid Canadian business number qualify, while distributors, resellers, retail-only businesses and projects already underway do not. Businesses in Algoma-Manitoulin apply to the equivalent program through SSMIC instead. Funding is limited, so NOIC asks applicants to contact the program directly (807-768-6682) to confirm current availability before applying.",
+      "body": "The National Research Council's Industrial Research Assistance Program is Canada's flagship innovation funding for small and medium businesses developing or commercializing technology products and services, with streams that include Core, AI Assist and Clean Technology. It combines financial contributions toward eligible R&D costs with advice from an assigned NRC Industrial Technology Advisor, available to incorporated, for-profit companies with up to 500 full-time employees across Canada, including Northwestern Ontario. Sole proprietorships, partnerships, cooperatives and projects without real commercialization potential do not qualify. There is continuous intake, but the program asks applicants to engage an Industrial Technology Advisor first, at 1-877-994-4727, since funding amounts are scoped individually rather than fixed.",
       "why": {
         "title": "Why it matters",
-        "body": "Most AI funding conversations here default to federal programs built for innovation generally. BBAA is built specifically for a Northwestern Ontario SME that wants to actually adopt AI day to day, and its 30/60/90-day plan forces the kind of specific thinking a vague AI pilot usually skips. Confirm eligibility and current terms directly with NOIC before applying; this is guidance, not a guarantee."
+        "body": "A Northwestern Ontario business building its own AI feature, not just adopting someone else's tool, usually needs this program rather than the adoption grants aimed at smaller off-the-shelf projects. Confirm eligibility and scope directly with an NRC Industrial Technology Advisor before applying; this is guidance, not a guarantee."
       },
       "cta": {
-        "hook": "Thinking about adopting AI into how your business already runs, but not sure where to start the paperwork?",
-        "commentQ": "Would a 30/60/90-day AI adoption plan help you get started, or is picking the right tool first the harder part?"
+        "hook": "Building your own AI feature instead of just buying a subscription?",
+        "commentQ": "Would R&D funding or an advisor's advice help your project more right now?"
       },
-      "storyCta": "A Thunder Bay program covers half the cost of your own AI adoption plan, up to $20,000, link in bio",
+      "storyCta": "A federal program runs an AI Assist stream for companies building AI, link in bio",
       "reelLines": [
-        "NOIC covers half your AI adoption costs.",
-        "Up to $20,000, for NWO small businesses.",
-        "You build a 30/60/90-day AI plan first.",
-        "Retail-only businesses and resellers don't qualify.",
-        "Confirm eligibility with NOIC before you apply."
+        "NRC IRAP runs an AI Assist stream.",
+        "It funds R&D, not off the shelf tools.",
+        "Up to 500 employees, incorporated, for profit.",
+        "Funding amounts are scoped with your own advisor.",
+        "Confirm eligibility with NRC before you apply."
       ],
       "captions": {
-        "carousel": "A Thunder Bay program covers half the cost of adopting AI, up to $20,000. The Northwestern Ontario Innovation Centre's Building Blueprints for AI Adoption grant reimburses eligible AI software, consulting and integration costs for growth-oriented small and medium businesses in the Kenora, Rainy River and Thunder Bay districts, after applicants build a 30/60/90-day AI Adoption Plan. Distributors, resellers and retail-only businesses don't qualify. Confirm eligibility and current funding with NOIC before applying. Link in bio.\n#ThunderBayAI #FundingFriday #NOIC #NorthwesternOntario",
-        "story": "Story frame, link sticker to thunderbayai.com and a poll: building an AI adoption plan, or still picking the right tool first?",
-        "followUpComment": "Program details: https://www.nwoinnovation.ca/programs/bbaa/"
+        "carousel": "Northwestern Ontario businesses already know NRC IRAP by name, and it now runs an AI Assist stream. It combines direct R&D funding with advice from an assigned NRC Industrial Technology Advisor, open to incorporated, for-profit companies with up to 500 employees; sole proprietorships and projects without real commercialization potential do not qualify. Funding amounts are scoped individually, so engage an advisor before applying. Confirm eligibility and current terms with NRC. Link in bio.\n#ThunderBayAI #FundingFriday #IRAP #NorthwesternOntario",
+        "story": "Story frame, link sticker to thunderbayai.com and a poll: building your own AI feature, or still choosing a tool to adopt?",
+        "followUpComment": "Program details: https://nrc.canada.ca/en/support-technology-innovation/about-nrc-industrial-research-assistance-program"
       },
-      "source": "https://www.nwoinnovation.ca/programs/bbaa/"
+      "source": "https://nrc.canada.ca/en/support-technology-innovation/about-nrc-industrial-research-assistance-program"
     },
     {
       "kind": "card",
@@ -236,50 +235,49 @@
       "accent": "#c2410c",
       "cover": {
         "chip": "THE LIST",
-        "hook": "4 things the AI data centre pushback means for a Northwestern Ontario business or municipality",
-        "sub": "Sault Ste. Marie's council just paused new large AI data centres, the same week US voters pushed back hard on Big Tech's AI buildout. None of it requires owning a data centre to matter here."
+        "hook": "4 things the Amazon versus Meta fight over AI shopping agents means for a Northwestern Ontario online seller",
+        "sub": "Amazon is still blocking Meta's Muse AI agent from buying on Amazon.com, while Walmart is reportedly welcoming it. None of it requires selling on either platform to matter here."
       },
       "list": [
         {
-          "title": "A pause isn't a ban, but it buys time municipalities are using",
-          "body": "Sault Ste. Marie's council didn't reject its proposed 400 megawatt AI data centre outright; it froze new applications above 50 megawatts while staff write actual rules. That's the model other Northern Ontario municipalities now have to react to, or copy."
+          "title": "A seller does not get to decide if an AI agent shops on their own store",
+          "body": "Amazon's block and Walmart's reported welcome are both platform-level decisions. A Northwestern Ontario business selling through Amazon, Walmart or Shopify inherits whatever that platform decides about AI shopping agents, not its own policy."
         },
         {
-          "title": "The jobs promise and the community concerns both get litigated locally",
-          "body": "Sault Ste. Marie's mayor points to up to 1,000 potential jobs; an online petition and two area First Nation chiefs have raised concerns about the same 400 megawatt project. Whichever AI infrastructure pitch eventually reaches Northwestern Ontario will face the same two sided debate."
+          "title": "The fight is about data and identity, not whether AI shopping is useful",
+          "body": "Amazon says its concern is that Muse does not identify itself as an AI agent and can access account information and store customer credentials, not that AI agents are bad for shopping. That is the actual standard other platforms will likely be judged against."
         },
         {
-          "title": "US voters just made opposing a local AI data centre a mainstream position",
-          "body": "Coverage this week described a rough election for Big Tech's AI and data center push, with several US states seeing related measures restricted at the ballot box, even as the industry argues the backlash is about politics, not AI."
+          "title": "Platforms are already splitting on the answer",
+          "body": "Amazon blocked Muse after Meta would not agree to exclude Amazon.com from its shopping features; reporting describes Walmart taking the opposite approach and welcoming the same agent. A Northwestern Ontario seller on multiple platforms may already face different rules on each one."
         },
         {
-          "title": "None of this changes whether your business needs AI, it changes who decides the infrastructure behind it",
-          "body": "Using a tool like ChatGPT or Copilot at your own business doesn't depend on a data centre being built down the road. The data centre fight is about power, land and water in a specific place, a separate question from whether a Northwestern Ontario business should use AI tools day to day."
+          "title": "None of this changes whether your own store should answer customers with AI, it changes who an AI agent is representing",
+          "body": "A customer service chatbot you choose and control is a different question from an outside AI agent acting on a customer's behalf inside your checkout. Northwestern Ontario sellers are likely to face both, on different timelines."
         }
       ],
       "why": {
         "title": "Why it matters",
-        "body": "A Northwestern Ontario reader doesn't need an opinion on data centres to have a stake in how one gets decided nearby. The debate playing out in Sault Ste. Marie and across the US this week is the preview for whatever comes next here."
+        "body": "A Northwestern Ontario online seller does not need an opinion on Amazon versus Meta to have a stake in how this gets settled. Whichever platform you sell through will eventually set its own rule on AI shopping agents, and that rule will apply to you."
       },
       "cta": {
-        "hook": "Would a 400 megawatt AI data centre change anything for how your own business operates?",
-        "commentQ": "Save this for the next time an AI data centre pitch shows up near you."
+        "hook": "Would an AI agent shopping on your own store site concern you, or help you?",
+        "commentQ": "Save this for the next time an AI shopping agent shows up in your own store's traffic."
       },
-      "storyCta": "4 things the AI data centre pushback means for Northwestern Ontario, link in bio",
+      "storyCta": "4 things the Amazon versus Meta AI shopping fight means for a Northwestern Ontario seller, link in bio",
       "reelLines": [
-        "Sault Ste. Marie just paused large data centres.",
-        "A pause buys time, it isn't a ban.",
-        "Jobs promises meet real community concerns.",
-        "US voters just made opposing them mainstream.",
-        "None of this decides if you use AI.",
-        "Save this for next time it comes up."
+        "Amazon is blocking Meta's AI shopping agent.",
+        "Walmart is reportedly welcoming the same one.",
+        "Sellers don't choose, platforms do.",
+        "The real fight is data, not AI itself.",
+        "Save this before it hits your own store."
       ],
       "captions": {
-        "carousel": "4 things the AI data centre pushback means for a Northwestern Ontario business or municipality. Sault Ste. Marie's council froze new large AI data centres this fall, the same week US voters pushed back hard on Big Tech's AI buildout at the ballot box. A pause isn't a ban, the jobs promise and community concerns both get litigated locally, and none of it changes whether your own business should use AI day to day. Save this for the next time an AI data centre pitch shows up near you. Full list in bio.\n#ThunderBayAI #TheList #AIDataCenters #NorthernOntario",
-        "story": "Story frame, link sticker to thunderbayai.com and a poll: would an AI data centre pitch near you be good news, bad news, or both?",
-        "followUpComment": "Source: https://www.ctvnews.ca/northern-ontario/article/plan-would-see-400mw-ai-data-centre-built-in-the-sault/"
+        "carousel": "4 things the Amazon versus Meta fight over AI shopping agents means for a Northwestern Ontario online seller. Amazon is still blocking Meta's Muse AI agent from buying on Amazon.com after Meta would not agree to exclude the retailer, while reporting describes Walmart welcoming the same agent. A seller does not choose this, the platform does, and the real dispute is over data and account access, not whether AI shopping itself is useful. Save this for the next time an AI shopping agent shows up in your own store's traffic. Full list in bio.\n#ThunderBayAI #TheList #OnlineRetail #NorthwesternOntario",
+        "story": "Story frame, link sticker to thunderbayai.com and a poll: would an AI shopping agent on your own store help you or worry you?",
+        "followUpComment": "Source: https://www.axios.com/2026/09/21/amazon-meta-muse-ai-agentic-shopping"
       },
-      "source": "https://www.ctvnews.ca/northern-ontario/article/plan-would-see-400mw-ai-data-centre-built-in-the-sault/"
+      "source": "https://www.axios.com/2026/09/21/amazon-meta-muse-ai-agentic-shopping"
     },
     {
       "kind": "card",
@@ -287,34 +285,34 @@
       "accent": "#4f46e5",
       "cover": {
         "chip": "THE TAKE",
-        "hook": "A software company's own AI use this week ran from reviewing code to planning an executive dinner, which is a more honest picture of AI at work than any demo",
-        "sub": "OpenAI published a case study this week on Merge, a company using its models across product and business teams for everything from code review to sales updates and, by OpenAI's own account, planning executive dinners. The real lesson for a Northwestern Ontario business isn't the flashy use, it's the mundane one."
+        "hook": "Northern Ontario's four innovation centres chose to share AI knowledge instead of each building their own, and that choice says more about the region than the AI itself",
+        "sub": "The Northwestern Ontario Innovation Centre in Thunder Bay joined three other Northern Ontario centres this week in a plan to pool AI and defence procurement expertise. The real story for a Northwestern Ontario business is what that says about how a resource-constrained region should actually adopt AI."
       },
       "detailChip": "The take",
-      "title": "A company used AI to plan an executive dinner this week. That's the actual adoption curve",
-      "body": "OpenAI published a case study this week describing how Merge, a company it works with, uses its models across teams: reviewing product code, supporting marketing work, and, by OpenAI's own telling, even planning executive dinners and preparing sales updates. Most AI coverage still leads with the dramatic capability demo. The actual spread inside a real company, by the industry's own account, is far more mundane: code review, internal admin, and scheduling-adjacent tasks nobody is excited to talk about.",
+      "title": "Four innovation centres just admitted none of them can do AI alone, and that's the right call",
+      "body": "Thunder Bay's Northwestern Ontario Innovation Centre, Sault Ste. Marie's innovation centre, North Bay's Innovation Initiatives Ontario North and Sudbury's NORCAT agreed this week to share knowledge, tools and programming on AI and defence procurement rather than each build the same expertise separately, while keeping their own regional mandates. NOIC executive director Richard Gemmill framed it as connecting entrepreneurs to the right support to help Northern companies grow and reach new markets. The first result is practical, not symbolic: an AI Guardrails and Guidelines webinar running through North Bay's FedNor-funded Ignite AI program, open to businesses across the North, including Northwestern Ontario.",
       "why": {
         "title": "Why it matters here",
-        "body": "A Northwestern Ontario business owner comparing themselves to AI headlines is comparing themselves to the wrong bar. The adoption curve other companies are actually on, by the industry's own account, starts with the boring internal tasks: drafting an update, checking a document, planning a routine. That's a much lower bar to clear than building an AI product, and it's the one worth starting with."
+        "body": "A region the size of Northwestern Ontario does not have four separate budgets' worth of AI expertise to spend building the same training materials four times. Four centres agreeing to split that work instead of compete over it is a quieter, more useful kind of AI adoption than another pilot project headline, and it is one a Northwestern Ontario business can actually use by showing up to the next shared webinar instead of waiting for its own centre to build one alone."
       },
       "cta": {
-        "hook": "What's the most boring task at your business that an AI tool could actually take off your plate first?",
-        "commentQ": "Which would you try AI on first: the writing, the scheduling, or the research?"
+        "hook": "Would you rather your local innovation centre build its own AI training, or share it with three others to get there faster?",
+        "commentQ": "Which would you rather see: one centre building alone, or four sharing the work?"
       },
-      "storyCta": "The real AI adoption curve starts with the boring tasks, not the demos, link in bio",
+      "storyCta": "Why four Northern Ontario innovation centres sharing AI knowledge matters more than another pilot, link in bio",
       "reelLines": [
-        "A company used AI to plan a dinner.",
-        "That's a more honest picture than any demo.",
-        "Real adoption starts with code review and admin.",
-        "Not the flashy use, the mundane one.",
-        "Which boring task would you hand AI first?"
+        "Four innovation centres just teamed up on AI.",
+        "None of them can do this alone.",
+        "Thunder Bay's NOIC is one of the four.",
+        "Their first result: a shared AI webinar.",
+        "Which would you rather see, alone or shared?"
       ],
       "captions": {
-        "carousel": "A company used AI to plan an executive dinner this week, and that's actually useful to know. OpenAI's own case study on Merge describes AI used for code review, marketing support, sales updates and, yes, planning an executive dinner, the mundane spread inside a real company rather than a capability demo. A Northwestern Ontario business comparing itself to AI headlines is comparing itself to the wrong bar; the real adoption curve starts with the boring tasks. Which would you try AI on first: the writing, the scheduling, or the research? Full take in bio.\n#ThunderBayAI #Mindset #AIAdoption #NorthwesternOntario",
-        "story": "Story frame, link sticker to thunderbayai.com and a poll: which boring task at your business would you hand to AI first?",
-        "followUpComment": "Source: https://openai.com/index/merge-builds-with-openai"
+        "carousel": "Northern Ontario's four innovation centres just admitted none of them can do AI alone, and that's the right call. Thunder Bay's Northwestern Ontario Innovation Centre, Sault Ste. Marie's innovation centre, North Bay's Innovation Initiatives Ontario North and Sudbury's NORCAT agreed this week to share AI and defence procurement knowledge instead of each building it separately. NOIC's executive director called it a way to connect entrepreneurs to the right support and help Northern companies reach new markets. The first result is an AI Guardrails and Guidelines webinar running through North Bay's FedNor funded Ignite AI program, open across the North. Which would you rather see, one centre building alone or four sharing the work. Full take in bio.\n#ThunderBayAI #Mindset #NorthernOntario #AIAdoption",
+        "story": "Story frame, link sticker to thunderbayai.com and a poll: one innovation centre building AI training alone, or four sharing the work?",
+        "followUpComment": "Source: https://www.tbnewswatch.com/local-news/defence-procurement-ai-adoption-driver-behind-new-innovation-consortium-13066619"
       },
-      "source": "https://openai.com/index/merge-builds-with-openai"
+      "source": "https://www.tbnewswatch.com/local-news/defence-procurement-ai-adoption-driver-behind-new-innovation-consortium-13066619"
     }
   ]
 }
