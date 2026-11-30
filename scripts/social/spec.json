@@ -1,68 +1,68 @@
 {
-  "iso": "2026-11-09",
-  "issueNo": "20",
-  "dateLabel": "NOV 9",
+  "iso": "2026-11-30",
+  "issueNo": "21",
+  "dateLabel": "NOV 30",
   "handle": "thunderbayai",
   "cover": {
-    "hook": "Ottawa just committed to 500 megawatts of sovereign AI compute — and $1 billion to bring AI inside federal departments.",
-    "sub": "Plus Anthropic's cryptographic model proof, OpenAI flexing the power grid, COP31, and AI funding open in Northern Ontario now."
+    "hook": "Anthropic just became a public company — $81 billion raised, the largest IPO on record.",
+    "sub": "Plus Nvidia's CEO resigned and came back, Canada's AI Compute Fund hit $1B, and three more moves that matter for the Northwest."
   },
-  "reelSub": "Five AI and funding moves NWO can't ignore this week.",
-  "storySub": "What this week's AI and funding news means for a Northwestern Ontario business.",
+  "reelSub": "Five AI and funding moves the Northwest can't ignore this week.",
+  "storySub": "What this week's AI news means for a Northwestern Ontario business.",
   "items": [
     {
-      "tag": "GOVERNMENT",
-      "big": "$1B",
+      "tag": "NATIONAL",
+      "big": "$81B",
       "bigSize": "180px",
-      "title": "Budget 2026: Ottawa puts $1B into AI-first federal services",
-      "body": "Budget 2026 creates Digital Transformation Canada and a $1B Government Transformation Fund. Canada also commits to 500 MW of sovereign AI computing for Canadian companies — terms still to come.",
-      "tease": "Next: a cryptographic proof of which AI model answered you.",
-      "reelLine": "Canada's Budget 2026 commits $1 billion to federal AI and creates Digital Transformation Canada."
+      "title": "Anthropic goes public — the largest IPO on record",
+      "body": "Anthropic priced at $83/share on Nov 18 and raised $81B — topping SpaceX for the biggest public offering ever. It trades as ANT on Nasdaq. Maker of Claude; investor pressure on API pricing starts now.",
+      "tease": "Next: the AI chip king who quit — and came back.",
+      "reelLine": "Anthropic's $81B IPO is the largest on record. It trades as ANT on Nasdaq."
     },
     {
-      "tag": "MODEL WATCH",
-      "big": "PROVABLE",
-      "bigSize": "120px",
-      "title": "Anthropic open-sources a proof of which AI model answered you",
-      "body": "FlashProve uses a zero-knowledge proof (zkSNARK) to verify model identity without revealing the weights. It targets the risk of a provider swapping in a cheaper model. Research prototype — not production-ready yet.",
-      "tease": "Next: who pays when AI drains the power grid.",
-      "reelLine": "Anthropic released FlashProve — an open-source cryptographic proof of which AI model answered a request."
-    },
-    {
-      "tag": "INFRASTRUCTURE",
-      "big": "8.6%",
-      "bigSize": "180px",
-      "title": "OpenAI will flex power during grid stress — Ontario is writing the rules",
-      "body": "OpenAI's Grid Protectors Program commits future campuses to cut power during strain events. Ontario's grid operator projects data centres at 8.6% of provincial demand by 2050. The Data Centre Playbook puts connection costs on developers.",
-      "tease": "Next: Canada's climate credibility at COP31.",
-      "reelLine": "OpenAI announced its Grid Protectors Program. Ontario's data centre rules are coming this fall."
-    },
-    {
-      "tag": "GOVERNMENT",
-      "big": "COP31",
-      "bigSize": "120px",
-      "title": "COP31 opens; Canada's delegation faces rollback scrutiny",
-      "body": "Climate talks run November 9–20 in Antalya, Turkey. Canada promoting methane cuts but eliminated the carbon price, cancelled the oil-and-gas emissions cap, and paused the coal export ban. What is committed here shapes NWO resource-sector rules next.",
-      "tease": "Next: AI adoption funding open in Northern Ontario now.",
-      "reelLine": "COP31 opened November 9. Canada's climate credibility is on the table."
+      "tag": "NATIONAL",
+      "big": "REINSTATED",
+      "bigSize": "86px",
+      "title": "Nvidia CEO Jensen Huang resigned — then came back 11 days later",
+      "body": "Huang resigned November 12 amid a government investigation. CFO Colette Kress became interim CEO. The board reinstated him November 23 after senior US government input cleared him. Nvidia's chips run most AI globally.",
+      "tease": "Next: Canada's AI Compute Fund just hit $1 billion.",
+      "reelLine": "Nvidia CEO Jensen Huang resigned November 12. He was reinstated 11 days later after a US government review."
     },
     {
       "tag": "FUNDING",
-      "big": "$700M",
+      "big": "$1B",
       "bigSize": "180px",
-      "title": "FedNor RAII is open for Northern Ontario AI projects",
-      "body": "Rolling intake, no fixed deadline. Three streams: AI adoption, commercialization, ecosystem. National program expanded to $700M. Worth a call to FedNor before the fiscal year runs out.",
+      "title": "Canada's AI Compute Fund reaches $1 billion — health and life sciences call now open",
+      "body": "Ottawa added $700M on November 26, bringing the pool to $1B. Prioritizes Canadian-owned compute with higher cost coverage. Health and life sciences call is open now. No Northern Ontario recipients yet.",
+      "tease": "Next: why the US just made cloud AI chips a national security issue.",
+      "reelLine": "Canada's AI Compute Fund hit $1B on November 26. Health and life sciences projects can apply now."
+    },
+    {
+      "tag": "GOVERNMENT",
+      "big": "CHIPS",
+      "bigSize": "120px",
+      "title": "US requires licences for remote access to advanced AI chips",
+      "body": "BIS rule effective November 19: data centres providing compute above 12M TPP to Restricted Entities (China, D:5 countries) now need a licence. Canada not restricted. But this is why domestic AI compute sovereignty matters.",
+      "tease": "Next: northern infrastructure finally gets its signal.",
+      "reelLine": "The US now requires licences for cloud AI chip access above set thresholds. Canada isn't restricted, but the context matters."
+    },
+    {
+      "tag": "INFRASTRUCTURE",
+      "big": "$4.2B",
+      "bigSize": "180px",
+      "title": "Mackenzie Valley Highway is a 'project of national interest' — lessons for the Ring of Fire",
+      "body": "PM Carney designated the 800-km northern highway under the Building Canada Act on November 27. $3.1B in Budget 2026. Construction start likely late 2027. Federal northern infrastructure investment is becoming real.",
       "tease": "The throughline ->",
-      "reelLine": "FedNor's RAII is open for Northern Ontario businesses — no fixed deadline, three streams."
+      "reelLine": "Canada designated the Mackenzie Valley Highway a project of national interest — a $4.2B signal for northern corridors."
     }
   ],
   "summary": {
-    "title": "Federal AI is becoming funded infrastructure",
-    "body": "Budget 2026 moves Canada from AI strategy to AI spend — $1 billion and a new central body — while technical accountability tools and grid rules catch up around the edges. For NWO, it means the AI operating environment is changing at every level: policy, power, and funding."
+    "title": "The AI supply chain just got more complex — and more Canadian",
+    "body": "Anthropic's IPO, Nvidia's leadership drama, and the US chip licensing rule all point to the same thing: the AI tools NWO businesses rely on sit inside a geopolitically charged supply chain. Canada's $1B compute fund and northern infrastructure investment are the domestic counterweight."
   },
   "captions": {
-    "carousel": "Canada's Budget 2026 moves federal AI from strategy to spend — $1 billion for a new Digital Transformation Canada, 500 megawatts of sovereign compute, and a new data safety commission. Anthropic released FlashProve, an open-source cryptographic proof of which AI model answered you. OpenAI is designing campuses to flex power during grid stress, as Ontario finalizes data centre electricity rules. COP31 opened in Turkey with Canada's delegation under scrutiny. And FedNor's AI adoption funding for Northern Ontario is open now. Link in bio for the full Signal. #ThunderBayAI #NorthernOntario #CanadaAI #AIFunding #FedNor #NWO #Budget2026",
-    "reel": "Budget 2026: $1B into federal AI, 500 MW sovereign compute. Anthropic proves which AI model answered you. OpenAI flexes the power grid. COP31 opens. FedNor RAII is open in Northern Ontario. What it means for Northwestern Ontario — link in bio. #ThunderBayAI #NorthernOntario #AICanada #NWO #FedNor",
+    "carousel": "Anthropic raised $81 billion in the largest IPO on record and started trading as ANT on Nasdaq. Nvidia's CEO resigned November 12 and was reinstated 11 days later after a US government review. Canada's AI Compute Fund reached $1 billion, with a health and life sciences call now open. The US tightened its AI chip licensing rules, effective November 19. And PM Carney designated the Mackenzie Valley Highway a project of national interest. Five moves shaping the AI and funding landscape for Northwestern Ontario. Link in bio for the full Signal. #ThunderBayAI #NorthernOntario #CanadaAI #AnthropicIPO #Nvidia #AIFunding #NWO",
+    "reel": "Anthropic's $81B IPO. Nvidia CEO resigned and came back. Canada's AI Compute Fund at $1B. US chip access rules tighten. Northern highway gets national interest status. What it means for Northwestern Ontario — link in bio. #ThunderBayAI #NorthernOntario #CanadaAI #NWO #AIFunding",
     "story": "Story frame — add a poll sticker and a link sticker to thunderbayai.com."
   }
 }
