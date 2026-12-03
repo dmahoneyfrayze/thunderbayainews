@@ -9,7 +9,7 @@ export const GRANTS_DATA = [
   {
     id: "fednor-raii",
     seoTitle: "FedNor RAII: AI funding for Northern Ontario",
-    lastVerified: "2026-07-10",
+    lastVerified: "2026-12-03",
     name: "Regional Artificial Intelligence Initiative (RAII)",
     source: "FedNor",
     maxAmount: "Varies — confirm with program",
@@ -29,7 +29,7 @@ export const GRANTS_DATA = [
   {
     id: "fednor-bsp",
     seoTitle: "FedNor BSP: up to $500K scale-up funding",
-    lastVerified: "2026-07-10",
+    lastVerified: "2026-12-03",
     name: "Business Scale-up and Productivity (BSP)",
     source: "FedNor (REGI)",
     maxAmount: "$500,000",
@@ -49,27 +49,27 @@ export const GRANTS_DATA = [
   {
     id: "fednor-rtri",
     seoTitle: "FedNor RTRI: tariff response funding",
-    lastVerified: "2026-07-10",
+    lastVerified: "2026-12-03",
     name: "Regional Tariff Response Initiative (RTRI)",
     source: "FedNor",
-    maxAmount: "$1,000,000 non-repayable (more available as repayable)",
-    coverage: "Up to 50% of costs (non-repayable to $1M); up to 75% (repayable above $1M)",
-    deadline: "Open to March 31, 2028",
+    maxAmount: "Two streams: Liquidity Assistance up to $2,000,000 non-repayable; Pivot Projects up to $1,000,000 non-repayable (more available as repayable); $20,000,000 total per business",
+    coverage: "Both streams: up to 50% of eligible costs non-repayable; Pivot Projects can add repayable funding at up to 75% above the $1M non-repayable cap (combined non-repayable capped at $3M)",
+    deadline: "Continuous Intake — Liquidity funding periods must end by March 31, 2028; Pivot projects by March 31, 2029",
     status: "Active",
     badgeType: "active",
-    description: "Helps Northern Ontario SMEs hurt by trade tariffs diversify markets, boost productivity, and build supply-chain resilience. Eligible activities include technology and automation investments, supply-chain optimization, reshoring, and market development.",
+    description: "Helps Northern Ontario SMEs hurt by trade tariffs diversify markets, boost productivity, and build supply-chain resilience, through two streams: short-term Liquidity Assistance and longer Pivot Projects. Eligible activities include technology and automation investments, supply-chain optimization, reshoring, and market development.",
     eligibility: {
       location: "Northern Ontario",
-      businessType: "Incorporated SMEs, including Indigenous businesses",
-      excludes: "Retail businesses; tourism sector",
-      requirements: "Minimum 5 full-time employees; viable operations 3+ consecutive years; show negative tariff impact (or 25%+ sales in tariff-affected markets)."
+      businessType: "Incorporated for-profit businesses, including Indigenous businesses, with at least $1M in annual revenue in one of the last two fiscal years",
+      excludes: "Retail businesses; local consumer services (hotels, restaurants, utilities, healthcare, recreation); oil & gas extraction; general construction services",
+      requirements: "Business viable before March 21, 2025; demonstrate tariff impact (e.g., 25%+ of revenue tied to goods ultimately exported to the U.S.), or qualify as a transportation/professional-services business tied to a tariff-impacted exporter's supply chain."
     },
     sourceUrl: "https://fednor.canada.ca/en/our-programs/regional-tariff-response-initiative"
   },
   {
     id: "fednor-nodp-ced",
     seoTitle: "FedNor NODP: community economic development",
-    lastVerified: "2026-07-10",
+    lastVerified: "2026-12-03",
     name: "Northern Ontario Development Program — Community Economic Development",
     source: "FedNor",
     maxAmount: "Varies — confirm with program",
@@ -89,7 +89,7 @@ export const GRANTS_DATA = [
   {
     id: "noic-bbaa",
     seoTitle: "NOIC BBAA: $20,000 AI adoption grant (NWO)",
-    lastVerified: "2026-07-10",
+    lastVerified: "2026-12-03",
     name: "Building Blueprints for AI Adoption (BBAA)",
     source: "Northwestern Ontario Innovation Centre (NOIC)",
     featured: true,
@@ -103,14 +103,14 @@ export const GRANTS_DATA = [
       location: "Northwestern Ontario (Kenora, Rainy River and Thunder Bay districts). Businesses in Algoma-Manitoulin apply to the same program through SSMIC instead.",
       businessType: "Growth-oriented for-profit SMEs with a valid Canadian business number",
       excludes: "Distributors, resellers, retail-only businesses, and projects already underway",
-      requirements: "Complete a pre-application consultation and a 30/60/90-day AI Adoption Plan; contact NOIC (hussain@nwoinnovation.ca · 807-768-6682)."
+      requirements: "Complete a pre-application consultation and a 30/60/90-day AI Adoption Plan; contact NOIC (jesse@nwoinnovation.ca · 807-768-6685)."
     },
     sourceUrl: "https://www.nwoinnovation.ca/programs/bbaa/"
   },
   {
     id: "ssmic-bbaa",
     seoTitle: "SSMIC BBAA: $20,000 AI grant, Algoma-Manitoulin",
-    lastVerified: "2026-07-26",
+    lastVerified: "2026-12-03",
     name: "Building Blueprints for AI Adoption (BBAA) — Algoma-Manitoulin",
     source: "Sault Ste. Marie Innovation Centre (SSMIC)",
     maxAmount: "$20,000",
@@ -130,7 +130,7 @@ export const GRANTS_DATA = [
   {
     id: "norcat-raii-micro-grant",
     seoTitle: "NORCAT RAII micro-grant: $20,000, Sudbury",
-    lastVerified: "2026-07-26",
+    lastVerified: "2026-12-03",
     name: "RAII AI Adoption Micro-Grant",
     source: "NORCAT Innovation",
     maxAmount: "$20,000",
@@ -150,7 +150,7 @@ export const GRANTS_DATA = [
   {
     id: "noic-costarter",
     seoTitle: "NOIC Costarter: Thunder Bay & Kenora startups",
-    lastVerified: "2026-07-10",
+    lastVerified: "2026-12-03",
     name: "Costarter Accelerator",
     source: "Northwestern Ontario Innovation Centre (NOIC)",
     maxAmount: "Non-dilutive contribution + office space",
@@ -170,7 +170,7 @@ export const GRANTS_DATA = [
   {
     id: "nohfc-invest-north-launch",
     seoTitle: "NOHFC Invest North Launch: up to $200,000",
-    lastVerified: "2026-07-10",
+    lastVerified: "2026-12-03",
     name: "NOHFC Invest North — Launch",
     source: "Northern Ontario Heritage Fund Corporation (NOHFC)",
     maxAmount: "$200,000",
@@ -190,7 +190,7 @@ export const GRANTS_DATA = [
   {
     id: "nohfc-invest-north-grow",
     seoTitle: "NOHFC Invest North Grow: expansion funding",
-    lastVerified: "2026-07-10",
+    lastVerified: "2026-12-03",
     name: "NOHFC Invest North — Grow",
     source: "Northern Ontario Heritage Fund Corporation (NOHFC)",
     maxAmount: "$1,000,000 loan / $400,000 grant",
@@ -210,7 +210,7 @@ export const GRANTS_DATA = [
   {
     id: "nohfc-invest-north-innovation",
     seoTitle: "NOHFC Invest North Innovation: up to $2M",
-    lastVerified: "2026-07-10",
+    lastVerified: "2026-12-03",
     name: "NOHFC Invest North — Innovation",
     source: "Northern Ontario Heritage Fund Corporation (NOHFC)",
     maxAmount: "$2,000,000",
@@ -230,7 +230,7 @@ export const GRANTS_DATA = [
   {
     id: "nohfc-workforce-development",
     seoTitle: "NOHFC Workforce Development: internship funding",
-    lastVerified: "2026-07-10",
+    lastVerified: "2026-12-03",
     name: "NOHFC Workforce Development Program",
     source: "Northern Ontario Heritage Fund Corporation (NOHFC)",
     maxAmount: "$35,000 per internship / year",
@@ -250,7 +250,7 @@ export const GRANTS_DATA = [
   {
     id: "nrc-irap",
     seoTitle: "NRC IRAP: R&D funding for Canadian SMEs",
-    lastVerified: "2026-07-10",
+    lastVerified: "2026-12-03",
     name: "NRC Industrial Research Assistance Program (IRAP)",
     source: "National Research Council Canada (NRC)",
     maxAmount: "Varies — scoped with your NRC Industrial Technology Advisor",
@@ -270,7 +270,7 @@ export const GRANTS_DATA = [
   {
     id: "sred-tax-credit",
     seoTitle: "SR&ED tax credit: R&D refunds for Canadian SMEs",
-    lastVerified: "2026-07-10",
+    lastVerified: "2026-12-03",
     name: "Scientific Research & Experimental Development (SR&ED) Tax Incentive",
     source: "Canada Revenue Agency (CRA)",
     maxAmount: "Up to 35% refundable credit on up to $6M of eligible R&D (CCPCs)",
@@ -290,7 +290,7 @@ export const GRANTS_DATA = [
   {
     id: "futurpreneur-core-startup",
     seoTitle: "Futurpreneur: up to $75,000 startup financing",
-    lastVerified: "2026-07-10",
+    lastVerified: "2026-12-03",
     name: "Futurpreneur Canada — Core Startup",
     source: "Futurpreneur Canada",
     maxAmount: "$75,000",
@@ -310,7 +310,7 @@ export const GRANTS_DATA = [
   {
     id: "ontario-starter-company-plus",
     seoTitle: "Starter Company Plus: $5,000 Ontario grant",
-    lastVerified: "2026-07-10",
+    lastVerified: "2026-12-03",
     name: "Starter Company Plus",
     source: "Ontario · Thunder Bay & District Entrepreneur Centre",
     maxAmount: "$5,000",
@@ -330,7 +330,7 @@ export const GRANTS_DATA = [
   {
     id: "ontario-summer-company",
     seoTitle: "Summer Company: $3,000 student business grant",
-    lastVerified: "2026-07-10",
+    lastVerified: "2026-12-03",
     name: "Summer Company",
     source: "Ontario · Thunder Bay & District Entrepreneur Centre",
     maxAmount: "$3,000",
@@ -350,7 +350,7 @@ export const GRANTS_DATA = [
   {
     id: "nadf-business-loans",
     seoTitle: "NADF business loans for Indigenous entrepreneurs",
-    lastVerified: "2026-07-10",
+    lastVerified: "2026-12-03",
     name: "NADF Business Loans (incl. Microloans & Indigenous Women in Business)",
     source: "Nishnawbe Aski Development Fund (NADF), Thunder Bay",
     maxAmount: "$500,000 (up to $1M in exceptional cases)",
@@ -370,7 +370,7 @@ export const GRANTS_DATA = [
   {
     id: "thunder-bay-ventures-cfdc",
     seoTitle: "Thunder Bay Ventures: Community Futures loans",
-    lastVerified: "2026-07-10",
+    lastVerified: "2026-12-03",
     name: "Thunder Bay Ventures — Community Futures Loans",
     source: "Thunder Bay Ventures (CFDC, FedNor-funded)",
     maxAmount: "$600,000 (NWOIP) / $150,000 (term loans)",

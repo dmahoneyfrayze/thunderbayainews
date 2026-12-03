@@ -401,6 +401,59 @@ stay scheduled (review buffer). Backlog (work a couple per cycle; let engagement
     grows, and a contrast/focus-state accessibility sweep (this run addressed only the
     motion half of backlog item 6).
 
+### DONE 2026-12-03 — STANDING MONTHLY funding re-verification sweep, first since 2026-07-26
+The 2026-11-28 brief's GSC data was again too thin to act on (striking-distance empty,
+near-zero GA4 sessions — consistent with "site is early, indexing may still be pending"
+per the autopilot's own fallback rule). Checked `src/data.js` before falling back to the
+backlog and found every one of the 19 `GRANTS_DATA` entries still carried `lastVerified:
+"2026-07-10"` or `"2026-07-26"` — confirmed via `git log -p -- src/data.js` that no commit
+had touched those dates since, meaning the ROADMAP's own standing instruction ("every
+monthly run, BEFORE backlog work") had not actually executed in ~5 months despite this
+engine shipping weekly. Since "currency IS the product" for this site's trust layer, this
+was the highest-value item, full stop — ran the sweep for real:
+1. `node scripts/linkcheck-sources.mjs` — 18/19 sources OK; `nrc-irap`'s sourceUrl 403'd
+   on both the script's UA and a plain browser UA via curl, but Google's own index (`site:`
+   search) confirms the exact URL is live and current — this is nrc.canada.ca's WAF
+   blocking the datacenter IP this session runs from, not a dead link. Did not change the
+   URL. **FOLLOW-UP for next sweep:** if this 403 recurs, it's a known false-positive for
+   this source — don't treat it as drift without checking Google's index first.
+2. Re-checked all 19 programs' amounts/coverage/deadlines/eligibility against their live
+   official pages (WebFetch + WebSearch corroboration for SR&ED's rates, since the generic
+   CRA landing page doesn't state them). 17 of 19 matched the site's existing copy exactly
+   — no change beyond the `lastVerified` stamp. Two had real drift:
+   - **`fednor-rtri`** (FedNor RTRI) had restructured into two distinct streams since
+     July — Liquidity Assistance (non-repayable, up to $2M, 50%) and Pivot Projects
+     (non-repayable up to $1M at 50%, repayable above that at 75%), combined non-repayable
+     capped at $3M, $20M total per business — replacing the single "$1M non-repayable"
+     structure the site had on file. Eligibility also changed: the old "5+ full-time
+     employees, 3+ years operations" requirement is gone from the live page, replaced by
+     "$1M+ annual revenue in one of the last two fiscal years" and "viable before March 21,
+     2025"; exclusions expanded to name local consumer services, oil & gas extraction, and
+     general construction explicitly. Updated the `GRANTS_DATA` entry AND the dedicated
+     `fednor-rtri-tariff-response-northern-ontario` blog post (answer block, intro, "who
+     qualifies," funding-structure section, callout, "grant or loan," "how long is RTRI
+     open," and the source block) — the post was live with the old, now-wrong structure,
+     and proof-integrity doesn't stop at the data file once drift is found in a published
+     claim. **FOLLOW-UP:** that post's static OG image (`og-images.js` entry, alt text
+     "Up to $1M for tariff hits.") still shows the old single-amount framing baked into the
+     graphic — out of scope for a text-only sweep (needs regenerating the image asset),
+     flagging for the OG-image backlog item.
+   - **`noic-bbaa`** (NOIC BBAA): the program's listed contact changed from
+     hussain@nwoinnovation.ca to jesse@nwoinnovation.ca (807-768-6685). Updated the
+     `GRANTS_DATA` entry and the three blog posts that repeated the old email
+     (`fund-a-custom-ai-build-with-a-grant`, `bbaa-ai-adoption-grant-northwestern-ontario`
+     x2 references) — left the still-valid alternate phone number (807-768-6682) as-is in
+     posts.js since the source lists both numbers.
+3. Stamped `lastVerified: "2026-12-03"` on all 19 programs.
+Verified: `npm run lint` clean (pre-existing `no-useless-escape` warnings only), `npm run
+build` succeeded (prerendered all routes), spot-checked `dist/funding/fednor-rtri/index.html`
+and `dist/blog/fednor-rtri-tariff-response-northern-ontario/index.html` for the corrected
+figures and `dist/funding/noic-bbaa/index.html` for the new contact. **FOLLOW-UP for next
+run:** re-check GSC/GA4 thinness again; if still too thin to act on, the content-gap scan
+(beat coverage vs. the six pillars) is next per the long FOLLOW-UP chain, and the
+per-post OG-image / Lighthouse / contrast-focus accessibility items remain open from the
+2026-11-26 cycle.
+
 ## Autonomous improvement protocol (the monthly agent MUST follow)
 1. Read this ROADMAP, the STRATEGY thesis, and the current site. Pick the **single highest-value
    item from the top of the backlog** that is shippable this run (or a clear sub-step of it).
