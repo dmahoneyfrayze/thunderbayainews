@@ -1,71 +1,71 @@
 {
-  "startDate": "2026-11-30",
+  "startDate": "2026-12-07",
   "handle": "thunderbayai",
   "posts": [
     {
       "kind": "signal",
-      "issueNo": "24",
-      "dateLabel": "NOV 30",
+      "issueNo": "25",
+      "dateLabel": "DEC 07",
       "cover": {
-        "hook": "Northern Ontario's four regional innovation centres just agreed to share AI knowledge instead of each building it alone, the same week an AI pipeline found 948 new ways into Linux and Google expanded how its AI can read your own Gmail",
-        "sub": "Also this week: Amazon and Meta remain locked in a standoff over Meta's Muse AI shopping agent, and new reporting puts outstanding AI data centre debt above half a trillion dollars."
+        "hook": "An Ontario AI agent startup just raised $18 million to put AI agents inside city halls, already running in Innisfil, Ontario, the same week California began handing its own public workers discounted ChatGPT access",
+        "sub": "Also this week: eight tech giants including OpenAI and Anthropic admitted a weakness in the cryptography behind everyday online security, AWS brought a new wave of AI computing power online, and a Toronto startup raised money to cut what businesses pay for AI."
       },
       "items": [
         {
-          "tag": "THUNDER BAY",
-          "big": "4 CENTRES",
-          "bigSize": "190px",
-          "title": "Northern Ontario's four regional innovation centres, including Thunder Bay's own, agreed this week to share AI and defence procurement knowledge instead of each building it separately",
-          "body": "The Northwestern Ontario Innovation Centre in Thunder Bay is one of four Northern Ontario regional innovation centres, alongside Sault Ste. Marie's innovation centre, North Bay's Innovation Initiatives Ontario North and Sudbury's NORCAT, that agreed this week to share knowledge, tools and programming on AI and defence procurement rather than each build the same expertise alone, while each keeps its own regional mandate. NOIC executive director Richard Gemmill said the group can connect entrepreneurs to the right support and help Northern companies grow and reach new markets. The first result is an AI Guardrails and Guidelines webinar running through North Bay's FedNor-funded Ignite AI program.",
-          "tease": "Next: an AI found 948 new ways into Linux systems this month, not a hacker.",
-          "reelLine": "Four Northern Ontario innovation centres just teamed up on AI."
+          "tag": "GOVERNMENT",
+          "big": "$18M",
+          "bigSize": "200px",
+          "title": "An Ontario AI agent startup just raised $18 million to put AI agents inside city halls, and more than 200 local governments including Innisfil, Ontario already use it",
+          "body": "GovAI, based in Waterloo, Ontario, raised a $10 million Series A led by Inovia Capital this month, bringing its total funding to $18 million. Its AI agents connect to a municipality's own systems and complete routine clerical work, then hand staff a finished draft to approve rather than acting on their own. The company says more than 200 local governments across the US and Canada now use the platform, including West Vancouver, BC and Innisfil, Ontario, under one flat annual price per organization rather than a per-seat fee. Thunder Bay's own council agendas show no mention yet of AI agents for municipal work, so the question for Northwestern Ontario is no longer whether this exists, it's whether a local government here tries it first or waits.",
+          "tease": "Next: California just did something similar, but bigger, for its own state workers.",
+          "reelLine": "An Ontario startup just raised $18M for city hall AI."
+        },
+        {
+          "tag": "PUBLIC SECTOR",
+          "big": "50% OFF",
+          "bigSize": "200px",
+          "title": "California just gave its state and local government workers discounted ChatGPT Enterprise access, with no Ontario or Thunder Bay equivalent yet",
+          "body": "OpenAI announced this week that eligible California state and local agencies can get ChatGPT Enterprise with no monthly per-user platform fee and 50 percent off metered usage, with no minimum seats or spend required. The deal runs through the end of 2028 and extends an earlier federal arrangement down to state, local and tribal governments; California has a separate, similar 50 percent discount deal with Anthropic. No Canadian province or Northwestern Ontario municipality has announced anything comparable, so for now this is a model to watch, not something available here.",
+          "tease": "Next: the same week, eight tech companies including OpenAI and Anthropic admitted a weakness in the cryptography behind everyday online security.",
+          "reelLine": "California is handing public workers cheap ChatGPT access."
         },
         {
           "tag": "SECURITY",
-          "big": "3 HRS",
-          "bigSize": "200px",
-          "title": "Amazon says AI agents it caught stealing AI provider credentials fed the stolen keys straight back into more agents hunting for more keys",
-          "body": "Amazon's threat intelligence team said AI agents it observed between October 3 and November 5 searched exposed AI tools such as LiteLLM and Dify for provider credentials, tested what they found, and fed working keys back into the same framework so it could keep hunting, with moderate confidence the agents ran on the open-source Artex penetration-testing tool. In a November 13 advisory, the FBI said some intrusions using Artex moved from initial targeting to privileged access in under three hours.",
-          "tease": "Next: the AI feature Google just expanded to read your own Gmail, if you let it.",
-          "reelLine": "AI agents stole AI credentials, then used them to steal more."
-        },
-        {
-          "tag": "PRIVACY",
-          "big": "OPT-IN",
-          "bigSize": "200px",
-          "title": "Google is expanding a feature that lets its AI Mode in Search pull context from a connected Gmail and Photos, strictly opt-in and reversible",
-          "body": "Google says Personal Intelligence, available to AI Mode in Search, lets a user choose to connect apps including Gmail and Google Photos so AI Mode can give more personalized answers, with connections that can be turned on or off at any time. The company says AI Mode and Gemini do not train directly on a connected Gmail inbox or Photos library. Workspace business and education accounts cannot use it yet, and it stays a personal, opt-in choice rather than a default.",
-          "tease": "Next: the fight over whether an AI agent can shop on someone else's store at all.",
-          "reelLine": "Google's AI Mode can now read your Gmail, if you say yes."
-        },
-        {
-          "tag": "RETAIL",
-          "big": "BLOCKED",
-          "bigSize": "200px",
-          "title": "Amazon is still blocking Meta's Muse AI shopping agent from buying on Amazon.com, and the two companies remain in direct talks over it",
-          "body": "Amazon blocked Meta's Muse AI agent from completing purchases on Amazon.com after asking Meta to exclude the retailer from Muse's shopping features, a request Meta did not grant. Amazon says Muse does not identify itself as an AI agent while browsing its site and can access account information and store customer credentials, and that it remains in direct talks with Meta while declining to comment on possible legal action. Other retailers have taken the opposite approach: reporting describes Walmart welcoming Meta's shopping agent while Amazon keeps it out.",
-          "tease": "Next: the same week, reporting on just how much debt is propping up the AI data centre boom.",
-          "reelLine": "Amazon is still blocking Meta's AI shopping agent."
+          "big": "8 FIRMS",
+          "bigSize": "190px",
+          "title": "OpenAI, Anthropic and six other tech giants are pushing a faster move to new encryption standards, while separately saying the risk is not yet urgent",
+          "body": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle issued a joint statement this month backing the US government's push to adopt new NIST post-quantum cryptography standards sooner rather than later. Separately, Anthropic said its own recent cryptography research findings have no real-world consequences and cannot currently be used to carry out practical attacks, and the NSA, alongside CISA and the Office of the National Cyber Director, said AI advances do not yet pose an immediate, widespread threat to cryptographic systems. The upshot for a Thunder Bay business is that the online banking and payment systems you rely on are not broken today, but the companies running the internet's backbone are moving faster than usual, which is itself worth noticing.",
+          "tease": "Next: the raw computing power behind all of this just got bigger, on a cloud Northwestern Ontario businesses already rent from without knowing it.",
+          "reelLine": "Big tech just admitted a crack in online encryption."
         },
         {
           "tag": "INFRASTRUCTURE",
-          "big": "$500B",
+          "big": "2.6X",
           "bigSize": "200px",
-          "title": "Reporting this year puts outstanding AI data centre debt above $500 billion, with industry executives reportedly expecting only a handful of newer providers to survive",
-          "body": "Coverage through the fall has described AI data centre construction running into permitting delays, labour shortages and local opposition, with one analytics firm estimating 30 to 50 percent of projects planned for this year in the US could be delayed or cancelled. Much of the build-out depends on neoclouds, newer data centre providers that scaled quickly on debt and equity financing; Bloomberg estimates over $500 billion in outstanding AI data centre debt, and industry executives reportedly expect only seven to ten neoclouds to survive within a few years out of the hundreds now operating.",
+          "title": "NVIDIA's newest AI chips went live on Amazon's cloud this month, and NVIDIA says they deliver up to 2.6 times the compute of the last generation",
+          "body": "NVIDIA and AWS announced on December 1 that Amazon EC2 instances and UltraServers built on NVIDIA's new Vera Rubin platform are now generally available, with NVIDIA citing up to 2.3 times the compute of the prior generation for the larger systems and up to 2.6 times for the instances. These are NVIDIA's own performance figures, not independently verified. None of this hardware sits in Northwestern Ontario, it runs in US data centres, but it is the same cloud that many of the AI tools a Thunder Bay business already uses, from chatbots to image tools, ultimately rent capacity from.",
+          "tease": "Next: a Toronto startup says it can cut what businesses pay for AI, not just make it bigger.",
+          "reelLine": "AWS just got a lot more AI computing power."
+        },
+        {
+          "tag": "COST",
+          "big": "$8M",
+          "bigSize": "200px",
+          "title": "A Toronto startup spun out of the Vector Institute raised $8 million to make AI tools cheaper to run, with an early customer reporting lower costs on the same hardware",
+          "body": "AutoInference, founded by three former Vector Institute AI engineers, emerged from stealth this month with a C$8 million pre-seed round led by Staircase Ventures. Its software tunes how an AI model runs on a customer's own hardware instead of leaving that efficiency on the table; the company's own reported example, a voice AI customer, saw twice as many users on the same GPUs with 50 percent lower serving costs, figures that are company-reported and not independently verified. KPMG Canada's AI Lab is an early pilot customer. None of this changes a Northwestern Ontario business's AI bill today, but it points at where AI pricing pressure is coming from next: not bigger models, but cheaper ones to run.",
           "tease": "The throughline ->",
-          "reelLine": "AI data centre debt has passed half a trillion dollars."
+          "reelLine": "A Toronto startup wants to cut your AI bill in half."
         }
       ],
       "summary": {
-        "title": "This week: Northern Ontario's innovation centres chose to pool AI knowledge the same week the AI industry's own credentials, data access and financing kept showing their edges",
-        "body": "Thunder Bay's Northwestern Ontario Innovation Centre joined three other Northern Ontario centres this week in a new AI and defence procurement knowledge-sharing agreement, right as Amazon reported AI agents stealing and recycling AI credentials, Google expanded an opt-in way for its AI Mode to read a connected Gmail and Photos, Amazon and Meta remained at odds over Meta's Muse AI shopping agent, and new reporting put outstanding AI data centre debt above $500 billion."
+        "title": "This week: Ontario-made AI is already inside a city hall and a Vector Institute lab, while the industry that builds the AI itself kept showing where the pressure points are",
+        "body": "An Ontario startup, GovAI, raised $18 million this week for AI agents already running in Innisfil and more than 200 other local governments, the same week California started giving its own state and local workers discounted ChatGPT Enterprise access. Separately, OpenAI, Anthropic and six other tech giants backed a faster move to new encryption standards while saying the risk is not yet urgent, NVIDIA's newest AI chips went live on AWS, and a Toronto startup, AutoInference, raised $8 million to make AI cheaper to run. None of it has reached Thunder Bay yet, but the pieces, cheaper compute, cheaper government access, and a faster security timeline, are all moving in the same direction."
       },
-      "reelSub": "5 stories, one throughline: Northern Ontario chose to share AI knowledge the same week the AI industry's own credentials, data access and financing kept getting tested.",
-      "storySub": "What it means here: whether it is an innovation centre, an AI subscription, or an online store, the AI decisions reaching Northwestern Ontario are increasingly made by platforms and partnerships elsewhere, and arrive here after the fact.",
+      "reelSub": "5 stories, one throughline: Ontario-made AI is already running in a city hall and a research lab, while the industry building it kept showing its own pressure points this week.",
+      "storySub": "What it means here: the AI showing up in a city hall in Innisfil and a Toronto cost-cutting startup are both closer to Northwestern Ontario than the US cryptography and infrastructure stories, and closer than most people realize.",
       "captions": {
-        "carousel": "Thunder Bay's innovation centre just teamed up with three others on AI. The Northwestern Ontario Innovation Centre joined Sault Ste. Marie's, North Bay's and Sudbury's innovation centres this week to share AI and defence procurement knowledge instead of building it alone. The same week, Amazon reported AI agents stealing AI credentials and feeding them back into more agents, Google expanded an opt-in way for its AI Mode to read a connected Gmail and Photos, Amazon and Meta stayed locked in a standoff over Meta's Muse AI shopping agent, and new reporting put outstanding AI data centre debt above 500 billion dollars. Save this for the next time someone asks what changed in AI this week. Full rundown and sources, link in bio.\n#ThunderBayAI #NorthwesternOntario #AINews #ThunderBay",
-        "reel": "Northern Ontario's four regional innovation centres, including Thunder Bay's own, agreeing this week to share AI and defence procurement knowledge instead of each building it alone. Amazon reporting AI agents that stole AI credentials and fed them back into more agents hunting for keys. Google expanding an opt in way for its AI Mode in Search to read a connected Gmail and Photos. Amazon and Meta staying locked in a standoff over Meta's Muse AI shopping agent. And new reporting putting outstanding AI data centre debt above 500 billion dollars. This week's AI signal, in five stories.\n#ThunderBayAI #AINews #NorthernOntario #ArtificialIntelligence",
+        "carousel": "An Ontario AI startup just raised 18 million dollars for city hall AI agents, already live in Innisfil, Ontario. The same week, California began giving its own state and local government workers discounted ChatGPT Enterprise access. Separately, eight tech giants including OpenAI and Anthropic backed a faster move to new encryption standards while saying the risk isn't urgent yet, NVIDIA's newest AI chips went live on AWS, and a Toronto startup, AutoInference, raised 8 million dollars to make AI cheaper to run. Save this for the next time someone asks what changed in AI this week. Full rundown and sources, link in bio.\n#ThunderBayAI #NorthwesternOntario #AINews #Ontario",
+        "reel": "An Ontario startup raising 18 million dollars for city hall AI, already live in Innisfil. California giving its own state and local government workers discounted ChatGPT Enterprise access. Eight tech giants including OpenAI and Anthropic backing a faster move to new encryption standards. NVIDIA's newest AI chips going live on AWS. And a Toronto startup raising 8 million dollars to make AI cheaper to run. This week's AI signal, in five stories.\n#ThunderBayAI #AINews #Ontario #ArtificialIntelligence",
         "story": "Story frame, add a poll sticker and a link sticker to thunderbayai.com.",
         "followUpComment": "Full sources for this week's Signal: https://thunderbayai.com"
       }
@@ -73,53 +73,53 @@
     {
       "kind": "card",
       "pillar": "How-To",
-      "accent": "#0e7490",
+      "accent": "#0f766e",
       "cover": {
         "chip": "TRY THIS",
-        "hook": "A Northwestern Ontario shop or service business can write its holiday hours for every channel at once, with a free AI tool, instead of writing them three separate times",
-        "sub": "A free chat tool like Gemini, Microsoft Copilot or ChatGPT's free tier can turn one plain note about your hours into a social caption, a door sign line and an email auto-reply together. Here is the plain version of trying it once before the holidays."
+        "hook": "A Northwestern Ontario business with a stack of unanswered Google reviews can clear them in one sitting with a free AI tool, in its own voice, before the busiest weeks of the year",
+        "sub": "A free AI chat tool like Gemini, Microsoft Copilot or ChatGPT's free tier can turn your own short notes into draft replies to every pending Google review, matched to how you actually talk. Here is the plain version of trying it once."
       },
       "list": [
+        {
+          "title": "Open your Google Business Profile and find your unanswered reviews",
+          "body": "Most Northwestern Ontario businesses already have one; the reviews tab lists everything still waiting on a reply."
+        },
         {
           "title": "Open a free AI chat tool you already have access to",
           "body": "Gemini, Microsoft Copilot or ChatGPT's free tier all work; no new subscription needed."
         },
         {
-          "title": "Type your holiday hours and closures in plain language",
-          "body": "Rough notes are fine. List the dates you are closed, any reduced hours, and when you reopen."
+          "title": "Paste in three or four of your own real replies as examples",
+          "body": "Even short, informal ones. This is what teaches the tool your actual voice instead of a generic customer service tone."
         },
         {
-          "title": "Ask for three versions: a social caption, a door sign line, and an email auto-reply",
-          "body": "Be specific that it is for a small Northwestern Ontario business, so the tone stays plain and local, not generic."
+          "title": "Ask it to draft a reply to each pending review in that same voice",
+          "body": "Be specific about which review is good, which is a complaint, and what actually happened, so the draft matches reality."
         },
         {
-          "title": "Check every date and hour against your own calendar before you use any of it",
-          "body": "Fix anything that does not match your real hours. A wrong closing date is worse than no post at all."
-        },
-        {
-          "title": "Post, print and set the auto-reply before your first closed day",
-          "body": "Three versions done in one sitting beats writing each one separately the week you are busiest."
+          "title": "Read every draft before you post it, then post it yourself",
+          "body": "Fix anything that sounds off or gets a detail wrong. A reply that sounds like a form letter undoes the point of answering at all."
         }
       ],
       "why": {
         "title": "Why it matters",
-        "body": "A Northwestern Ontario shop or service business without a marketing team still has to write its holiday hours in three different formats every December. A free AI tool turns one plain note into all three, which is a repetitive task worth handing off at the busiest time of year."
+        "body": "A pile of unanswered Google reviews is one of the most visible signs a Northwestern Ontario business is stretched thin, and it is also one of the easiest tasks to hand off without losing your own voice, since you are the one feeding it examples."
       },
       "cta": {
-        "hook": "Still need to post your holiday hours anywhere?",
-        "commentQ": "Save this before you close for the holidays this year."
+        "hook": "Still have reviews sitting unanswered from this fall?",
+        "commentQ": "Save this before your reviews pile up again over the holidays."
       },
-      "storyCta": "Write your holiday hours for every channel at once, free, link in bio",
+      "storyCta": "Clear your unanswered Google reviews in your own voice, free, link in bio",
       "reelLines": [
-        "A free AI tool writes your holiday hours.",
-        "Type your hours once, messy notes included.",
-        "Get a caption, a sign, an email line.",
-        "Check every date against your real calendar.",
-        "Save this before you close for the holidays."
+        "A free AI tool answers Google reviews.",
+        "Feed it a few real replies first.",
+        "It drafts in your voice, not a script.",
+        "Check every draft before you post it.",
+        "Save this before reviews pile up again."
       ],
       "captions": {
-        "carousel": "A Northwestern Ontario business can write its holiday hours for every channel at once, free. A free chat tool like Gemini, Copilot or ChatGPT's free tier turns one plain note about your hours into a social caption, a door sign line and an email auto-reply together, no new subscription required. Check every date against your real calendar before you use any of it. Save this before you close for the holidays this year. Full guide in bio.\n#ThunderBayAI #TryThis #SmallBusiness #HolidayHours",
-        "story": "Story frame, link sticker to thunderbayai.com and a poll: hours written up already, or still on the to-do list?",
+        "carousel": "Thunder Bay businesses can clear unanswered Google reviews with a free AI tool, in their own voice. A free AI tool like Gemini, Copilot or ChatGPT's free tier can draft a reply to every pending review once you feed it a few of your own real examples, so it doesn't sound like a form letter. Check every draft against what actually happened before you post it yourself. Save this before your reviews pile up again over the holidays. Full guide in bio.\n#ThunderBayAI #TryThis #SmallBusiness #GoogleReviews",
+        "story": "Story frame, link sticker to thunderbayai.com and a poll: reviews all caught up, or a few sitting unanswered?",
         "followUpComment": "Try it free: https://gemini.google.com"
       },
       "source": "https://gemini.google.com"
@@ -127,192 +127,192 @@
     {
       "kind": "card",
       "pillar": "Local Spotlight",
-      "accent": "#7c3aed",
+      "accent": "#6d28d9",
       "cover": {
         "chip": "LOCAL SPOTLIGHT",
-        "hook": "Thunder Bay's Confederation College built its own AI chatbot for its website years before most local businesses had tried one, and just laid out public rules for using AI on campus",
-        "sub": "Storm Bot has answered student and public questions on the college's website since fall 2023; this fall the college paired a new AI mascot with a public Declaration on the Use of AI Tools."
+        "hook": "Thunder Bay Police Service has used an AI video analytics tool to help with investigations including a homicide and a missing persons case, after putting it through board approval and a public survey",
+        "sub": "BriefCam scans video footage the service already has for specific inputs such as a vehicle, clothing description or direction of travel, not for real-time surveillance or facial recognition on the public."
       },
-      "detailChip": "Storm Bot and the AI Use Declaration, Confederation College",
+      "detailChip": "BriefCam AI video analytics, Thunder Bay Police Service",
       "title": "What changed",
-      "body": "Confederation College in Thunder Bay built Storm Bot, an AI chatbot on its own website that answers questions from prospective and current students, staff, faculty and the public, first released in fall 2023 and since updated through at least version 1.3. This fall the college introduced Storm AI, an AI-generated digital mascot, alongside a public Declaration on the Use of AI Tools. The college's responsible AI policy names Microsoft Copilot, accessed through a user's Confederation College login, as the only generative AI tool it has formally reviewed and approved for use, and it directs staff and students not to paste college information into personal or external AI accounts.",
+      "body": "Thunder Bay Police Service's board approved BriefCam, software that uses AI to scan video footage police have already legally obtained and search it for specific inputs such as a vehicle, clothing description or direction of travel; it functions as a sorting aid rather than a decision-maker, and investigators still review the underlying footage themselves. Since putting the tool through formal board approval, a written use policy and a public survey in which 71 percent of respondents said video analytics software was a good idea, the service says it has used BriefCam to help in several investigations, including a homicide, a collision and a missing persons case, each involving public or common spaces where video already existed. It does not run real-time surveillance or facial recognition on the general public.",
       "why": {
         "title": "Why it matters",
-        "body": "Most AI coverage here is about a business adopting a vendor's tool. Confederation College did the opposite: it built its own chatbot for its own website, then published plain public rules for which AI tools staff and students can actually use and what they should keep out of them. That written policy is the part a Northwestern Ontario business or organization weighing its own AI use can borrow directly, whether or not it ever builds a chatbot of its own."
+        "body": "Most AI coverage here is about a business choosing a vendor's chatbot or marketing tool. A Thunder Bay organization putting AI through public board approval, a written use policy and a public survey before deploying it is the other half of adopting AI responsibly, the governance step a business weighing its own AI tool can borrow even without the stakes of a police investigation."
       },
       "cta": {
         "hook": "Know a Northwestern Ontario business or organization doing something similar?",
         "commentQ": "Know a Northwestern Ontario business using AI well? Tell us in the comments."
       },
-      "storyCta": "A Thunder Bay college built its own AI chatbot and wrote public rules for using AI, link in bio",
+      "storyCta": "A Thunder Bay organization put AI through public board approval before using it, link in bio",
       "reelLines": [
-        "Confederation College built its own AI chatbot.",
-        "Storm Bot has run since 2023.",
-        "This fall it added public AI use rules.",
-        "Only Copilot is approved for campus use.",
+        "Thunder Bay Police use an AI video tool.",
+        "It searches footage, it doesn't watch live.",
+        "Board approval and a public survey came first.",
+        "Investigators still review the footage themselves.",
         "Know an NWO org doing this well?"
       ],
       "captions": {
-        "carousel": "Thunder Bay's Confederation College built its own AI chatbot for its website, years before most local businesses tried one. Storm Bot has answered student and public questions since its release in fall 2023, and this fall the college introduced an AI mascot alongside a public Declaration on the Use of AI Tools. Its policy names Microsoft Copilot, through a college login, as the only generative AI tool formally approved for use, and tells staff and students to keep college information out of personal AI accounts. Know a Northwestern Ontario business using AI well? Tell us in the comments. Full story in bio.\n#ThunderBayAI #LocalSpotlight #ThunderBay #ConfederationCollege",
-        "story": "Story frame, link sticker to thunderbayai.com and a poll: did you know Thunder Bay's own college built an AI chatbot back in 2023?",
-        "followUpComment": "Source: https://confederationcollege.ca/news-events/confederation-college-unveils-storm-ai-and-ai-use-declaration"
+        "carousel": "Thunder Bay Police Service put AI through public board approval before using it. BriefCam, AI powered video analytics software, searches footage the service already has legally for specific inputs like a vehicle or clothing description, not for real time surveillance or facial recognition on the public. Since approval, the service says it has used the tool in several investigations, including a homicide, a collision and a missing persons case. Investigators still review the underlying footage themselves. Know a Northwestern Ontario business using AI well? Tell us in the comments. Full story in bio.\n#ThunderBayAI #LocalSpotlight #ThunderBay #PublicSafety",
+        "story": "Story frame, link sticker to thunderbayai.com and a poll: did you know Thunder Bay Police had AI video software approved through a public survey?",
+        "followUpComment": "Source: https://www.tbnewswatch.com/local-news/police-seeing-success-with-artificial-intelligence-video-software-8470837"
       },
-      "source": "https://confederationcollege.ca/news-events/confederation-college-unveils-storm-ai-and-ai-use-declaration"
+      "source": "https://www.tbnewswatch.com/local-news/police-seeing-success-with-artificial-intelligence-video-software-8470837"
     },
     {
       "kind": "card",
       "pillar": "AI for Business",
-      "accent": "#1d4ed8",
+      "accent": "#1e40af",
       "cover": {
         "chip": "AI FOR BUSINESS",
-        "hook": "An AI pipeline just found 948 new ways into Linux systems, a direct reminder for Northwestern Ontario's mining, forestry and manufacturing operators that still run their own on-site servers",
-        "sub": "OpenAI published results this month from an AI system built to find, exploit and help patch Linux security flaws. For an operator running its own servers instead of a fully managed cloud platform, the lesson is about patching speed, not the AI itself."
+        "hook": "OpenAI and Salesforce just linked ChatGPT directly to Salesforce's sales and service tools, a direct question for any Northwestern Ontario trades or retail business running its scheduling, invoicing or customer records through a Salesforce-connected system",
+        "sub": "The update lets ChatGPT read and act on Salesforce sales, marketing and service workflows through an updated plugin. For an operator who didn't choose Salesforce as an AI product, the question isn't whether to use it, it's what it now means for who can see your customer data."
       },
-      "detailChip": "AI-found Linux vulnerabilities, what it means for Northwestern Ontario operators running their own servers",
+      "detailChip": "OpenAI-Salesforce workflow integration, what it means for Northwestern Ontario trades and retail",
       "title": "What changed and what it means for Northwestern Ontario operators",
-      "body": "OpenAI said this month that an AI pipeline it built, working from Linux kernel community guidance, found 948 unique ways to gain root access on Linux systems, and that it is disclosing the underlying flaws and patches gradually through its Patch the Planet program with open-source maintainers, launched in June with the security firm Trail of Bits. The same research effort has already led to disclosed and patched flaws in widely used infrastructure software including Kata, Moby and gVisor. For a Northwestern Ontario mining, forestry or manufacturing operation running its own on-site servers rather than a fully managed cloud platform, the finding is less about the AI and more about patch timing: a known path to root access that is not yet patched on your own systems is a real exposure, whoever found it first.",
+      "body": "OpenAI and Salesforce said this month they are expanding their partnership so that sales, marketing and revenue operations workflows run through Salesforce can now be accessed directly inside ChatGPT and OpenAI's dots assistant, through an updated plugin. A Northwestern Ontario trades or retail business that runs its scheduling, invoicing, leads or customer service cases through a Salesforce-connected platform, directly or through a reseller, didn't choose this integration, Salesforce and OpenAI did. The practical change is convenience: a staff member could ask ChatGPT to pull up a customer's service history or draft a follow-up instead of opening Salesforce itself. The practical question is access: an outside AI tool now has a more direct path into the customer data those workflows contain, which is worth understanding before anyone in the business turns the feature on.",
       "why": {
         "title": "Why it matters here",
-        "body": "A managed cloud platform generally handles its own patching on a schedule you never see. An operator running its own Linux servers on site, common across Northwestern Ontario mining and forestry operations, owns that patching schedule directly. Research like this moves faster than most IT budgets, which is an argument for a patching cadence, not for panic."
+        "body": "A Northwestern Ontario trades or retail operator rarely picks its CRM's AI roadmap, it inherits it. Knowing that an outside AI assistant can now reach further into a platform you already use is a five minute conversation worth having with whoever manages that account, before a staff member enables a convenience feature nobody reviewed."
       },
       "cta": {
-        "hook": "Does your operation know how quickly its own servers get patched after a Linux flaw is disclosed?",
-        "commentQ": "Which would help more at your operation: a faster patch cycle, or just knowing your current one?"
+        "hook": "Does your business know what AI features are already turned on inside your CRM or scheduling tool?",
+        "commentQ": "Would you want to know before a feature like this turns on, or after?"
       },
-      "storyCta": "What an AI-found Linux flaw means for Northwestern Ontario operators running their own servers, link in bio",
+      "storyCta": "What OpenAI and Salesforce linking up means for Northwestern Ontario trades and retail, link in bio",
       "reelLines": [
-        "An AI found 948 new ways into Linux.",
-        "It's disclosing them slowly through Patch the Planet.",
-        "Managed cloud platforms patch on their own schedule.",
-        "Running your own servers means owning that schedule.",
-        "Know your own operation's patch cycle?"
+        "ChatGPT can now reach into Salesforce tools.",
+        "You didn't choose this integration, they did.",
+        "It's convenient: pull up a customer in chat.",
+        "It's also an outside AI touching your data.",
+        "Know what's turned on in your own CRM?"
       ],
       "captions": {
-        "carousel": "Northwestern Ontario's mining, forestry and manufacturing operators just got a Linux patching reminder. An AI pipeline OpenAI built found 948 new ways to gain root access on Linux systems this month, and is disclosing them gradually through its Patch the Planet program with open source maintainers. A managed cloud platform patches on a schedule you never see; an operator running its own on-site servers owns that schedule directly. Which would help more at your operation, a faster patch cycle or just knowing your current one. Full breakdown in bio.\n#ThunderBayAI #AIforBusiness #Mining #NorthwesternOntario",
-        "story": "Story frame, link sticker to thunderbayai.com and a poll: does your operation know its own Linux patch cycle?",
-        "followUpComment": "Source: https://openai.com/index/a-thousand-fewer-paths-to-root/"
+        "carousel": "Northwestern Ontario trades and retail businesses just inherited a new AI integration. OpenAI and Salesforce linked ChatGPT directly to Salesforce's sales and service tools this month. A business running scheduling, invoicing or customer records through a Salesforce connected system didn't choose this integration, Salesforce and OpenAI did. The convenience is real: pulling up a customer's history inside a chat instead of switching apps. So is the question of who else can now reach that data. Would you want to know before a feature like this turns on, or after. Full breakdown in bio.\n#ThunderBayAI #AIforBusiness #Retail #NorthwesternOntario",
+        "story": "Story frame, link sticker to thunderbayai.com and a poll: know what AI features are already on in your own CRM?",
+        "followUpComment": "Source: https://openai.com/index/expanding-our-salesforce-partnership"
       },
-      "source": "https://openai.com/index/a-thousand-fewer-paths-to-root/"
+      "source": "https://openai.com/index/expanding-our-salesforce-partnership"
     },
     {
       "kind": "card",
       "pillar": "Funding",
-      "accent": "#0891b2",
+      "accent": "#0369a1",
       "cover": {
         "chip": "FUNDING FRIDAY",
-        "hook": "A federal program most Northwestern Ontario businesses already know by name, NRC IRAP, now runs an AI Assist stream for companies building or adopting AI",
-        "sub": "IRAP pairs direct financial contributions for R&D with advice from an NRC Industrial Technology Advisor. Confirm eligibility and current funding with your advisor before applying."
+        "hook": "A Northern Ontario program will cover up to half the cost, to a cap of $2 million, for a Northwestern Ontario business developing or commercializing new AI technology",
+        "sub": "NOHFC's Invest North Innovation stream funds R&D, prototyping, testing and commercialization, continuous intake. Confirm eligibility and current terms with NOHFC before applying."
       },
-      "detailChip": "NRC Industrial Research Assistance Program (IRAP), AI Assist stream",
+      "detailChip": "NOHFC Invest North, Innovation stream",
       "title": "Who it's for and how it works",
-      "body": "The National Research Council's Industrial Research Assistance Program is Canada's flagship innovation funding for small and medium businesses developing or commercializing technology products and services, with streams that include Core, AI Assist and Clean Technology. It combines financial contributions toward eligible R&D costs with advice from an assigned NRC Industrial Technology Advisor, available to incorporated, for-profit companies with up to 500 full-time employees across Canada, including Northwestern Ontario. Sole proprietorships, partnerships, cooperatives and projects without real commercialization potential do not qualify. There is continuous intake, but the program asks applicants to engage an Industrial Technology Advisor first, at 1-877-994-4727, since funding amounts are scoped individually rather than fixed.",
+      "body": "The Northern Ontario Heritage Fund Corporation's Invest North Innovation stream supports research, development and commercialization of new technologies in Northern Ontario, covering technical labour, prototyping, testing and certification, IP protection and commercialization-tied marketing, up to 50 percent of eligible costs, capped at $500,000 for R&D alone or $2,000,000 for combined R&D, demonstration and commercialization. A private-sector business must be the lead applicant, though it can apply partnered with an academic or research institution, and total government funding across all sources cannot exceed 75 percent of eligible costs. Internal-efficiency-only projects, land purchases and working capital are not eligible. Intake is continuous.",
       "why": {
         "title": "Why it matters",
-        "body": "A Northwestern Ontario business building its own AI feature, not just adopting someone else's tool, usually needs this program rather than the adoption grants aimed at smaller off-the-shelf projects. Confirm eligibility and scope directly with an NRC Industrial Technology Advisor before applying; this is guidance, not a guarantee."
+        "body": "A Northwestern Ontario business building its own AI technology, not just adopting one someone else built, is the kind of project this stream is built for. Confirm your project's eligibility and current terms directly with NOHFC before applying; this is guidance, not a guarantee."
       },
       "cta": {
-        "hook": "Building your own AI feature instead of just buying a subscription?",
-        "commentQ": "Would R&D funding or an advisor's advice help your project more right now?"
+        "hook": "Building your own AI technology instead of buying someone else's?",
+        "commentQ": "Would R&D funding or a research partner help your project more right now?"
       },
-      "storyCta": "A federal program runs an AI Assist stream for companies building AI, link in bio",
+      "storyCta": "A Northern Ontario program covers up to $2 million for new AI technology, link in bio",
       "reelLines": [
-        "NRC IRAP runs an AI Assist stream.",
-        "It funds R&D, not off the shelf tools.",
-        "Up to 500 employees, incorporated, for profit.",
-        "Funding amounts are scoped with your own advisor.",
-        "Confirm eligibility with NRC before you apply."
+        "NOHFC funds new AI technology in the North.",
+        "Up to 2 million dollars, 50 percent covered.",
+        "A private business must lead the project.",
+        "Working capital and land purchases don't qualify.",
+        "Confirm eligibility with NOHFC before you apply."
       ],
       "captions": {
-        "carousel": "Northwestern Ontario businesses already know NRC IRAP by name, and it now runs an AI Assist stream. It combines direct R&D funding with advice from an assigned NRC Industrial Technology Advisor, open to incorporated, for-profit companies with up to 500 employees; sole proprietorships and projects without real commercialization potential do not qualify. Funding amounts are scoped individually, so engage an advisor before applying. Confirm eligibility and current terms with NRC. Link in bio.\n#ThunderBayAI #FundingFriday #IRAP #NorthwesternOntario",
-        "story": "Story frame, link sticker to thunderbayai.com and a poll: building your own AI feature, or still choosing a tool to adopt?",
-        "followUpComment": "Program details: https://nrc.canada.ca/en/support-technology-innovation/about-nrc-industrial-research-assistance-program"
+        "carousel": "A Northern Ontario program covers up to 2 million dollars for new AI technology. NOHFC's Invest North Innovation stream will cover up to half the cost for a Northwestern Ontario business developing or commercializing new AI technology, covering technical labour, prototyping, testing, certification and commercialization-tied marketing, with intake open continuously. A private sector business must lead the application, and internal-efficiency-only projects, land purchases and working capital don't qualify. Confirm eligibility and current terms with NOHFC before applying. Link in bio.\n#ThunderBayAI #FundingFriday #NOHFC #NorthwesternOntario",
+        "story": "Story frame, link sticker to thunderbayai.com and a poll: building your own AI technology, or still choosing a tool to adopt?",
+        "followUpComment": "Program details: https://nohfc.ca/private-programs/invest-north-innovation/"
       },
-      "source": "https://nrc.canada.ca/en/support-technology-innovation/about-nrc-industrial-research-assistance-program"
+      "source": "https://nohfc.ca/private-programs/invest-north-innovation/"
     },
     {
       "kind": "card",
       "pillar": "Tips",
-      "accent": "#c2410c",
+      "accent": "#b45309",
       "cover": {
         "chip": "THE LIST",
-        "hook": "4 things the Amazon versus Meta fight over AI shopping agents means for a Northwestern Ontario online seller",
-        "sub": "Amazon is still blocking Meta's Muse AI agent from buying on Amazon.com, while Walmart is reportedly welcoming it. None of it requires selling on either platform to matter here."
+        "hook": "4 things a Toronto startup's bet on cutting AI costs means for a Northwestern Ontario business paying for AI tools",
+        "sub": "AutoInference raised 8 million dollars this month to make AI models cheaper to run on the same hardware. None of it changes your bill today, but it points at where AI pricing pressure comes from next."
       },
       "list": [
         {
-          "title": "A seller does not get to decide if an AI agent shops on their own store",
-          "body": "Amazon's block and Walmart's reported welcome are both platform-level decisions. A Northwestern Ontario business selling through Amazon, Walmart or Shopify inherits whatever that platform decides about AI shopping agents, not its own policy."
+          "title": "Your AI subscription price isn't fixed by the chatbot you use, it's fixed by what it costs to run",
+          "body": "AutoInference's whole pitch is tuning how a model runs on a customer's own hardware so it serves more users for less. If that gets cheaper industry-wide, the tools built on top of it have room to get cheaper too, eventually."
         },
         {
-          "title": "The fight is about data and identity, not whether AI shopping is useful",
-          "body": "Amazon says its concern is that Muse does not identify itself as an AI agent and can access account information and store customer credentials, not that AI agents are bad for shopping. That is the actual standard other platforms will likely be judged against."
+          "title": "This isn't a Northwestern Ontario company, and it doesn't need to be to matter here",
+          "body": "AutoInference is a Toronto startup spun out of the Vector Institute. The savings it is chasing don't stay in Toronto, they flow into whatever AI tool a Northwestern Ontario business already pays for, once vendors adopt efficiency gains like this."
         },
         {
-          "title": "Platforms are already splitting on the answer",
-          "body": "Amazon blocked Muse after Meta would not agree to exclude Amazon.com from its shopping features; reporting describes Walmart taking the opposite approach and welcoming the same agent. A Northwestern Ontario seller on multiple platforms may already face different rules on each one."
+          "title": "Its own reported numbers are a company's claim, not an independent one",
+          "body": "AutoInference says an early customer got twice the users on the same GPUs with 50 percent lower serving costs. Those figures come from the company, not an outside audit, the same caution worth applying to any vendor's performance claim."
         },
         {
-          "title": "None of this changes whether your own store should answer customers with AI, it changes who an AI agent is representing",
-          "body": "A customer service chatbot you choose and control is a different question from an outside AI agent acting on a customer's behalf inside your checkout. Northwestern Ontario sellers are likely to face both, on different timelines."
+          "title": "The lesson isn't to switch tools today, it's that AI pricing isn't settled",
+          "body": "A wave of startups chasing cheaper AI inference is a sign that today's AI subscription price is not the floor. A Northwestern Ontario business watching its own AI bill has reason to expect more competition on price, not less, over the next year or two."
         }
       ],
       "why": {
         "title": "Why it matters",
-        "body": "A Northwestern Ontario online seller does not need an opinion on Amazon versus Meta to have a stake in how this gets settled. Whichever platform you sell through will eventually set its own rule on AI shopping agents, and that rule will apply to you."
+        "body": "A Northwestern Ontario business doesn't need to switch AI vendors to benefit from this. It needs to know that the price it pays for AI tools today is being squeezed from underneath, by companies most of its customers will never hear of."
       },
       "cta": {
-        "hook": "Would an AI agent shopping on your own store site concern you, or help you?",
-        "commentQ": "Save this for the next time an AI shopping agent shows up in your own store's traffic."
+        "hook": "Watching your own AI subscription costs creep up?",
+        "commentQ": "Save this for the next time an AI tool's price changes on you."
       },
-      "storyCta": "4 things the Amazon versus Meta AI shopping fight means for a Northwestern Ontario seller, link in bio",
+      "storyCta": "4 things a Toronto AI cost-cutting startup means for your own AI bill, link in bio",
       "reelLines": [
-        "Amazon is blocking Meta's AI shopping agent.",
-        "Walmart is reportedly welcoming the same one.",
-        "Sellers don't choose, platforms do.",
-        "The real fight is data, not AI itself.",
-        "Save this before it hits your own store."
+        "A Toronto startup wants cheaper AI for everyone.",
+        "Your AI price isn't fixed, it's inherited.",
+        "Its own numbers aren't independently verified yet.",
+        "More competition on AI price is coming.",
+        "Save this before your next AI price hike."
       ],
       "captions": {
-        "carousel": "4 things the Amazon versus Meta fight over AI shopping agents means for a Northwestern Ontario online seller. Amazon is still blocking Meta's Muse AI agent from buying on Amazon.com after Meta would not agree to exclude the retailer, while reporting describes Walmart welcoming the same agent. A seller does not choose this, the platform does, and the real dispute is over data and account access, not whether AI shopping itself is useful. Save this for the next time an AI shopping agent shows up in your own store's traffic. Full list in bio.\n#ThunderBayAI #TheList #OnlineRetail #NorthwesternOntario",
-        "story": "Story frame, link sticker to thunderbayai.com and a poll: would an AI shopping agent on your own store help you or worry you?",
-        "followUpComment": "Source: https://www.axios.com/2026/09/21/amazon-meta-muse-ai-agentic-shopping"
+        "carousel": "Northwestern Ontario businesses, here's what a Toronto AI cost-cutting bet means for your AI bill. AutoInference, a Vector Institute spinout, raised 8 million dollars this month to make AI models cheaper to run on the same hardware, with an early customer reportedly seeing lower costs and more users on the same GPUs, figures that are company reported, not independently verified. None of it changes your bill today, but it points at where AI pricing pressure comes from next. Save this for the next time an AI tool's price changes on you. Full list in bio.\n#ThunderBayAI #TheList #AICosts #NorthwesternOntario",
+        "story": "Story frame, link sticker to thunderbayai.com and a poll: has an AI tool's subscription price changed on you this year?",
+        "followUpComment": "Source: https://betakit.com/autoinference-launches-with-8-million-to-get-corporate-ai-costs-under-control/"
       },
-      "source": "https://www.axios.com/2026/09/21/amazon-meta-muse-ai-agentic-shopping"
+      "source": "https://betakit.com/autoinference-launches-with-8-million-to-get-corporate-ai-costs-under-control/"
     },
     {
       "kind": "card",
       "pillar": "Mindset",
-      "accent": "#4f46e5",
+      "accent": "#4338ca",
       "cover": {
         "chip": "THE TAKE",
-        "hook": "Northern Ontario's four innovation centres chose to share AI knowledge instead of each building their own, and that choice says more about the region than the AI itself",
-        "sub": "The Northwestern Ontario Innovation Centre in Thunder Bay joined three other Northern Ontario centres this week in a plan to pool AI and defence procurement expertise. The real story for a Northwestern Ontario business is what that says about how a resource-constrained region should actually adopt AI."
+        "hook": "California just decided that cheap, official AI access for its own public workers was worth doing in the open, instead of leaving staff to quietly use free tools on their own, and that choice is the real signal for Northwestern Ontario's own local governments and institutions",
+        "sub": "OpenAI's new deal gives California's state and local agencies discounted ChatGPT Enterprise with no per-user platform fee. No Ontario government or Thunder Bay institution has done anything like it yet. The real story isn't the discount, it's the decision to make AI access official instead of improvised."
       },
       "detailChip": "The take",
-      "title": "Four innovation centres just admitted none of them can do AI alone, and that's the right call",
-      "body": "Thunder Bay's Northwestern Ontario Innovation Centre, Sault Ste. Marie's innovation centre, North Bay's Innovation Initiatives Ontario North and Sudbury's NORCAT agreed this week to share knowledge, tools and programming on AI and defence procurement rather than each build the same expertise separately, while keeping their own regional mandates. NOIC executive director Richard Gemmill framed it as connecting entrepreneurs to the right support to help Northern companies grow and reach new markets. The first result is practical, not symbolic: an AI Guardrails and Guidelines webinar running through North Bay's FedNor-funded Ignite AI program, open to businesses across the North, including Northwestern Ontario.",
+      "title": "The real lesson from California's AI deal isn't the discount, it's that someone decided",
+      "body": "OpenAI's new arrangement gives eligible California state and local agencies ChatGPT Enterprise with no monthly per-user fee and half off metered usage, through the end of 2028, extending a federal pricing model down to state, local and tribal governments. California also has a similar deal with Anthropic. No Ontario government body and no Northwestern Ontario municipality, school board or hospital network has announced anything comparable; our own watch of Thunder Bay's council agendas has turned up zero mentions of AI tools being considered formally. What California actually bought wasn't cheaper software, it was permission: a public employee there can now use a capable AI tool through an account the organization controls and is accountable for, instead of pasting work information into a personal account nobody signed off on, which is very likely already happening quietly inside Northwestern Ontario's own public institutions.",
       "why": {
         "title": "Why it matters here",
-        "body": "A region the size of Northwestern Ontario does not have four separate budgets' worth of AI expertise to spend building the same training materials four times. Four centres agreeing to split that work instead of compete over it is a quieter, more useful kind of AI adoption than another pilot project headline, and it is one a Northwestern Ontario business can actually use by showing up to the next shared webinar instead of waiting for its own centre to build one alone."
+        "body": "Every Northwestern Ontario public institution that hasn't made an official decision about AI still has one happening by default, through whatever free tool an individual employee already uses on their own account. California's move is instructive less for the price tag than for turning an unofficial habit into an official, accountable one. That is a cheaper problem to solve now than after something goes wrong."
       },
       "cta": {
-        "hook": "Would you rather your local innovation centre build its own AI training, or share it with three others to get there faster?",
-        "commentQ": "Which would you rather see: one centre building alone, or four sharing the work?"
+        "hook": "Would you rather your local public institution make an official call on AI tools, or leave it to individual staff?",
+        "commentQ": "Which would you rather see: an official AI policy, or staff left to decide on their own?"
       },
-      "storyCta": "Why four Northern Ontario innovation centres sharing AI knowledge matters more than another pilot, link in bio",
+      "storyCta": "Why California's AI deal for public workers matters more here than the discount suggests, link in bio",
       "reelLines": [
-        "Four innovation centres just teamed up on AI.",
-        "None of them can do this alone.",
-        "Thunder Bay's NOIC is one of the four.",
-        "Their first result: a shared AI webinar.",
-        "Which would you rather see, alone or shared?"
+        "California just made AI official for its workers.",
+        "No Ontario government has done this yet.",
+        "Staff already use AI quietly, on their own.",
+        "That's happening here too, right now.",
+        "Official policy, or leave it to chance?"
       ],
       "captions": {
-        "carousel": "Northern Ontario's four innovation centres just admitted none of them can do AI alone, and that's the right call. Thunder Bay's Northwestern Ontario Innovation Centre, Sault Ste. Marie's innovation centre, North Bay's Innovation Initiatives Ontario North and Sudbury's NORCAT agreed this week to share AI and defence procurement knowledge instead of each building it separately. NOIC's executive director called it a way to connect entrepreneurs to the right support and help Northern companies reach new markets. The first result is an AI Guardrails and Guidelines webinar running through North Bay's FedNor funded Ignite AI program, open across the North. Which would you rather see, one centre building alone or four sharing the work. Full take in bio.\n#ThunderBayAI #Mindset #NorthernOntario #AIAdoption",
-        "story": "Story frame, link sticker to thunderbayai.com and a poll: one innovation centre building AI training alone, or four sharing the work?",
-        "followUpComment": "Source: https://www.tbnewswatch.com/local-news/defence-procurement-ai-adoption-driver-behind-new-innovation-consortium-13066619"
+        "carousel": "Northwestern Ontario's own public institutions should notice what California just did. California decided cheap, official AI access for its own public workers was worth doing in the open. OpenAI's new deal gives the state's agencies discounted ChatGPT Enterprise with no per-user platform fee, no minimum spend, through 2028. No Ontario government or Thunder Bay institution has announced anything like it, and our own watch of Thunder Bay council agendas has found zero formal mentions of AI tools being considered. The real purchase isn't cheaper software, it's permission: an accountable account instead of staff quietly using a personal one. Which would you rather see here, an official policy or staff left to decide on their own. Full take in bio.\n#ThunderBayAI #Mindset #PublicSector #NorthwesternOntario",
+        "story": "Story frame, link sticker to thunderbayai.com and a poll: should local public institutions set an official AI policy, or leave it to staff?",
+        "followUpComment": "Source: https://openai.com/index/expanding-ai-access-california-government"
       },
-      "source": "https://www.tbnewswatch.com/local-news/defence-procurement-ai-adoption-driver-behind-new-innovation-consortium-13066619"
+      "source": "https://openai.com/index/expanding-ai-access-california-government"
     }
   ]
 }
