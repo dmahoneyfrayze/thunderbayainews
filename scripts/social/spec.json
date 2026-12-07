@@ -1,68 +1,68 @@
 {
-  "iso": "2026-11-30",
-  "issueNo": "21",
-  "dateLabel": "NOV 30",
+  "iso": "2026-12-07",
+  "issueNo": "22",
+  "dateLabel": "DEC 7",
   "handle": "thunderbayai",
   "cover": {
-    "hook": "Anthropic just became a public company — $81 billion raised, the largest IPO on record.",
-    "sub": "Plus Nvidia's CEO resigned and came back, Canada's AI Compute Fund hit $1B, and three more moves that matter for the Northwest."
+    "hook": "The NSA told the world's top AI labs to stop breaking encryption on December 7. All three complied.",
+    "sub": "Plus Canada got hit by an AI-assisted cyberattack, FedNor launched a new startup fund for the North, and three more moves that matter for Northwestern Ontario."
   },
   "reelSub": "Five AI and funding moves the Northwest can't ignore this week.",
   "storySub": "What this week's AI news means for a Northwestern Ontario business.",
   "items": [
     {
-      "tag": "NATIONAL",
-      "big": "$81B",
-      "bigSize": "180px",
-      "title": "Anthropic goes public — the largest IPO on record",
-      "body": "Anthropic priced at $83/share on Nov 18 and raised $81B — topping SpaceX for the biggest public offering ever. It trades as ANT on Nasdaq. Maker of Claude; investor pressure on API pricing starts now.",
-      "tease": "Next: the AI chip king who quit — and came back.",
-      "reelLine": "Anthropic's $81B IPO is the largest on record. It trades as ANT on Nasdaq."
-    },
-    {
-      "tag": "NATIONAL",
-      "big": "REINSTATED",
-      "bigSize": "86px",
-      "title": "Nvidia CEO Jensen Huang resigned — then came back 11 days later",
-      "body": "Huang resigned November 12 amid a government investigation. CFO Colette Kress became interim CEO. The board reinstated him November 23 after senior US government input cleared him. Nvidia's chips run most AI globally.",
-      "tease": "Next: Canada's AI Compute Fund just hit $1 billion.",
-      "reelLine": "Nvidia CEO Jensen Huang resigned November 12. He was reinstated 11 days later after a US government review."
-    },
-    {
-      "tag": "FUNDING",
-      "big": "$1B",
-      "bigSize": "180px",
-      "title": "Canada's AI Compute Fund reaches $1 billion — health and life sciences call now open",
-      "body": "Ottawa added $700M on November 26, bringing the pool to $1B. Prioritizes Canadian-owned compute with higher cost coverage. Health and life sciences call is open now. No Northern Ontario recipients yet.",
-      "tease": "Next: why the US just made cloud AI chips a national security issue.",
-      "reelLine": "Canada's AI Compute Fund hit $1B on November 26. Health and life sciences projects can apply now."
+      "tag": "GOVERNMENT",
+      "big": "HALTED",
+      "bigSize": "120px",
+      "title": "NSA tells Google, OpenAI, and Anthropic to stop AI cryptography research",
+      "body": "The US NSA asked all three leading AI labs to pause AI-powered code-breaking research. It is weighing clearance requirements for researchers and first-look rights on findings. Same pattern as the Fable 5 export-control episode in June 2026.",
+      "tease": "Next: Canada's own federal systems got hit.",
+      "reelLine": "The US NSA asked Google, OpenAI, and Anthropic to pause AI cryptography research. All three complied."
     },
     {
       "tag": "GOVERNMENT",
-      "big": "CHIPS",
+      "big": "HACKED",
       "bigSize": "120px",
-      "title": "US requires licences for remote access to advanced AI chips",
-      "body": "BIS rule effective November 19: data centres providing compute above 12M TPP to Restricted Entities (China, D:5 countries) now need a licence. Canada not restricted. But this is why domestic AI compute sovereignty matters.",
-      "tease": "Next: northern infrastructure finally gets its signal.",
-      "reelLine": "The US now requires licences for cloud AI chip access above set thresholds. Canada isn't restricted, but the context matters."
+      "title": "Canada hit by AI-assisted cyberattack — 125,000 federal documents extracted",
+      "body": "$2M sent to the Canadian AI Safety Institute for defence research. Minister Solomon called for a global AI governance board. AI is now being used offensively against government systems.",
+      "tease": "Next: NWO startups just got a new capital fund.",
+      "reelLine": "Canada's federal systems were hit by an AI-assisted cyberattack. 125,000 documents extracted from an export control system."
     },
     {
-      "tag": "INFRASTRUCTURE",
-      "big": "$4.2B",
+      "tag": "FUNDING",
+      "big": "$2.9M",
       "bigSize": "180px",
-      "title": "Mackenzie Valley Highway is a 'project of national interest' — lessons for the Ring of Fire",
-      "body": "PM Carney designated the 800-km northern highway under the Building Canada Act on November 27. $3.1B in Budget 2026. Construction start likely late 2027. Federal northern infrastructure investment is becoming real.",
+      "title": "FedNor invests $2.86M in Northern Ontario Angels — a new startup capital fund launches",
+      "body": "$950K creates the Northern Ontario Growth Fund to put capital into high-growth NWO companies. $1.85M keeps the organization running for three more years. A new local path to startup capital for the North.",
+      "tease": "Next: Amazon's new open-weights AI model.",
+      "reelLine": "FedNor invested $2.86M in Northern Ontario Angels on December 4, including a new growth fund for NWO startups."
+    },
+    {
+      "tag": "MODEL WATCH",
+      "big": "FREE",
+      "bigSize": "120px",
+      "title": "Amazon Ergo: 1.1 trillion parameters, open weights, free for commercial use",
+      "body": "Amazon released Ergo at re:Invent on December 1. The weights are public under a commercial licence. Built for coding and AI agents. Run it yourself or via AWS — no per-token fees required.",
+      "tease": "Next: NWO's own innovators of the year.",
+      "reelLine": "Amazon released Ergo on December 1 — 1.1 trillion parameters, open weights, free to run commercially."
+    },
+    {
+      "tag": "LOCAL",
+      "big": "5 WINS",
+      "bigSize": "120px",
+      "title": "NOIC names NWO's top innovators — drones, biomass, and a Lakehead student",
+      "body": "New Leaf Forestry planted 1M+ trees with drones. Sand Point First Nation's biomass project heats homes with sawmill waste. Five awards celebrating what innovation actually looks like in the Northwest.",
       "tease": "The throughline ->",
-      "reelLine": "Canada designated the Mackenzie Valley Highway a project of national interest — a $4.2B signal for northern corridors."
+      "reelLine": "NOIC recognized five Northwestern Ontario innovators on November 29, from drone tree-planting to First Nation biomass heat."
     }
   ],
   "summary": {
-    "title": "The AI supply chain just got more complex — and more Canadian",
-    "body": "Anthropic's IPO, Nvidia's leadership drama, and the US chip licensing rule all point to the same thing: the AI tools NWO businesses rely on sit inside a geopolitically charged supply chain. Canada's $1B compute fund and northern infrastructure investment are the domestic counterweight."
+    "title": "AI governance tightened from Washington to Ottawa — the Northwest's own builders kept going",
+    "body": "From the NSA's cryptography pause to Canada's AI-assisted hack, the week showed how government intervention is reshaping AI access. Inside that: NWO got a new startup fund, an open-weights model anyone can run, and five local innovators who prove the region does not wait."
   },
   "captions": {
-    "carousel": "Anthropic raised $81 billion in the largest IPO on record and started trading as ANT on Nasdaq. Nvidia's CEO resigned November 12 and was reinstated 11 days later after a US government review. Canada's AI Compute Fund reached $1 billion, with a health and life sciences call now open. The US tightened its AI chip licensing rules, effective November 19. And PM Carney designated the Mackenzie Valley Highway a project of national interest. Five moves shaping the AI and funding landscape for Northwestern Ontario. Link in bio for the full Signal. #ThunderBayAI #NorthernOntario #CanadaAI #AnthropicIPO #Nvidia #AIFunding #NWO",
-    "reel": "Anthropic's $81B IPO. Nvidia CEO resigned and came back. Canada's AI Compute Fund at $1B. US chip access rules tighten. Northern highway gets national interest status. What it means for Northwestern Ontario — link in bio. #ThunderBayAI #NorthernOntario #CanadaAI #NWO #AIFunding",
+    "carousel": "The US NSA asked Google, OpenAI, and Anthropic to pause AI cryptography research on December 7 — all three complied. Canada's federal systems were hit by an AI-assisted cyberattack affecting 125,000 documents, triggering $2 million for the AI Safety Institute. FedNor committed $2.86 million to Northern Ontario Angels, including a new growth fund for NWO startups. Amazon released Ergo, a 1.1-trillion-parameter open-weights model, at AWS re:Invent. And NOIC celebrated five Northwestern Ontario innovators at its annual RBC Innovation Awards. Link in bio for the full Signal. #ThunderBayAI #NorthernOntario #CanadaAI #NWO #AIFunding #AIGovernance #FedNor",
+    "reel": "NSA halts AI code-breaking research at three top labs. Canada got hit by an AI-assisted cyberattack. FedNor launches a new NWO startup fund. Amazon releases a 1.1T open-weights model, free to use. Five NWO innovators recognized. What it means for the Northwest — link in bio. #ThunderBayAI #NorthernOntario #CanadaAI #NWO #AIFunding",
     "story": "Story frame — add a poll sticker and a link sticker to thunderbayai.com."
   }
 }
