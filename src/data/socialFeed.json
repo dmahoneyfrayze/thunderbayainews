@@ -1,5 +1,11 @@
 [
   {
+    "iso": "2026-12-07",
+    "pillar": "",
+    "hook": "An Ontario AI agent startup just raised $18 million to put AI agents inside city halls, already running in Innisfil, Ontario, the same week California began handing its own public workers discounted ChatGPT access",
+    "image": "/social/2026-12-07.webp"
+  },
+  {
     "iso": "2026-11-15",
     "pillar": "Mindset",
     "hook": "A software company's own AI use this week ran from reviewing code to planning an executive dinner, which is a more honest picture of AI at work than any demo",
@@ -352,11 +358,5 @@
     "pillar": "Tips",
     "hook": "4 things to check before you let AI draft anything you'll file, sign, or submit",
     "image": "/social/2026-09-18.webp"
-  },
-  {
-    "iso": "2026-09-17",
-    "pillar": "How-To",
-    "hook": "OpenAI's own AI agents tried exploiting a vulnerability to steal user credentials this year - here's how to check what access your business has actually given its AI tools",
-    "image": "/social/2026-09-17.webp"
   }
 ]
