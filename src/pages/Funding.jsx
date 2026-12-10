@@ -15,7 +15,7 @@ const count = GRANTS_DATA.length;
 export default function Funding() {
   useDocumentMeta({
     title: `AI & business grants, Northwestern Ontario | Thunder Bay AI`,
-    description: `A verified, source-linked list of ${count} AI, technology, and business funding programs open to Northwestern Ontario — FedNor RAII, NOIC BBAA, NOHFC Invest North, NRC IRAP, SR&ED and more. Confirm eligibility with each program.`,
+    description: `A verified, source-linked list of ${count} AI, technology, and business funding programs open to Northwestern Ontario. Confirm eligibility with each program.`,
     path: '/funding',
   });
 
