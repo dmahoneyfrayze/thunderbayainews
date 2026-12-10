@@ -1,5 +1,11 @@
 [
   {
+    "iso": "2026-12-08",
+    "pillar": "How-To",
+    "hook": "A Northwestern Ontario business with a stack of unanswered Google reviews can clear them in one sitting with a free AI tool, in its own voice, before the busiest weeks of the year",
+    "image": "/social/2026-12-08.webp"
+  },
+  {
     "iso": "2026-12-07",
     "pillar": "",
     "hook": "An Ontario AI agent startup just raised $18 million to put AI agents inside city halls, already running in Innisfil, Ontario, the same week California began handing its own public workers discounted ChatGPT access",
@@ -352,11 +358,5 @@
     "pillar": "Local Spotlight",
     "hook": "Thunder Bay's regional hospital rolled out a digital care platform across 14 clinical areas in 16 months - and reports it's cut hospital stays and ER visits since",
     "image": "/social/2026-09-19.webp"
-  },
-  {
-    "iso": "2026-09-18",
-    "pillar": "Tips",
-    "hook": "4 things to check before you let AI draft anything you'll file, sign, or submit",
-    "image": "/social/2026-09-18.webp"
   }
 ]
