@@ -454,6 +454,32 @@ run:** re-check GSC/GA4 thinness again; if still too thin to act on, the content
 per-post OG-image / Lighthouse / contrast-focus accessibility items remain open from the
 2026-11-26 cycle.
 
+### DONE 2026-12-10 — `/funding/` meta description trim (commit `1540e68`)
+The 2026-12-05 brief had real, non-thin GSC data this cycle (striking-distance queries
+section was still empty, but GSC top-pages was not). `/funding/` stood out: 45 impressions,
+position 15.5, only 2.2% CTR (1 click) — the second-highest-impression page on the site after
+the homepage, well below the CTR peer pages get at similar positions. Root cause matched the
+same over-length-snippet pattern already fixed site-wide on Signal posts, `/about/`, `/blog/`,
+and 56 Journal posts via `metaDescription`/title trims (2026-08-20 through 2026-10-29): this
+page's `description` in `Funding.jsx` (also reused verbatim for `og:description` and
+`twitter:description` via `useDocumentMeta`) ran 222 characters, well past Google's ~155-160
+char snippet limit, truncating mid-clause ("...NRC IRAP, SR&ED and m..."). It was missed by
+the earlier batch audit because that only covered `src/data/posts.js`, not static page
+components like `Funding.jsx`/`About.jsx`/`Home.jsx`. Trimmed to 151 chars, kept the program
+count dynamic (`${count}`) and the existing "confirm eligibility with each program" framing —
+no new claims, no title change (title was already 59 chars, within convention). Verified in
+the prerendered output (`dist/funding/index.html`'s `<meta name="description">` and
+`og:description` both show the trimmed text), `npm run lint` clean (pre-existing
+`no-useless-escape` warnings only), `npm run build` succeeded.
+**FOLLOW-UP:** re-check `/funding/`'s GSC CTR in 3-4 briefs once Google re-crawls. Also worth
+a one-off audit of the OTHER static page components (`Home.jsx`, `About.jsx`,
+`FundingProgram.jsx`, `LegalPage.jsx`) for the same over-length-description pattern, since the
+2026-09-10 batch audit never covered non-`posts.js` pages — `Home.jsx`'s description was
+flagged as over-length back on 2026-10-29 but out of scope that run since the homepage wasn't
+zero-CTR; worth closing now given this page's 222-char miss. If `/funding/`'s CTR doesn't move
+after re-crawl, the content-gap scan (beat coverage vs. the six pillars) remains the next
+lever per the long-standing FOLLOW-UP chain.
+
 ## Autonomous improvement protocol (the monthly agent MUST follow)
 1. Read this ROADMAP, the STRATEGY thesis, and the current site. Pick the **single highest-value
    item from the top of the backlog** that is shippable this run (or a clear sub-step of it).
