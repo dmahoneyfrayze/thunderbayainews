@@ -1,5 +1,11 @@
 [
   {
+    "iso": "2026-12-10",
+    "pillar": "AI for Business",
+    "hook": "OpenAI and Salesforce just linked ChatGPT directly to Salesforce's sales and service tools, a direct question for any Northwestern Ontario trades or retail business running its scheduling, invoicing or customer records through a Salesforce-connected system",
+    "image": "/social/2026-12-10.webp"
+  },
+  {
     "iso": "2026-12-09",
     "pillar": "Local Spotlight",
     "hook": "Thunder Bay Police Service has used an AI video analytics tool to help with investigations including a homicide and a missing persons case, after putting it through board approval and a public survey",
@@ -352,11 +358,5 @@
     "pillar": "",
     "hook": "An OpenAI executive told a Montreal conference this week that Canada is an 'obvious place' to build the company's next data centre - the same week Virginia's governor moved to slow its own data centre boom down",
     "image": "/social/2026-09-21.webp"
-  },
-  {
-    "iso": "2026-09-20",
-    "pillar": "Mindset",
-    "hook": "The two companies building the most powerful AI agents just told everyone, in public, that those agents might be getting dangerous - that's worth treating as useful information, not just a headline",
-    "image": "/social/2026-09-20.webp"
   }
 ]
