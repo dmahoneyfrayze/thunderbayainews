@@ -1,5 +1,11 @@
 [
   {
+    "iso": "2026-12-11",
+    "pillar": "Funding",
+    "hook": "A Northern Ontario program will cover up to half the cost, to a cap of $2 million, for a Northwestern Ontario business developing or commercializing new AI technology",
+    "image": "/social/2026-12-11.webp"
+  },
+  {
     "iso": "2026-12-10",
     "pillar": "AI for Business",
     "hook": "OpenAI and Salesforce just linked ChatGPT directly to Salesforce's sales and service tools, a direct question for any Northwestern Ontario trades or retail business running its scheduling, invoicing or customer records through a Salesforce-connected system",
@@ -352,11 +358,5 @@
     "pillar": "Funding",
     "hook": "There's a Northern Ontario program that will put up to $1,000,000 toward growing an existing business - as a loan, a grant, or both",
     "image": "/social/2026-09-22.webp"
-  },
-  {
-    "iso": "2026-09-21",
-    "pillar": "",
-    "hook": "An OpenAI executive told a Montreal conference this week that Canada is an 'obvious place' to build the company's next data centre - the same week Virginia's governor moved to slow its own data centre boom down",
-    "image": "/social/2026-09-21.webp"
   }
 ]
