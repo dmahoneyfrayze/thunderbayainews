@@ -1,68 +1,68 @@
 {
-  "iso": "2026-12-07",
-  "issueNo": "22",
-  "dateLabel": "DEC 7",
+  "iso": "2026-12-14",
+  "issueNo": "23",
+  "dateLabel": "DEC 14",
   "handle": "thunderbayai",
   "cover": {
-    "hook": "The NSA told the world's top AI labs to stop breaking encryption on December 7. All three complied.",
-    "sub": "Plus Canada got hit by an AI-assisted cyberattack, FedNor launched a new startup fund for the North, and three more moves that matter for Northwestern Ontario."
+    "hook": "OpenAI says it solved the Riemann Hypothesis. A University of Waterloo researcher verified the proof — all 1,083 files passed.",
+    "sub": "Plus a new reasoning model, the AI CEO named Person of the Year, a call for legal limits on AI, and Thunder Bay's new 311 service."
   },
-  "reelSub": "Five AI and funding moves the Northwest can't ignore this week.",
-  "storySub": "What this week's AI news means for a Northwestern Ontario business.",
+  "reelSub": "Five AI and local moves the Northwest can't ignore this week.",
+  "storySub": "What this week's AI and local news means for a Northwestern Ontario business.",
   "items": [
     {
-      "tag": "GOVERNMENT",
-      "big": "HALTED",
+      "tag": "NATIONAL",
+      "big": "PROVED?",
       "bigSize": "120px",
-      "title": "NSA tells Google, OpenAI, and Anthropic to stop AI cryptography research",
-      "body": "The US NSA asked all three leading AI labs to pause AI-powered code-breaking research. It is weighing clearance requirements for researchers and first-look rights on findings. Same pattern as the Fable 5 export-control episode in June 2026.",
-      "tease": "Next: Canada's own federal systems got hit.",
-      "reelLine": "The US NSA asked Google, OpenAI, and Anthropic to pause AI cryptography research. All three complied."
-    },
-    {
-      "tag": "GOVERNMENT",
-      "big": "HACKED",
-      "bigSize": "120px",
-      "title": "Canada hit by AI-assisted cyberattack — 125,000 federal documents extracted",
-      "body": "$2M sent to the Canadian AI Safety Institute for defence research. Minister Solomon called for a global AI governance board. AI is now being used offensively against government systems.",
-      "tease": "Next: NWO startups just got a new capital fund.",
-      "reelLine": "Canada's federal systems were hit by an AI-assisted cyberattack. 125,000 documents extracted from an export control system."
-    },
-    {
-      "tag": "FUNDING",
-      "big": "$2.9M",
-      "bigSize": "180px",
-      "title": "FedNor invests $2.86M in Northern Ontario Angels — a new startup capital fund launches",
-      "body": "$950K creates the Northern Ontario Growth Fund to put capital into high-growth NWO companies. $1.85M keeps the organization running for three more years. A new local path to startup capital for the North.",
-      "tease": "Next: Amazon's new open-weights AI model.",
-      "reelLine": "FedNor invested $2.86M in Northern Ontario Angels on December 4, including a new growth fund for NWO startups."
+      "title": "OpenAI claims proofs of the Riemann Hypothesis and two other unsolved problems",
+      "body": "12 manuscripts published December 12. A University of Waterloo researcher checked all 1,083 Lean proof files — they compile. Peer review still ahead.",
+      "tease": "Next: a new OpenAI model that works on tasks for hours.",
+      "reelLine": "OpenAI published 12 math manuscripts claiming to prove the Riemann Hypothesis. A U of Waterloo researcher verified the formal proof compiles."
     },
     {
       "tag": "MODEL WATCH",
-      "big": "FREE",
+      "big": "$8/M",
+      "bigSize": "180px",
+      "title": "GPT-6.3 Astra: multi-hour task mode, $8/M in, $40/M out",
+      "body": "OpenAI's new flagship reasoning model launched December 11. It can work on a complex task autonomously for hours. API pricing confirmed: $8 per million input tokens.",
+      "tease": "Next: who TIME named Person of the Year.",
+      "reelLine": "OpenAI released GPT-6.3 Astra on December 11 — multi-hour task mode, 1.05M token context, $8 per million input tokens in the API."
+    },
+    {
+      "tag": "NATIONAL",
+      "big": "TIME",
       "bigSize": "120px",
-      "title": "Amazon Ergo: 1.1 trillion parameters, open weights, free for commercial use",
-      "body": "Amazon released Ergo at re:Invent on December 1. The weights are public under a commercial licence. Built for coding and AI agents. Run it yourself or via AWS — no per-token fees required.",
-      "tease": "Next: NWO's own innovators of the year.",
-      "reelLine": "Amazon released Ergo on December 1 — 1.1 trillion parameters, open weights, free to run commercially."
+      "title": "Anthropic CEO Dario Amodei named TIME's 2026 Person of the Year",
+      "body": "Named December 10. TIME's profile reveals Anthropic withheld model Mythos — deemed too dangerous to release — at a cost of billions in lost revenue.",
+      "tease": "Next: Microsoft's president wants legal limits on AI.",
+      "reelLine": "TIME named Anthropic CEO Dario Amodei its 2026 Person of the Year on December 10. The profile reveals Anthropic withheld a model over security risks."
+    },
+    {
+      "tag": "GOVERNMENT",
+      "big": "LIMITS",
+      "bigSize": "120px",
+      "title": "Microsoft's Brad Smith calls for governments to legally restrict the most dangerous AI",
+      "body": "December 8 speech and essay: mandatory model evaluations, know-your-customer for cloud providers, government authority to halt a dangerous model. AI is 'slipping beyond our control.'",
+      "tease": "Next: Thunder Bay's new city contact service.",
+      "reelLine": "Microsoft President Brad Smith called for legal limits on dangerous AI on December 8 — mandatory model evaluations, cloud know-your-customer rules."
     },
     {
       "tag": "LOCAL",
-      "big": "5 WINS",
-      "bigSize": "120px",
-      "title": "NOIC names NWO's top innovators — drones, biomass, and a Lakehead student",
-      "body": "New Leaf Forestry planted 1M+ trees with drones. Sand Point First Nation's biomass project heats homes with sawmill waste. Five awards celebrating what innovation actually looks like in the Northwest.",
+      "big": "311",
+      "bigSize": "180px",
+      "title": "Service Thunder Bay launches — a single 311 number for all city services",
+      "body": "The City of Thunder Bay's centralized contact service went live December 7. One call, one portal, one location. City and CEDC also launched a Smart Growth video series December 13.",
       "tease": "The throughline ->",
-      "reelLine": "NOIC recognized five Northwestern Ontario innovators on November 29, from drone tree-planting to First Nation biomass heat."
+      "reelLine": "Service Thunder Bay launched December 7 — one 311 number and portal for all city services. City and CEDC started a Smart Growth video series."
     }
   ],
   "summary": {
-    "title": "AI governance tightened from Washington to Ottawa — the Northwest's own builders kept going",
-    "body": "From the NSA's cryptography pause to Canada's AI-assisted hack, the week showed how government intervention is reshaping AI access. Inside that: NWO got a new startup fund, an open-weights model anyone can run, and five local innovators who prove the region does not wait."
+    "title": "AI crossed into mathematics and law this week — and Thunder Bay upgraded its civic infrastructure",
+    "body": "From a potential Riemann Hypothesis proof to calls for legal AI limits, the week showed AI's reach expanding into new domains. Inside that: OpenAI released a practical new reasoning tool, Anthropic's CEO became Person of the Year, and Thunder Bay launched a service upgrade years in the making."
   },
   "captions": {
-    "carousel": "The US NSA asked Google, OpenAI, and Anthropic to pause AI cryptography research on December 7 — all three complied. Canada's federal systems were hit by an AI-assisted cyberattack affecting 125,000 documents, triggering $2 million for the AI Safety Institute. FedNor committed $2.86 million to Northern Ontario Angels, including a new growth fund for NWO startups. Amazon released Ergo, a 1.1-trillion-parameter open-weights model, at AWS re:Invent. And NOIC celebrated five Northwestern Ontario innovators at its annual RBC Innovation Awards. Link in bio for the full Signal. #ThunderBayAI #NorthernOntario #CanadaAI #NWO #AIFunding #AIGovernance #FedNor",
-    "reel": "NSA halts AI code-breaking research at three top labs. Canada got hit by an AI-assisted cyberattack. FedNor launches a new NWO startup fund. Amazon releases a 1.1T open-weights model, free to use. Five NWO innovators recognized. What it means for the Northwest — link in bio. #ThunderBayAI #NorthernOntario #CanadaAI #NWO #AIFunding",
+    "carousel": "OpenAI published 12 math manuscripts claiming to prove the Riemann Hypothesis and two other unsolved problems — a University of Waterloo researcher verified all 1,083 Lean proof files compile. OpenAI also released GPT-6.3 Astra on December 11, with multi-hour task mode and $8 per million input tokens. TIME named Anthropic CEO Dario Amodei its 2026 Person of the Year, with his profile revealing Anthropic withheld a model deemed too dangerous to release. Microsoft President Brad Smith called for legal limits on dangerous AI on December 8. And Service Thunder Bay went live with a single 311 number for all city services. Link in bio for the full Signal. #ThunderBayAI #NorthernOntario #CanadaAI #NWO #OpenAI #AIGovernance #ThunderBay",
+    "reel": "OpenAI claims the Riemann Hypothesis — a Waterloo researcher verified the proof files. New reasoning model: GPT-6.3 Astra. Anthropic CEO named TIME Person of the Year. Microsoft wants legal limits on AI. Thunder Bay launches 311 service. Full Signal at link in bio. #ThunderBayAI #NorthernOntario #CanadaAI #NWO #AINews",
     "story": "Story frame — add a poll sticker and a link sticker to thunderbayai.com."
   }
 }
