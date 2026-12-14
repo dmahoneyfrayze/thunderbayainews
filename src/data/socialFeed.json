@@ -1,5 +1,11 @@
 [
   {
+    "iso": "2026-12-14",
+    "pillar": "",
+    "hook": "AI data centers eating up the same memory chips automakers need could add $300 to your next truck, a cost Northwestern Ontario's trades, forestry and mining fleets will feel first",
+    "image": "/social/2026-12-14.webp"
+  },
+  {
     "iso": "2026-12-11",
     "pillar": "Funding",
     "hook": "A Northern Ontario program will cover up to half the cost, to a cap of $2 million, for a Northwestern Ontario business developing or commercializing new AI technology",
@@ -352,11 +358,5 @@
     "pillar": "AI for Business",
     "hook": "OpenAI just plugged its ad platform directly into Shopify - and it's free to install for any merchant on the platform",
     "image": "/social/2026-09-23.webp"
-  },
-  {
-    "iso": "2026-09-22",
-    "pillar": "Funding",
-    "hook": "There's a Northern Ontario program that will put up to $1,000,000 toward growing an existing business - as a loan, a grant, or both",
-    "image": "/social/2026-09-22.webp"
   }
 ]
