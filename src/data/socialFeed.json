@@ -1,5 +1,11 @@
 [
   {
+    "iso": "2026-12-16",
+    "pillar": "Local Spotlight",
+    "hook": "A Thunder Bay technology company that has served Northwestern Ontario since 1985 is now building AI powered safety cameras for the mining industry, and showed them off to international buyers at Canada's biggest mining conference",
+    "image": "/social/2026-12-16.webp"
+  },
+  {
     "iso": "2026-12-15",
     "pillar": "How-To",
     "hook": "A Northwestern Ontario business can turn one task it redoes every week into a one-click AI shortcut in Chrome, for free, using a feature Google only turned on this month",
@@ -352,11 +358,5 @@
     "pillar": "Tips",
     "hook": "4 things this week's OpenAI hack means for your own business accounts",
     "image": "/social/2026-09-25.webp"
-  },
-  {
-    "iso": "2026-09-24",
-    "pillar": "How-To",
-    "hook": "OpenAI published its own internal framework for measuring whether AI use is actually paying off - here's the small-business version",
-    "image": "/social/2026-09-24.webp"
   }
 ]
