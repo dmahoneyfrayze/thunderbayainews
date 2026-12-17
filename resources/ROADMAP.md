@@ -480,7 +480,7 @@ zero-CTR; worth closing now given this page's 222-char miss. If `/funding/`'s CT
 after re-crawl, the content-gap scan (beat coverage vs. the six pillars) remains the next
 lever per the long-standing FOLLOW-UP chain.
 
-### DONE 2026-12-17 — internal-linking pass on `nrc-irap-rd-funding-advisory-northern-ontario` (commit TBD)
+### DONE 2026-12-17 — internal-linking pass on `nrc-irap-rd-funding-advisory-northern-ontario` (commit `9e62704`)
 The 2026-12-12 brief had real, non-thin GSC data (striking-distance still empty, but GSC top
 pages was not). `/blog/nrc-irap-rd-funding-advisory-northern-ontario` stood out: **83
 impressions** over 28 days — second only to the homepage (92im) and ahead of `/about/`
