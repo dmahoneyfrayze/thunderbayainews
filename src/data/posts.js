@@ -2309,6 +2309,7 @@ export const POSTS = [
       { label: 'A grant won\'t fix a broken process: fund the fix, not the tool', to: '/blog/grant-wont-fix-broken-process-fund-fix-not-tool' },
       { label: 'NOIC BBAA — AI adoption grant for NWO SMEs', to: '/funding/noic-bbaa' },
       { label: 'FedNor RAII — AI funding for Northern Ontario', to: '/funding/fednor-raii' },
+      { label: 'NRC IRAP: how Canada\'s main R&D funding program works for an NWO business', to: '/blog/nrc-irap-rd-funding-advisory-northern-ontario' },
     ],
   },
   {
@@ -2843,6 +2844,7 @@ export const POSTS = [
       { label: 'AI in mining and mineral exploration in Northwestern Ontario', to: '/blog/ai-mining-mineral-exploration-northwestern-ontario' },
       { label: 'Canada\'s "AI for All" national strategy — what it means for NWO businesses', to: '/blog/canada-ai-for-all-strategy-nwo-business' },
       { label: 'All NWO funding programs', to: '/funding' },
+      { label: 'NRC IRAP: how Canada\'s main R&D funding program works for an NWO business', to: '/blog/nrc-irap-rd-funding-advisory-northern-ontario' },
     ],
   },
   {
@@ -3015,6 +3017,10 @@ export const POSTS = [
       { q: 'Is there funding available for trades and construction businesses in NWO that want to adopt AI?', a: 'NOHFC\'s Invest North — Innovation stream and NRC IRAP both support technology adoption and development projects for Northern Ontario businesses. Confirm your eligibility and what is covered directly with each program, as funding criteria and availability change. See the funding section of this site for a current overview of programs relevant to NWO businesses.' },
       { q: 'How do I know if an estimating tool\'s output is accurate enough to send to a client?', a: 'Every AI-generated estimate requires human review before it leaves your business. Check the materials list against your supplier pricing, verify the labor hours against your own experience on similar jobs, and confirm that local conditions — Northern Ontario material costs, transport, and seasonal factors — are accounted for. AI estimating tools are trained on broad datasets that may not reflect NWO-specific pricing. Use the tool to produce the first draft; use your own judgment for the final number.' },
     ],
+    related: [
+      { label: 'NRC IRAP: how Canada\'s main R&D funding program works for an NWO business', to: '/blog/nrc-irap-rd-funding-advisory-northern-ontario' },
+      { label: 'The BBAA grant: up to $20K to adopt AI', to: '/blog/bbaa-ai-adoption-grant-northwestern-ontario' },
+    ],
   },
   {
     slug: 'five-business-tasks-ai-free-tools-this-week',
@@ -3123,6 +3129,11 @@ export const POSTS = [
       { q: 'Does IRAP fund AI adoption, or only AI development?', a: 'The IRAP core program and AI Assist stream target genuine R&D — building or substantially adapting technology, not purchasing and implementing an existing tool. If your goal is to adopt an existing AI platform for your operations rather than build something new, NOIC\'s BBAA or FedNor\'s RAII programs may be a better fit. Confirm which program matches your project by speaking with a program officer at each.' },
       { q: 'Is IRAP available to businesses in Thunder Bay and Northwestern Ontario?', a: 'Yes. IRAP is a national program available to eligible SMEs across Canada, including Northwestern Ontario. Contact the national intake line at 1-877-994-4727 to be connected with an advisor serving your region.' },
       { q: 'Is this a loan or a grant?', a: 'IRAP contributions are non-repayable — not a loan, not equity. If you meet the conditions of your contribution agreement and deliver the approved project, you do not repay the funding. The contribution is tied to a formal agreement with defined milestones, not an unconditional deposit.' },
+    ],
+    related: [
+      { label: 'Combining NWO funding programs to build a system, not just adopt a tool', to: '/blog/nwo-funding-stack-combine-programs-systems-build' },
+      { label: 'SR&ED tax credit: how it stacks with grants for NWO R&D', to: '/blog/sred-tax-credit-rd-northern-ontario' },
+      { label: 'AI wildfire detection in Northwestern Ontario', to: '/blog/ai-wildfire-detection-northwestern-ontario' },
     ],
   },
   {
@@ -3357,6 +3368,10 @@ export const POSTS = [
       { type: 'h2', text: 'What is the pre-claim approval and should we use it?' },
       { type: 'p', text: 'The optional pre-claim approval process, launched April 1, 2026, lets eligible SMEs submit a project description to the CRA before work begins and receive a formal determination of eligibility within eight weeks through My Business Account. Approval is valid for up to three years and halves CRA processing time for expenditure reviews of future claims containing approved projects (from 180 to 90 days). It is suited to a business starting a multi-year R&D project where eligibility is uncertain. It does not apply retroactively to work already completed. Contact the CRA or your SR&ED practitioner to assess whether it fits your situation.' },
       { type: 'source', text: 'Sources: Canada Revenue Agency — SR&ED Tax Incentive Program: canada.ca/en/revenue-agency/services/scientific-research-experimental-development-tax-incentive-program.html | SR&ED credit rates, expenditure limit, and program overview: GRANTS_DATA in src/data.js, verified 2026-07-10 against the CRA sourceUrl above | Bill C-15 changes — expenditure limit ($3M to $6M), capital expenditures restored, ECPC extension, taxable capital thresholds ($15M–$75M), effective date (tax years from December 16, 2024), royal assent March 26, 2026: Welch LLP, "2026 Changes in SR&ED: Largest Expansion in Decades" — welchllp.com/insights/knowledge/2026-changes-in-sred-largest-expansion-in-decades/ | CRA pre-claim approval process (April 1, 2026 launch; 8-week determination; 3-year validity; 90-day processing for approved projects): CRA Tax Tip — canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2026/innovate-confidence-cra-sred-tax-incentive-program-pre-claim-approval-process.html | SR&ED eligible software activities, excluded work, and expense categories (wages, materials, 80% contractor, 55% overhead proxy): GrantOps — grantops.ai/en/blog/what-is-sred-guide/. This post is general information only and does not constitute tax or legal advice. Confirm all figures, rates, and eligibility with the CRA or a qualified SR&ED practitioner before filing.' },
+    ],
+    related: [
+      { label: 'NRC IRAP: how Canada\'s main R&D funding program works for an NWO business', to: '/blog/nrc-irap-rd-funding-advisory-northern-ontario' },
+      { label: 'NOHFC Invest North — Innovation: up to $2M for R&D in Northern Ontario', to: '/blog/nohfc-invest-north-innovation-rd-commercialization-northern-ontario' },
     ],
   },
   {
@@ -3791,6 +3806,10 @@ export const POSTS = [
         'Does the business need to be based in Northern Ontario? Yes. Work must be performed in Northern Ontario, and NOHFC requires applicants to confirm they fall within the program\'s eligible geographic boundaries. Contact NOHFC to verify your location qualifies.',
       ]},
       { type: 'source', text: 'Source: Northern Ontario Heritage Fund Corporation — Invest North Innovation program (nohfc.ca/private-programs/invest-north-innovation/). NOHFC inquiry line: 705-945-6700; portal: myportal.nohfc.ca. Program details, funding ceilings, eligible costs, and intake status can change — confirm directly with NOHFC before applying. This is general information, not funding advice.' },
+    ],
+    related: [
+      { label: 'NRC IRAP: how Canada\'s main R&D funding program works for an NWO business', to: '/blog/nrc-irap-rd-funding-advisory-northern-ontario' },
+      { label: 'SR&ED tax credit: how it stacks with grants for NWO R&D', to: '/blog/sred-tax-credit-rd-northern-ontario' },
     ],
   },
   {

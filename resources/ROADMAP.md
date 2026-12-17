@@ -480,6 +480,52 @@ zero-CTR; worth closing now given this page's 222-char miss. If `/funding/`'s CT
 after re-crawl, the content-gap scan (beat coverage vs. the six pillars) remains the next
 lever per the long-standing FOLLOW-UP chain.
 
+### DONE 2026-12-17 — internal-linking pass on `nrc-irap-rd-funding-advisory-northern-ontario` (commit TBD)
+The 2026-12-12 brief had real, non-thin GSC data (striking-distance still empty, but GSC top
+pages was not). `/blog/nrc-irap-rd-funding-advisory-northern-ontario` stood out: **83
+impressions** over 28 days — second only to the homepage (92im) and ahead of `/about/`
+(54im) and `/funding/` (52im) — but ranking far outside page 1 (position 31.9, 1.2% CTR).
+The matching query data confirmed this isn't noise: "irap funding" alone draws 22
+impressions at position 30.4, plus smaller clusters for "irap funding canada," "irap
+application support," and "irap funding requirements," all unranked on page 1-2. The post's
+on-page title/meta already target "IRAP funding" correctly (`seoTitle: "How NRC IRAP funding
+works for a Canadian SME"`), so a snippet-length fix (the lever used in prior cycles) wasn't
+the gap — a title/meta pass would do little at position 24-40 where almost no one scrolls.
+Checked inbound links instead: `grep` across `src/data/posts.js` found **zero** inbound links
+to this post sitewide, despite it being the site's second-highest-impression page and despite
+five other posts discussing NRC IRAP substantively by name in their own body text without
+linking to it (`nwo-funding-stack-combine-programs-systems-build`,
+`ai-wildfire-detection-northwestern-ontario`, `ai-trades-construction-thunder-bay`,
+`sred-tax-credit-rd-northern-ontario`, `nohfc-invest-north-innovation-rd-commercialization-northern-ontario`
+— verified each one's actual body text names IRAP before adding a link, same discipline as
+the 2026-09-17/09-24/10-01 internal-linking passes). Added a reciprocal link from each of the
+five to the IRAP post, and added a `related` block to the IRAP post itself (it had none)
+pointing back to three of them. Net: inbound links to the target page went from 0 to 5. No
+content or claims changed, purely additive links — proof-integrity preserved (every added
+link points to a post that already discusses IRAP in its own sourced copy). Verified in the
+prerendered output (`dist/blog/<slug>/index.html` for all six posts contains the expected
+`href`), `npm run lint` clean (pre-existing `no-useless-escape` warnings only), `npm run
+build` succeeded (prerendered all routes).
+**FOLLOW-UP:** re-check this page's GSC position/CTR in 3-4 briefs once Google re-crawls —
+internal linking alone is unlikely to move a page from position 31 to page 1 on its own, so
+if it doesn't move, the next lever for this specific page is more content depth/authority
+(e.g., expanding the post or adding a dedicated FAQ entry for the exact phrase "IRAP funding")
+rather than another linking pass. Separately noted but out of scope this run: this brief's
+GSC top-pages list showed `/blog/ontario-ai-rules-municipalities-ipc-ohrc-nwo` as two distinct
+rows (6im/pos4.8 and 85im/pos9.0) despite the 2026-10-08 canonical/trailing-slash fix; a direct
+curl check confirmed the server-side redirect (`/blog/.../` 301s correctly) is working, so this
+is either a stale artifact of the brief's own GSC-pull aggregation (not a site bug) or a
+genuinely new duplicate-URL signal worth a fresh look with a raw GSC export next time one is
+available — don't re-run the 2026-10-08 fix blind without first confirming which it is. Also
+still open from the 2026-11-26 cycle: `/about/` has now had three separate fixes (title/meta
+2026-08-20, internal-linking 2026-10-01, canonical 2026-10-08) and is still 0% CTR at position
+5.6 with 54 impressions this cycle (up from 25-40 in earlier cycles) — the on-page/linking
+levers for this specific page look exhausted; if it's still flat in another brief or two, this
+is likely a sitelink-display artifact (Google showing `/about/` as a homepage sitelink rather
+than a standalone result) rather than something a content or SEO fix can move, and not worth a
+fourth pass without new evidence. Per-post custom OG cards, a Lighthouse/perf pass, and a
+contrast/focus-state accessibility sweep remain open SITE-level items from prior cycles.
+
 ## Autonomous improvement protocol (the monthly agent MUST follow)
 1. Read this ROADMAP, the STRATEGY thesis, and the current site. Pick the **single highest-value
    item from the top of the backlog** that is shippable this run (or a clear sub-step of it).
