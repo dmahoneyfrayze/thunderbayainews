@@ -1,5 +1,11 @@
 [
   {
+    "iso": "2026-12-18",
+    "pillar": "Funding",
+    "hook": "A federal program will cover up to 75 percent of non capital costs for a Northwestern Ontario business integrating AI into its own operations, or up to half of capital costs",
+    "image": "/social/2026-12-18.webp"
+  },
+  {
     "iso": "2026-12-17",
     "pillar": "AI for Business",
     "hook": "OpenAI's newest model can now watch a video and hold a conversation for a full day without restarting, a capability a Northwestern Ontario tourism operator could put to use before most competitors even notice it exists",
@@ -352,11 +358,5 @@
     "pillar": "Mindset",
     "hook": "OpenAI and AARP just ran free AI workshops for 1,000 older adults in 10 US cities - Northwestern Ontario doesn't have anything like it yet",
     "image": "/social/2026-09-27.webp"
-  },
-  {
-    "iso": "2026-09-26",
-    "pillar": "Local Spotlight",
-    "hook": "A 40-year-old Thunder Bay IT company demonstrated AI safety cameras to 27,000 mining industry visitors this year - not a demo reel, an actual product built for the mine floor",
-    "image": "/social/2026-09-26.webp"
   }
 ]
