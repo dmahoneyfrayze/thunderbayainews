@@ -1,71 +1,71 @@
 {
-  "startDate": "2026-12-14",
+  "startDate": "2026-12-21",
   "handle": "thunderbayai",
   "posts": [
     {
       "kind": "signal",
-      "issueNo": "26",
-      "dateLabel": "DEC 14",
+      "issueNo": "27",
+      "dateLabel": "DEC 21",
       "cover": {
-        "hook": "AI data centers eating up the same memory chips automakers need could add $300 to your next truck, a cost Northwestern Ontario's trades, forestry and mining fleets will feel first",
-        "sub": "Also this week: OpenAI shipped a new flagship model with native video understanding, a major AI data centre built for Anthropic paused construction over financing, Mozilla found 146 Firefox bugs with an AI assisted workflow, and Gemini in Chrome started applying your saved shortcuts on its own."
+        "hook": "Cisco just put $9 million behind a new AI research hub in Edmonton, led by a Turing Award winner, the kind of dedicated agentic AI research investment Northwestern Ontario has never seen a dollar of",
+        "sub": "Also this week: Anthropic is offering up to $100 million for outside scientists to test thousands of AI generated biology ideas, a Louisiana regulator approved gas plants for a Meta data centre in the first real test of a new federal law on data centre power costs, ChatGPT's voice mode can now watch your camera in real time, and OpenAI built a marketing tool it says cut one company's campaign creation time from two hours to under ten minutes."
       },
       "items": [
         {
-          "tag": "COST",
-          "big": "+$300",
+          "tag": "CANADA",
+          "big": "$9M",
           "bigSize": "200px",
-          "title": "AI data centers are competing with automakers for memory chips, and one auto-data firm estimates it will add about $300 to the average new vehicle by 2027",
-          "body": "Automotive-data firm Mobility Global estimates that AI infrastructure's hunger for memory chips could add roughly $300 to the average new vehicle in 2027, a figure first reported by the Wall Street Journal and picked up widely since. The mechanism is straightforward: AI data centers are buying up the same memory chips automakers need, and some buyers are reportedly paying far above standard market rates, squeezing the supply left for everyone else. Ford and General Motors have already raised their 2026 raw material forecasts by hundreds of millions of dollars, citing rising memory costs. For a Northwestern Ontario trades, forestry or mining operation that replaces work trucks on a cycle, this is a fleet budgeting line to watch over the next year, not a one-time blip.",
-          "tease": "Next: the model behind a lot of that AI compute demand just got a major upgrade.",
-          "reelLine": "AI chip demand could add $300 to your next truck."
+          "title": "Cisco is putting roughly C$9 million behind a new agentic AI research consortium in Edmonton, led by University of Alberta professor and Turing Award winner Richard Sutton",
+          "body": "Cisco announced on December 15 that it is funding the Cisco-University of Alberta Consortium for Agentic Research with about C$9 million over three years, naming Richard Sutton, a University of Alberta professor and 2024 ACM Turing Award winner, as director and as Cisco's chief AI adviser. University of Alberta researchers will lead long term work on how AI agents learn and behave, while Amii, the province's AI institute, turns promising ideas into tools built on Cisco's own technology. Nothing close to this amount of dedicated agentic AI research funding has landed in Northwestern Ontario, and the gap is worth naming plainly: this is what it looks like when a company decides a region is worth a long term research bet, not just a sales territory.",
+          "tease": "Next: a much bigger number, and a much bigger bet on AI getting something right.",
+          "reelLine": "Cisco bet $9 million on AI research in Edmonton."
         },
         {
-          "tag": "MODELS",
-          "big": "GPT-6.3",
+          "tag": "SCIENCE",
+          "big": "$100M",
           "bigSize": "200px",
-          "title": "OpenAI released GPT-6.3 Astra this week, its new flagship model with native audio and video understanding and a mode that can run a single task for up to 24 hours",
-          "body": "OpenAI introduced GPT-6.3 Astra on December 11 as its new flagship ChatGPT and API model, adding native audio and video understanding and a new persistent mode that can stay on one request for up to 24 hours straight. Per-token API pricing stayed at the prior model's level, and Plus, Pro and Business subscribers get more usage of it included. Independent benchmark trackers put it roughly level with, not clearly ahead of, competing models, so treat OpenAI's own performance claims with that in mind. For a Northwestern Ontario business already paying for ChatGPT, this is simply what your subscription now includes, not a new product to evaluate.",
-          "tease": "Next: not everyone building AI's physical backbone is moving this fast.",
-          "reelLine": "ChatGPT's newest model understands video now."
+          "title": "Anthropic is offering up to $100 million for outside scientists to test thousands of biology ideas its Claude AI agents generated",
+          "body": "Anthropic said on December 17 that it ran teams of Claude agents over two months to generate what it calls conjectures, unconfirmed biology hypotheses spanning bacteria, viruses, fungi, plants and animals, and has published several hundred of them publicly. The company says it already has preliminary lab evidence for four of them, and it is now offering grants, reported at up to roughly $120,000 in cash plus $100,000 in Claude credits per project, to outside scientists willing to test the rest in a real lab. Outside scientists have already raised a fair question: very few of them have access to the kind of internal model Anthropic used to generate these ideas in the first place. For a region with real health and resource science capacity, it is a glimpse of a funding model, AI proposes and humans verify, that could eventually reach beyond one company's own catalog.",
+          "tease": "Next: the AI industry's physical footprint just ran into a new federal law, in a fight over who pays the power bill.",
+          "reelLine": "Anthropic will pay scientists to test AI's biology ideas."
         },
         {
-          "tag": "INFRASTRUCTURE",
-          "big": "ON HOLD",
-          "bigSize": "190px",
-          "title": "A major AI data centre being built for Anthropic has paused construction after its developer, Nscale, couldn't secure full financing, with Nvidia's own backing strategy named as part of the holdup",
-          "body": "Nscale has paused construction at its Monarch Compute Campus in West Virginia, the site of a large, multi-year data centre deal with Anthropic, after failing to secure full financing; the company is now in talks with Nvidia, also an investor, over a bridge loan, talks that have dragged on longer than expected. Nscale also dropped a separate $1.65 billion acquisition and delayed its own IPO around the same news. Nvidia's own securities filing separately warned that funding constraints, construction delays and power shortages among cloud computing partners could slow the industry's build-out broadly. None of this changes what a Northwestern Ontario business pays for AI tools today, but it's a sign the industry's capacity build is hitting real friction, not running on autopilot.",
-          "tease": "Next: while that build-out wobbles, researchers found AI is still useful for something unglamorous, finding software bugs.",
-          "reelLine": "A huge AI data centre just hit a funding wall."
-        },
-        {
-          "tag": "SECURITY",
-          "big": "146 BUGS",
-          "bigSize": "190px",
-          "title": "Mozilla used OpenAI's GPT-6 Cyber to find 146 Firefox bugs in about three weeks, with engineers still writing and reviewing every fix before it ships",
-          "body": "Mozilla built an AI-driven bug-hunting workflow using OpenAI's GPT-6 Cyber model wrapped around its own existing fuzzing tools, and over roughly three weeks it surfaced 146 bugs, including 17 rated high severity, according to OpenAI's own customer story. Mozilla's engineers still write every patch themselves and a second engineer reviews each one before it merges; the AI found candidates, it didn't ship code on its own. For a Northwestern Ontario business, the lesson isn't that you need this exact tool, it's that AI-assisted security scanning is becoming a normal part of keeping software patched, the same discipline worth applying to whatever website or point-of-sale system your own business runs on.",
-          "tease": "Next: meanwhile, your browser got a little smarter about remembering what you ask it to do.",
-          "reelLine": "AI found 146 bugs in Firefox in three weeks."
-        },
-        {
-          "tag": "PRODUCTIVITY",
-          "big": "AUTO-SKILLS",
+          "tag": "ENERGY",
+          "big": "7 PLANTS",
           "bigSize": "180px",
-          "title": "Gemini in Chrome can now pick and apply a saved AI shortcut on its own, without you typing a command, a free feature already live on desktop",
-          "body": "Google announced on December 10 that Gemini in Chrome will now automatically apply a saved AI skill, a reusable prompt built once and reused many times, when it matches the page you're on and the task you're asking for, instead of requiring you to call it up manually. Users can also build a new skill just by chatting with Gemini and attach their own reference files, like a style guide or past replies, so the skill matches how they actually write. It's a free feature on desktop Chrome for anyone signed into a Google account. For a Northwestern Ontario business already using Gemini or Chrome day to day, this turns a repeated task, like drafting a review reply or a follow-up email, into something closer to automatic.",
+          "title": "Louisiana regulators approved seven new gas plants to help power Meta's giant AI data centre, in what reporting describes as the first real test of a new federal law meant to keep data centre costs off residents' power bills",
+          "body": "Entergy Louisiana's plan to build seven gas fired power plants, four in Richland Parish and three in Point Coupee Parish, to help power Meta's data centre cleared Louisiana regulators this month, with reporting describing a sharp debate over whether the arrangement complies with the Bipartisan American Affordability and Jobs Act, a federal law President Trump signed December 3 specifically to address data centre electricity costs. Consumer and climate groups argue ratepayers are still exposed despite Meta's stated commitment to cover certain costs. Thunder Bay and the rest of Northwestern Ontario sit on some of the cleanest, most established hydro power in North America, exactly the asset American AI developers are currently fighting their own neighbours over access to.",
+          "tease": "Next: the tool causing a lot of that power demand just got a new set of eyes.",
+          "reelLine": "A US AI data centre is testing a new power cost law."
+        },
+        {
+          "tag": "TOOLS",
+          "big": "LIVE VIDEO",
+          "bigSize": "170px",
+          "title": "ChatGPT's voice mode can now watch your phone camera or your screen in real time while it talks with you, a free upgrade for Plus, Pro, Business and Enterprise users on iOS and Android",
+          "body": "OpenAI released GPT-Live-1.2 on December 18, adding what it calls full duplex video: the model can listen, see your camera or shared screen, and respond, all at the same time, instead of taking turns. OpenAI says the feature can still misread small text or miss fast movement, so it is a second opinion, not a verified one. For a Northwestern Ontario trades, retail or hospitality operator, that's a free tool now sitting inside an app most people already have, worth five minutes before assuming it only matters to tech companies.",
+          "tease": "Next: the same week, one everyday business task got a lot faster, according to OpenAI.",
+          "reelLine": "ChatGPT's voice mode can now see your camera."
+        },
+        {
+          "tag": "MARKETING",
+          "big": "10 MIN",
+          "bigSize": "170px",
+          "title": "OpenAI built a Marketing tool for ChatGPT that drafts campaign briefs, ad copy and short videos from a business's own brand materials, and says one customer cut campaign creation from two hours to under ten minutes",
+          "body": "OpenAI launched ChatGPT for Marketing and a companion Marketing plugin on December 18, connecting ChatGPT to tools like Canva, HubSpot and Adobe so it can draft a campaign brief, write ad and social copy in a business's own voice, and edit raw footage into a short promotional video. OpenAI cites ad tech company Taboola cutting campaign creation time from one to two hours down to under ten minutes using it, a company reported figure, not an independent test. Availability varies by plan, region and workspace. For a Northwestern Ontario tourism operator or retailer who writes their own social captions and ads on a Sunday night, it's worth testing on one real campaign before the next busy season, not a reason to assume marketing no longer needs a person behind it.",
           "tease": "The throughline ->",
-          "reelLine": "Chrome's AI can now run your saved shortcuts itself."
+          "reelLine": "ChatGPT can now help draft your next ad campaign."
         }
       ],
       "summary": {
-        "title": "This week: the AI industry's own costs are starting to show up somewhere unexpected, your next vehicle, while the tools built on top of it quietly got easier to use",
-        "body": "AI data centers competing for memory chips could add roughly $300 to the average new vehicle by 2027, the same week OpenAI shipped a new flagship model, a major AI data centre for Anthropic paused construction over financing, Mozilla found 146 Firefox bugs with an AI-assisted workflow, and Gemini in Chrome started applying saved shortcuts automatically. None of it is happening in Northwestern Ontario yet, but the costs, the capability and the convenience are all moving here eventually, usually through whatever vehicle, browser or software a local business already uses."
+        "title": "This week: the AI industry is putting real money behind two very different bets, getting biology right and getting agents right, while the tools already on a Northwestern Ontario business's own phone quietly got more useful",
+        "body": "Cisco backed a new $9 million agentic AI research hub in Edmonton, Anthropic offered up to $100 million for scientists to test AI generated biology ideas, a Louisiana data centre became the first real test of a new federal law on power costs, ChatGPT's voice mode can now watch your camera in real time, and OpenAI's new Marketing tool says it can draft a campaign in minutes. None of it happened in Northwestern Ontario this week, but the research money, the power trade offs and the free tools are all closer to a Thunder Bay business's year than they look."
       },
-      "reelSub": "5 stories, one throughline: AI's own costs are starting to show up in ordinary places, like a truck price tag, while the tools on top of it quietly got more capable.",
-      "storySub": "What it means here: the chip shortage pushing up vehicle prices and the AI shortcuts now running themselves in Chrome are both closer to a Northwestern Ontario business's budget and workday than the data centre financing story, even though all three are connected.",
+      "reelSub": "5 stories, one throughline: the AI industry is spending real money trying to get things right, while the tools already in your pocket quietly got more capable.",
+      "storySub": "What it means here: the $9 million Edmonton research bet is the kind of investment Northwestern Ontario hasn't seen yet, and the free camera and marketing tools now sitting inside ChatGPT are closer to a local business's week than any of the bigger stories.",
       "captions": {
-        "carousel": "AI data centers competing for memory chips could add about 300 dollars to the average new vehicle by 2027, according to auto-data firm Mobility Global, a cost a Northwestern Ontario trades, forestry or mining fleet will feel at its next truck purchase. The same week, OpenAI shipped GPT-6.3 Astra, its newest flagship model, a major AI data centre built for Anthropic paused construction after a financing shortfall, Mozilla found 146 Firefox bugs in three weeks using an AI assisted workflow, and Gemini in Chrome started applying saved shortcuts on its own. Save this for the next time someone asks what changed in AI this week. Full rundown and sources, link in bio.\n#ThunderBayAI #NorthwesternOntario #AINews #Ontario",
-        "reel": "AI data centers competing for the same memory chips automakers need, adding an estimated 300 dollars to your next new vehicle by 2027. OpenAI shipping a new flagship model, GPT-6.3 Astra. A major AI data centre for Anthropic pausing construction over financing. Mozilla finding 146 Firefox bugs with an AI assisted workflow. And Gemini in Chrome now applying your saved shortcuts automatically. This week's AI signal, in five stories.\n#ThunderBayAI #AINews #Ontario #ArtificialIntelligence",
+        "carousel": "Northwestern Ontario has never seen a dedicated AI research investment like the $9 million Cisco just put behind a new agentic AI hub in Edmonton, led by Turing Award winner Richard Sutton. The same week, Anthropic offered up to $100 million for scientists to test AI generated biology ideas, a Louisiana data centre became the first real test of a new federal law on power costs that Entergy and Meta are now navigating, ChatGPT's voice mode started watching cameras in real time, and OpenAI's new Marketing tool says it cut one company's campaign creation time to under ten minutes. Save this for the next time someone asks what changed in AI this week. Full rundown and sources, link in bio.\n#ThunderBayAI #NorthwesternOntario #AINews #AgenticAI",
+        "reel": "Cisco putting nine million dollars behind a new agentic AI research hub in Edmonton. Anthropic offering up to one hundred million dollars for scientists to test AI generated biology ideas. A Louisiana data centre becoming the first real test of a new federal law on power costs. ChatGPT's voice mode now watching your camera in real time. And OpenAI's new Marketing tool drafting a full campaign in minutes. This week's AI signal, in five stories.\n#ThunderBayAI #AINews #Canada #TechNews",
         "story": "Story frame, add a poll sticker and a link sticker to thunderbayai.com.",
         "followUpComment": "Full sources for this week's Signal: https://thunderbayai.com"
       }
@@ -76,53 +76,53 @@
       "accent": "#0f766e",
       "cover": {
         "chip": "TRY THIS",
-        "hook": "A Northwestern Ontario business can turn one task it redoes every week into a one-click AI shortcut in Chrome, for free, using a feature Google only turned on this month",
-        "sub": "Gemini in Chrome just started applying your saved AI shortcuts automatically. Build one once, on a task you already repeat, and let it run itself next time."
+        "hook": "A Northwestern Ontario tradesperson, landlord or shop owner can now point a phone camera at a real problem and talk it through with ChatGPT in real time, a free upgrade OpenAI only shipped this month",
+        "sub": "GPT-Live-1.2 lets ChatGPT's voice mode watch your camera or screen while you talk. Here's how to try it on one real task before assuming it's not for you."
       },
       "list": [
         {
-          "title": "Turn on Gemini in Chrome if it isn't already",
-          "body": "Look for the Gemini icon in the Chrome toolbar; it's free with a Google account, no new subscription."
+          "title": "Open ChatGPT's voice mode on your phone",
+          "body": "Tap the voice icon in the app on iOS or Android. This needs a Plus, Pro, Business or Enterprise account, not the free tier."
         },
         {
-          "title": "Pick one small task you redo every week",
-          "body": "A supplier email reply, an invoice summary, or a social caption are all good candidates, anything with a repeatable pattern."
+          "title": "Tap the camera icon to turn on live video",
+          "body": "The camera stays off until you turn it on yourself, and you can switch it off again mid conversation."
         },
         {
-          "title": "Do the task once in Gemini's side panel, in your own words",
-          "body": "Write the prompt the way you'd actually ask for it, not a generic template."
+          "title": "Point it at one real problem, not a test question",
+          "body": "A leak, a part number, a damaged shipment, a label you can't read, something you'd normally photograph and ask someone about later."
         },
         {
-          "title": "Ask Gemini to save it as a skill, and attach a couple of real examples",
-          "body": "A past reply or a short style note teaches the skill your voice instead of a generic one."
+          "title": "Talk it through like a conversation, not a search bar",
+          "body": "Ask a follow up, disagree, ask it to look again. That back and forth is the actual feature."
         },
         {
-          "title": "Let Gemini suggest the skill automatically next time you're on a matching page",
-          "body": "Check what it offers before you run it; it's a shortcut, not an autopilot."
+          "title": "Treat the answer as a second opinion, not a verdict",
+          "body": "OpenAI says the model can misread small text or miss fast movement, so confirm anything that matters before you act on it."
         }
       ],
       "why": {
         "title": "Why it matters",
-        "body": "Most Northwestern Ontario businesses already pay for or have free access to an AI tool; the gap is usually that the same task gets retyped from scratch every time. A saved skill that triggers itself closes that gap without adding another subscription."
+        "body": "Most of what a trades, retail or property business photographs and asks about later, a part, a label, a visible problem, can now get a real time first look for free, before you've even left the room."
       },
       "cta": {
-        "hook": "Have a task you retype from scratch every single week?",
-        "commentQ": "Save this before you rebuild the same prompt for the tenth time."
+        "hook": "Have a task where you'd normally snap a photo and ask someone later?",
+        "commentQ": "Send this to a Thunder Bay tradesperson or shop owner who's always photographing problems to ask about later."
       },
-      "storyCta": "Turn a weekly task into a one-click AI shortcut in Chrome, free, link in bio",
+      "storyCta": "ChatGPT can now watch your camera and talk you through a problem live, free, link in bio",
       "reelLines": [
-        "Chrome's AI can now run your own shortcuts.",
-        "Pick one task you redo every week.",
-        "Do it once, save it as a skill.",
-        "Add real examples so it sounds like you.",
-        "Save this before you retype it again."
+        "ChatGPT's voice mode can now see.",
+        "Point your camera at a real problem.",
+        "Talk it through, don't just ask once.",
+        "It can still misread small text.",
+        "Send this to someone always photographing problems."
       ],
       "captions": {
-        "carousel": "Thunder Bay businesses can turn a weekly task into a one-click AI shortcut in Chrome, for free. Gemini in Chrome just started applying saved AI shortcuts automatically: build one once, on a task you already repeat like a supplier reply or an invoice summary, teach it your voice with a couple of real examples, and let it suggest itself next time you're on a matching page. Save this before you retype the same prompt again. Full guide in bio.\n#ThunderBayAI #TryThis #SmallBusiness #Chrome",
-        "story": "Story frame, link sticker to thunderbayai.com and a poll: do you retype the same message every week, yes or rarely?",
-        "followUpComment": "Try it free: https://gemini.google.com"
+        "carousel": "Thunder Bay tradespeople, landlords and shop owners can now point a phone camera at a real problem and talk it through with ChatGPT live. OpenAI's GPT-Live-1.2 update lets the voice mode watch your camera or screen while you talk, free with a Plus, Pro, Business or Enterprise account on iOS or Android. Point it at a leak, a part, a label you can't read, and treat the answer as a second opinion, since OpenAI says it can still misread small text or miss fast movement. Send this to a Thunder Bay tradesperson or shop owner who's always photographing problems to ask about later. Full steps in bio.\n#ThunderBayAI #TryThis #Trades #NorthwesternOntario",
+        "story": "Story frame, link sticker to thunderbayai.com and a poll: ever photographed a problem to ask about later, yes or constantly?",
+        "followUpComment": "Try it: https://chatgpt.com"
       },
-      "source": "https://blog.google/products-and-platforms/products/chrome/skills-in-chrome/"
+      "source": "https://openai.com/index/introducing-gpt-live-1-2/"
     },
     {
       "kind": "card",
@@ -130,34 +130,34 @@
       "accent": "#6d28d9",
       "cover": {
         "chip": "LOCAL SPOTLIGHT",
-        "hook": "A Thunder Bay technology company that has served Northwestern Ontario since 1985 is now building AI powered safety cameras for the mining industry, and showed them off to international buyers at Canada's biggest mining conference",
-        "sub": "Teleco's cameras use AI to check whether a worker is wearing required safety gear and to flag early signs of fire, built by a local managed IT provider branching into a new line of business."
+        "hook": "Domtar's sawmills in Thunder Bay and Atikokan are using AI to grade lumber board by board, catching defects like fire related insect holes that are hard for a person to catch every single time",
+        "sub": "An AI vision model trained by Domtar's own mill staff scans boards at the planer mill and grades them against building code and customer specs. The company says it means less waste, a claim from its own newsroom, not an independent audit."
       },
-      "detailChip": "AI safety camera systems, Teleco (Thunder Bay)",
+      "detailChip": "AI lumber grading, Domtar sawmills (Thunder Bay and Atikokan)",
       "title": "What changed",
-      "body": "Teleco, a locally owned managed technology service provider that has served Thunder Bay and Northwestern Ontario since 1985 and is known mainly for IT and cybersecurity services, has built a line of AI powered security cameras aimed at mining sites. The company's own materials describe PPE compliance monitoring, where the system uses AI detection to check whether a worker is wearing required gear like a hard hat, alongside thermal detection for early fire and smoke warning, hazard zone monitoring and vehicle and traffic detection. Teleco presented the technology at PDAC 2026, the Prospectors and Developers Association of Canada's convention in Toronto, inside a Northern Ontario mining showcase pavilion, where coverage described strong interest from mining delegates attending from around the world. That coverage describes interest from attendees at the show, not a confirmed list of signed customers, and the performance claims come from the company's own materials rather than an independent test.",
+      "body": "Domtar, which operates two sawmill facilities in Thunder Bay and one in Atikokan after taking over the former Resolute Forest Products mills, says it has spent roughly the past two years deploying an AI vision model across several of its sawmills, including the Thunder Bay and Atikokan sites, according to the company's own newsroom. The model scans boards as they pass through the planer mill and grades each one visually against building code and customer specifications, flagging defects such as separations, discoloration and insect holes left by forest fires, the kind of consistent, board by board check that is hard for a person to sustain across a full shift. Mill process engineers and technicians trained the model themselves by manually tagging defect images, and when it misflags a harmless irregularity, staff work with the equipment vendor to retrain it rather than overriding it by hand each time. Carl Leveque, quality lead for planer mills in Domtar's Wood Products unit, is quoted in the company's own account saying the tool allows more precise, consistent grading with a lot less waste, a company reported outcome, not an independently audited figure.",
       "why": {
         "title": "Why it matters",
-        "body": "Teleco didn't start as an AI company, it started as a Thunder Bay IT provider, and it built toward AI the way most local businesses eventually will: adding one capability onto a service it already offered, aimed at a real problem, mining site safety, that it already understood from decades of local client work."
+        "body": "This isn't a new AI product being sold into the region, it's an existing Northwestern Ontario employer using AI to do a visual inspection task its own staff used to do by eye, with the people who know the mill training and correcting the model rather than being replaced by it."
       },
       "cta": {
         "hook": "Know a Northwestern Ontario business or organization doing something similar?",
         "commentQ": "Know a Northwestern Ontario business using AI well? Tell us in the comments."
       },
-      "storyCta": "A Thunder Bay IT company since 1985 now builds AI safety cameras for mining, link in bio",
+      "storyCta": "Domtar's Thunder Bay sawmills are using AI to grade lumber board by board, link in bio",
       "reelLines": [
-        "A Thunder Bay IT firm since 1985.",
-        "It now builds AI safety cameras.",
-        "AI checks for required safety gear.",
-        "Shown to global buyers at PDAC.",
+        "A Thunder Bay sawmill is using AI.",
+        "It grades boards for defects.",
+        "Fire scars, insect holes, hard to spot.",
+        "Mill staff trained the model themselves.",
         "Know an NWO org doing this well?"
       ],
       "captions": {
-        "carousel": "A Thunder Bay technology company since 1985 is now building AI safety cameras for mining sites. Teleco, a locally owned managed IT provider, has added AI powered PPE compliance monitoring and thermal fire detection to its security camera lineup, and showed the systems to mining delegates from around the world at PDAC 2026 in Toronto. The performance details come from Teleco's own materials, not an independent test, and coverage of the show describes interest from attendees, not a confirmed client list. Know a Northwestern Ontario business using AI well? Tell us in the comments. Full story in bio.\n#ThunderBayAI #LocalSpotlight #ThunderBay #Mining",
-        "story": "Story frame, link sticker to thunderbayai.com and a poll: did you know a Thunder Bay IT company now builds AI safety cameras for mining?",
-        "followUpComment": "Source: https://www.netnewsledger.com/2026/03/04/thunder-bays-teleco-showcases-ai-safety-camera-tech-at-pdac-2026/"
+        "carousel": "Domtar's sawmills in Thunder Bay and Atikokan are using AI to grade lumber board by board. An AI vision model, trained by Domtar's own mill staff, scans boards at the planer mill and flags defects like separations and insect holes left by forest fires, checks a person would struggle to make consistently across a full shift. The company says the result is more precise, consistent grading with a lot less waste, a claim from its own newsroom, not an independent audit. Know a Northwestern Ontario business using AI well? Tell us in the comments. Full story in bio.\n#ThunderBayAI #LocalSpotlight #ThunderBay #Forestry",
+        "story": "Story frame, link sticker to thunderbayai.com and a poll: did you know a Thunder Bay sawmill uses AI to grade lumber?",
+        "followUpComment": "Source: https://www.domtar.com/?p=40054"
       },
-      "source": "https://www.netnewsledger.com/2026/03/04/thunder-bays-teleco-showcases-ai-safety-camera-tech-at-pdac-2026/"
+      "source": "https://www.domtar.com/?p=40054"
     },
     {
       "kind": "card",
@@ -165,34 +165,34 @@
       "accent": "#1e40af",
       "cover": {
         "chip": "AI FOR BUSINESS",
-        "hook": "OpenAI's newest model can now watch a video and hold a conversation for a full day without restarting, a capability a Northwestern Ontario tourism operator could put to use before most competitors even notice it exists",
-        "sub": "GPT-6.3 Astra adds native video understanding and a 24 hour persistent mode. For a lodge, outfitter or tour operator, that's a tool that could review trail or room video and stay on one task through a long guest exchange."
+        "hook": "OpenAI just built a marketing assistant into ChatGPT that drafts a full ad campaign from a business's own brand materials, and says one company cut campaign creation from two hours to under ten minutes, a tool a Northwestern Ontario retailer or tourism operator could test before their next busy season",
+        "sub": "ChatGPT for Marketing connects to tools like Canva and HubSpot to draft briefs, ad copy and short videos in your own brand voice. The time savings claim is OpenAI's own, not independently tested."
       },
-      "detailChip": "GPT-6.3 Astra's video understanding and persistent mode, what it means for Northwestern Ontario tourism",
-      "title": "What changed and what it means for Northwestern Ontario tourism operators",
-      "body": "OpenAI's new flagship model, GPT-6.3 Astra, released December 11, adds native audio and video understanding, meaning it can process a video clip directly instead of relying on a separate tool to break it into still frames, and a new persistent mode that can stay on a single task for up to 24 hours. Neither feature was built with Northwestern Ontario's lodges, outfitters or tour operators in mind, but both map onto real jobs in that sector: a video walkthrough of a cabin or trail condition could be reviewed without manual effort, and a multi-step booking or itinerary conversation with a guest could run without losing context partway through. Nothing about this requires a new subscription beyond what Plus, Pro or Business ChatGPT users already have access to, and the capability is new enough that most tourism operators here haven't tried it yet.",
+      "detailChip": "ChatGPT for Marketing, what it means for Northwestern Ontario retail and tourism",
+      "title": "What changed and what it means for a Northwestern Ontario retailer or tourism operator",
+      "body": "OpenAI launched ChatGPT for Marketing and a companion Marketing plugin on December 18, connecting ChatGPT to tools many small businesses already use, including Canva, HubSpot and Adobe, so it can draft a campaign brief, write ad and social copy that matches a business's existing brand voice, and edit raw video into a short promotional clip. OpenAI points to ad tech company Taboola cutting its own campaign creation time from one to two hours down to under ten minutes using the tool, a company reported figure that a retailer or operator trying it should treat as a best case, not a guarantee. Availability varies by plan, region and workspace settings, so what shows up for a given business's account may differ from what's advertised. For a Northwestern Ontario tourism lodge or retail shop that already writes its own social captions and seasonal ads, this is a tool worth testing on one real campaign, not a reason to assume marketing work no longer needs a person behind it.",
       "why": {
         "title": "Why it matters here",
-        "body": "Northwestern Ontario's tourism season runs on video, trail conditions, room tours, gear demonstrations, and on long guest conversations that span weeks before a trip happens. A tool that can watch video directly and hold context for a full day fits that pattern closer than most AI features do, which is exactly why it's worth an operator's five minutes to try before assuming it's not relevant yet."
+        "body": "Northwestern Ontario's tourism season and retail calendar both run on repeated, time boxed campaigns, a spring booking push, a holiday sale, that get rebuilt from scratch every year. A tool that drafts the first version in your own voice is a real time saver if it works as described, which is worth testing on a low stakes campaign before trusting it with a big one."
       },
       "cta": {
-        "hook": "Running a lodge, outfitter or tour business that leans on video or long guest conversations?",
-        "commentQ": "Would video review or an AI that remembers the whole conversation help your season more?"
+        "hook": "Running seasonal campaigns for a shop, lodge or tour business?",
+        "commentQ": "Would a faster first draft of your ad copy help more than a faster video edit?"
       },
-      "storyCta": "What OpenAI's newest model means for Northwestern Ontario tourism operators, link in bio",
+      "storyCta": "OpenAI's new ChatGPT Marketing tool, what it means for Northwestern Ontario retail and tourism, link in bio",
       "reelLines": [
-        "A new AI model can watch video.",
-        "It can also work a full day.",
-        "Built for tourism? No. Useful there? Yes.",
-        "Trail videos, long bookings, one tool.",
-        "Would this help your season more?"
+        "ChatGPT can now draft ad campaigns.",
+        "It connects to Canva and HubSpot.",
+        "One company says it's ten times faster.",
+        "That number is OpenAI's own claim.",
+        "Faster drafts, or faster video, which matters more?"
       ],
       "captions": {
-        "carousel": "Northwestern Ontario tourism operators just got a new tool worth five minutes of attention. OpenAI's newest model, GPT-6.3 Astra, can now understand video directly and stay on one task for up to 24 hours, two capabilities that map onto trail and room video review and long, multi step guest bookings. No new subscription is needed beyond what Plus, Pro or Business ChatGPT already includes. Would video review or an AI that remembers the whole conversation help your season more. Full breakdown in bio.\n#ThunderBayAI #AIforBusiness #Tourism #NorthwesternOntario",
-        "story": "Story frame, link sticker to thunderbayai.com and a poll: would AI video review or all day memory help your business more?",
-        "followUpComment": "Source: https://openai.com/index/introducing-gpt-6-3-astra"
+        "carousel": "Northwestern Ontario retailers and tourism operators just got a new marketing assistant worth testing. OpenAI's ChatGPT for Marketing plugin connects to tools like Canva and HubSpot to draft a campaign brief, ad copy and even a short video in your own brand voice. OpenAI says one customer cut campaign creation from two hours to under ten minutes, a company reported figure, not an independent test, and availability varies by plan and region. Would a faster first draft of your ad copy help more than a faster video edit. Full breakdown in bio.\n#ThunderBayAI #AIforBusiness #Tourism #Retail",
+        "story": "Story frame, link sticker to thunderbayai.com and a poll: faster ad copy or faster video edits, which would help your season more?",
+        "followUpComment": "Source: https://openai.com/index/market-beyond-your-means"
       },
-      "source": "https://openai.com/index/introducing-gpt-6-3-astra"
+      "source": "https://openai.com/index/market-beyond-your-means"
     },
     {
       "kind": "card",
@@ -200,34 +200,34 @@
       "accent": "#0369a1",
       "cover": {
         "chip": "FUNDING FRIDAY",
-        "hook": "A federal program will cover up to 75 percent of non capital costs for a Northwestern Ontario business integrating AI into its own operations, or up to half of capital costs",
-        "sub": "FedNor's Regional Artificial Intelligence Initiative funds AI commercialization and adoption in Northern Ontario, continuous intake. Confirm eligibility and current terms with FedNor before applying."
+        "hook": "A Northwestern Ontario small business can get up to $20,000, covering half the cost, to build and carry out a structured plan for adopting AI in its own operations",
+        "sub": "NOIC's Building Blueprints for AI Adoption program funds a 30/60/90 day AI adoption plan for SMEs in the Thunder Bay, Kenora and Rainy River districts. Confirm eligibility and current terms with NOIC before applying."
       },
-      "detailChip": "FedNor Regional Artificial Intelligence Initiative (RAII)",
+      "detailChip": "NOIC Building Blueprints for AI Adoption (BBAA)",
       "title": "Who it's for and how it works",
-      "body": "FedNor's Regional Artificial Intelligence Initiative supports AI commercialization and adoption across Northern Ontario, helping AI scale-ups bring products to market and helping other small and medium businesses integrate AI into their own operations. Coverage runs up to 50 percent of capital costs and up to 75 percent of non-capital costs for for-profit applicants, with intake continuous. Eligible applicants include incorporated SMEs, not-for-profits, Indigenous communities and organizations, and municipalities in Northern Ontario; retail and service-based businesses are excluded. The application runs in two phases through the FedNor portal, and the program asks applicants to contact a FedNor officer before applying to confirm fit.",
+      "body": "The Northwestern Ontario Innovation Centre's Building Blueprints for AI Adoption program helps growth oriented small and medium businesses in the Thunder Bay, Kenora and Rainy River districts explore and put AI to work in their own operations, covering up to 50 percent of eligible project costs to a maximum of $20,000. Applicants work with NOIC to build a 30/60/90 day AI adoption plan before funding is approved, and the money reimburses eligible AI software, consulting and integration costs. Distributors, resellers, retail only businesses and projects already underway are excluded, and the program asks applicants to connect with NOIC directly to confirm fit before applying.",
       "why": {
         "title": "Why it matters",
-        "body": "This is one of the few programs built specifically around AI rather than general business growth, which matters for a Northwestern Ontario business further along than just trying a free chatbot. Confirm your project's eligibility and current terms directly with FedNor before applying; this is guidance, not a guarantee."
+        "body": "This is one of the few local programs built specifically to fund the planning work, the 30/60/90 day roadmap, that most businesses skip before buying an AI tool, not just the tool itself. Confirm your project's eligibility and current terms directly with NOIC before applying, this is guidance, not a guarantee."
       },
       "cta": {
-        "hook": "Working on an AI project that goes beyond trying a chatbot?",
-        "commentQ": "Would help finding a FedNor officer or help scoping the project matter more right now?"
+        "hook": "Thinking about an AI project but haven't put a plan on paper yet?",
+        "commentQ": "Would help building the adoption plan or help finding the right tool matter more right now?"
       },
-      "storyCta": "A federal program covers up to 75 percent of AI adoption costs in Northern Ontario, link in bio",
+      "storyCta": "A Northwestern Ontario program covers up to $20,000 to plan and adopt AI, link in bio",
       "reelLines": [
-        "FedNor funds AI adoption in the North.",
-        "Up to 75 percent of some costs.",
-        "Retail and service businesses don't qualify.",
-        "Contact a FedNor officer before applying.",
-        "Confirm eligibility with FedNor before you apply."
+        "NOIC funds AI adoption planning.",
+        "Up to 20,000 dollars, half the cost.",
+        "Retail only businesses don't qualify.",
+        "You build a 30/60/90 day plan first.",
+        "Confirm eligibility with NOIC before you apply."
       ],
       "captions": {
-        "carousel": "Northwestern Ontario businesses can get up to 75 percent of some AI project costs covered by a federal program. FedNor's Regional Artificial Intelligence Initiative funds AI commercialization and adoption across Northern Ontario, covering up to 50 percent of capital costs and up to 75 percent of non-capital costs for for-profit applicants, continuous intake. Retail and service-based businesses are excluded, and the program asks you to contact a FedNor officer before applying. Confirm eligibility and current terms with FedNor before applying. Link in bio.\n#ThunderBayAI #FundingFriday #FedNor #NorthwesternOntario",
-        "story": "Story frame, link sticker to thunderbayai.com and a poll: adopting AI in your own operations, or building an AI product to sell?",
-        "followUpComment": "Program details: https://fednor.canada.ca/en/our-programs/regional-artificial-intelligence-initiative-raii-northern-ontario"
+        "carousel": "Northwestern Ontario businesses can get up to $20,000 toward adopting AI in their own operations. NOIC's Building Blueprints for AI Adoption program covers up to 50 percent of eligible costs for growth oriented SMEs in the Thunder Bay, Kenora and Rainy River districts, after you work with NOIC to build a 30/60/90 day AI adoption plan. Distributors, resellers and retail only businesses are excluded. Confirm eligibility and current terms with NOIC before applying. Link in bio.\n#ThunderBayAI #FundingFriday #NOIC #NorthwesternOntario",
+        "story": "Story frame, link sticker to thunderbayai.com and a poll: do you have an AI adoption plan written down, or just an idea?",
+        "followUpComment": "Program details: https://www.nwoinnovation.ca/programs/bbaa/"
       },
-      "source": "https://fednor.canada.ca/en/our-programs/regional-artificial-intelligence-initiative-raii-northern-ontario"
+      "source": "https://www.nwoinnovation.ca/programs/bbaa/"
     },
     {
       "kind": "card",
@@ -235,49 +235,49 @@
       "accent": "#b45309",
       "cover": {
         "chip": "THE LIST",
-        "hook": "4 things an AI driven chip shortage pushing up car prices means for a Northwestern Ontario business that runs a truck or equipment fleet",
-        "sub": "AI data centers are competing with automakers for the same memory chips, and one auto-data firm estimates it adds about 300 dollars to the average new vehicle by 2027. Here's what that actually means if you replace trucks or equipment on a cycle."
+        "hook": "4 things to check before you trust an AI answer enough to act on it, after a Kansas small business owner got sanctioned over how he used ChatGPT in his own court case",
+        "sub": "He won an early round against Airbnb with ChatGPT's help, then got sanctioned for how an AI tool handled confidential evidence. Here's what that case actually teaches a Northwestern Ontario business about trusting AI output."
       },
       "list": [
         {
-          "title": "The chip shortage is being caused by AI data centers, not a supply chain problem with cars themselves",
-          "body": "AI infrastructure is buying up the same memory chips automakers need, with some buyers reportedly paying well above standard rates. That's demand from an entirely different industry landing on your truck's price tag."
+          "title": "Winning with AI's help and using it safely are two different tests",
+          "body": "The Kansas case shows both at once: ChatGPT helped a self represented small business owner win an early trademark ruling against Airbnb, then he was sanctioned months later for letting an AI tool access the other side's confidential files without the safeguards the court required."
         },
         {
-          "title": "The 300 dollar estimate is a projection from one auto-data firm, not a confirmed price increase",
-          "body": "Mobility Global's figure, reported by the Wall Street Journal, is an estimate for the average new vehicle in 2027. Treat it as a planning number, not a guarantee of what any specific truck will cost."
+          "title": "Ask what the AI tool can see, not just what it can say",
+          "body": "The sanction wasn't about a wrong answer, it was about what documents an AI agent was allowed to read. Before you connect any AI tool to your files, know exactly what it can access and where that data goes."
         },
         {
-          "title": "Automakers are already adjusting, which usually means the cost reaches buyers eventually",
-          "body": "Ford and General Motors have raised their 2026 raw material forecasts by hundreds of millions of dollars, citing memory chip costs. Analysts expect the pressure to last well into 2027 and possibly longer."
+          "title": "A confident answer is not a verified one",
+          "body": "Treat anything AI tells you about a contract, a grant eligibility question, or a legal filing as a first draft a professional should check, not a final answer, especially before it enters a court record, a loan application or a signed agreement."
         },
         {
-          "title": "If your business runs a fleet, this is a budgeting conversation worth having now, not after your next quote",
-          "body": "A Northwestern Ontario trades, forestry or mining operation that replaces trucks or equipment on a set cycle has more room to plan around a cost increase that's six to twelve months out than one that arrives at the dealership unannounced."
+          "title": "The more serious the stakes, the more the paperwork matters",
+          "body": "The court didn't object to AI use itself, it objected to missing certification about deletion, access and security safeguards. For anything with real legal or financial weight, document how you used the tool, not just what it told you."
         }
       ],
       "why": {
         "title": "Why it matters",
-        "body": "None of this is about choosing an AI tool. It's about understanding that the AI industry's own costs don't stay contained to AI, they show up in ordinary purchases like a work truck, usually before most people connect the two."
+        "body": "Most Northwestern Ontario businesses aren't fighting a trademark case, but plenty are using AI for contracts, grant applications or customer disputes, exactly the kind of stakes where a confident wrong answer, or an unchecked data sharing setting, costs more than it saves."
       },
       "cta": {
-        "hook": "Budgeting for a fleet replacement in the next year or two?",
-        "commentQ": "Save this for the next time you're pricing out a work truck."
+        "hook": "Using AI for anything with real legal or financial weight?",
+        "commentQ": "Save this before you paste your next contract or grant application into an AI tool."
       },
-      "storyCta": "4 things an AI driven chip shortage means for your next work truck, link in bio",
+      "storyCta": "4 things an AI court sanctions case teaches about trusting AI answers, link in bio",
       "reelLines": [
-        "AI data centers are competing for chip supply.",
-        "That could add 300 dollars to your truck.",
-        "It's a projection, not a guarantee yet.",
-        "Automakers are already raising their own forecasts.",
-        "Save this before your next truck quote."
+        "A man won against Airbnb using ChatGPT.",
+        "Then got sanctioned for how he used it.",
+        "Know what the AI tool can access.",
+        "A confident answer isn't a verified one.",
+        "Save this before your next legal document."
       ],
       "captions": {
-        "carousel": "Northwestern Ontario fleets, 4 things an AI driven chip shortage means for your next truck purchase. AI data centers are competing with automakers for the same memory chips, and auto-data firm Mobility Global estimates that could add about 300 dollars to the average new vehicle by 2027, a Wall Street Journal reported figure, not a confirmed price. Ford and General Motors have already raised their 2026 raw material forecasts citing the same cause. If your business replaces trucks or equipment on a cycle, this is worth a budgeting conversation now. Save this for the next time you're pricing out a work truck. Full list in bio.\n#ThunderBayAI #TheList #Trades #NorthwesternOntario",
-        "story": "Story frame, link sticker to thunderbayai.com and a poll: planning a fleet replacement in the next year, or already locked in?",
-        "followUpComment": "Source: https://aiweekly.co/alerts/mobility-global-ai-chip-demand-to-add-300-to-2027-car-cost"
+        "carousel": "A Kansas small business owner won an early round against Airbnb with ChatGPT's help, then got sanctioned for how an AI tool handled the other side's confidential files. 4 things that case teaches a Northwestern Ontario business about trusting AI answers: know what the tool can access, treat confident answers as drafts a professional should check, and document how you used it on anything with real legal or financial weight. Save this before your next contract or grant application. Full list in bio.\n#ThunderBayAI #TheList #AITips #NorthwesternOntario",
+        "story": "Story frame, link sticker to thunderbayai.com and a poll: do you fact check AI answers before acting on them, always or sometimes?",
+        "followUpComment": "Source: https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/"
       },
-      "source": "https://aiweekly.co/alerts/mobility-global-ai-chip-demand-to-add-300-to-2027-car-cost"
+      "source": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/"
     },
     {
       "kind": "card",
@@ -285,34 +285,34 @@
       "accent": "#4338ca",
       "cover": {
         "chip": "THE TAKE",
-        "hook": "Apple just let a smart display owner choose ChatGPT, Gemini or Claude instead of Siri by default, and the real story for Northwestern Ontario isn't which AI assistant wins, it's that the choice now belongs to whoever owns the device",
-        "sub": "HomeView's first major software update opens the smart display to third-party AI chatbot apps. For a Thunder Bay household or small business running one at a front desk or in a shop, that's a decision worth making on purpose, not by default."
+        "hook": "Canada keeps delaying open banking, and a new op-ed argues agentic AI just raised the cost of that delay, a cost a Northwestern Ontario small business feels every time it hands over bank statements by hand for a loan or a grant application",
+        "sub": "BetaKit's Rebecca Mulholland argues AI agents acting on financial data are a reason to finish Canada's open banking rules, not pause them. The real NWO angle: every FedNor, NOHFC or bank application still runs on paperwork open banking was supposed to fix."
       },
       "detailChip": "The take",
-      "title": "The real lesson from Apple opening HomeView to other AI chatbots isn't the chatbots, it's who decides",
-      "body": "Apple's HomeView smart display got its first major software update on December 10, adding support for third-party voice chatbot apps alongside Siri, with outlets reporting ChatGPT, Gemini and Claude among the apps that can appear, through the paired iPhone rather than the display alone. None of this is a Northwestern Ontario story on its own; HomeView is a new Apple product and adoption data for the region doesn't exist yet. But the pattern underneath it is familiar and does apply here: a device a household or small business already owns just quietly gained the ability to run a different company's AI assistant as its default voice, and the owner, not Apple, now makes that call. A Thunder Bay business using a smart display at a front desk or a shop counter, or a household using one at home, is making a real choice about which company's AI is listening and responding, whether anyone treats it as a decision or not.",
+      "title": "The real lesson from Canada's open banking delay isn't about AI agents, it's about paperwork that never got fixed",
+      "body": "BetaKit columnist Rebecca Mulholland argued on December 18 that agentic AI, tools that can act on a business's financial data on its own, is a reason to finish Canada's long delayed open banking framework, not a reason to pause it, since the country has already committed to the rules and mostly needs to finish building them. Canada named a US based standards body to set the technical rules for data sharing this fall, and the payment side of open banking still depends on a Real Time Rail that industry testing won't even begin until next year. None of this is a Northwestern Ontario headline, but the gap it's describing is a familiar one here: every time a local business applies for a FedNor grant, a NOHFC stream or a bank loan, it's still manually assembling and uploading financial documents that open banking, if it existed, would let it share with one click and one consent screen.",
       "why": {
         "title": "Why it matters here",
-        "body": "Every Northwestern Ontario business or household with a smart device is already making an AI vendor choice, by default if not on purpose. Apple opening up the option doesn't create that decision, it just makes it visible: worth five minutes of actually choosing, instead of leaving it to whichever assistant shipped first."
+        "body": "AI agents won't fix a paperwork problem Canada's banking rules created. A Northwestern Ontario business spends real time every grant cycle re proving numbers a bank or a program could already see, if the plumbing behind it existed. That's a cost worth naming the next time an application asks for three years of statements again."
       },
       "cta": {
-        "hook": "Would you rather pick which AI assistant runs on your own devices, or leave it set to the default?",
-        "commentQ": "Which would you actually choose: Siri, ChatGPT, Gemini or Claude?"
+        "hook": "Spent real hours assembling financial documents for a grant or loan application this year?",
+        "commentQ": "What costs you more time, assembling the paperwork or waiting for a decision?"
       },
-      "storyCta": "Why Apple opening its smart display to other AI chatbots matters more here than it looks, link in bio",
+      "storyCta": "Why Canada's open banking delay is really a Northwestern Ontario paperwork problem, link in bio",
       "reelLines": [
-        "Apple just opened its smart display up.",
-        "ChatGPT, Gemini and Claude can now run there.",
-        "You, not Apple, pick the default now.",
-        "That choice was already yours, just invisible.",
-        "Which AI would you actually pick?"
+        "Canada keeps delaying open banking.",
+        "AI agents just raised the cost of waiting.",
+        "Every grant application still needs manual paperwork.",
+        "Open banking was supposed to fix that.",
+        "What costs you more, paperwork or waiting?"
       ],
       "captions": {
-        "carousel": "Northwestern Ontario households and businesses just got a decision made visible. Apple's HomeView smart display opened up to third-party AI chatbot apps this month, with ChatGPT, Gemini and Claude reported among the options, available through the paired iPhone. HomeView itself isn't a local story, but the pattern is: a device you already own just gained the ability to run a different company's AI as its default voice, and you, not Apple, make that call. Which would you actually choose, Siri, ChatGPT, Gemini or Claude. Full take in bio.\n#ThunderBayAI #Mindset #SmartHome #NorthwesternOntario",
-        "story": "Story frame, link sticker to thunderbayai.com and a poll: which AI assistant would you actually pick for your own devices?",
-        "followUpComment": "Source: https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants"
+        "carousel": "Northwestern Ontario businesses know this cost already: assembling the same financial documents over and over for a FedNor grant, a NOHFC stream or a bank loan. A BetaKit op-ed argues that agentic AI, tools that can act on your financial data directly, is a reason to finally finish Canada's delayed open banking rules, not pause them, since the country committed to the framework years ago and mostly needs to finish building it. The payment side still depends on a Real Time Rail that won't even begin industry testing until next year. What costs you more, assembling the paperwork or waiting for a decision. Full take in bio.\n#ThunderBayAI #Mindset #OpenBanking #NorthwesternOntario",
+        "story": "Story frame, link sticker to thunderbayai.com and a poll: what costs you more, assembling paperwork or waiting on a decision?",
+        "followUpComment": "Source: https://betakit.com/agentic-ai-is-exposing-the-cost-of-canadas-open-banking-delays/"
       },
-      "source": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants"
+      "source": "https://betakit.com/agentic-ai-is-exposing-the-cost-of-canadas-open-banking-delays/"
     }
   ]
 }
