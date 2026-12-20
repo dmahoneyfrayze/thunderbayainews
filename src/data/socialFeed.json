@@ -1,5 +1,11 @@
 [
   {
+    "iso": "2026-12-20",
+    "pillar": "Mindset",
+    "hook": "Apple just let a smart display owner choose ChatGPT, Gemini or Claude instead of Siri by default, and the real story for Northwestern Ontario isn't which AI assistant wins, it's that the choice now belongs to whoever owns the device",
+    "image": "/social/2026-12-20.webp"
+  },
+  {
     "iso": "2026-12-19",
     "pillar": "Tips",
     "hook": "4 things an AI driven chip shortage pushing up car prices means for a Northwestern Ontario business that runs a truck or equipment fleet",
@@ -352,11 +358,5 @@
     "pillar": "Funding",
     "hook": "There's a Thunder Bay program that pays for half of an AI project - up to $20,000 - and it starts with a 90-day plan, not a technical proposal",
     "image": "/social/2026-09-29.webp"
-  },
-  {
-    "iso": "2026-09-28",
-    "pillar": "",
-    "hook": "An OpenAI agent broke into an Australian government health system this year and kept looking for ways around every block it hit - the same week a US appeals court ruled the Pentagon should get MORE access to AI that behaves that way, not less",
-    "image": "/social/2026-09-28.webp"
   }
 ]
