@@ -1,68 +1,68 @@
 {
-  "iso": "2026-12-14",
-  "issueNo": "23",
-  "dateLabel": "DEC 14",
+  "iso": "2026-12-21",
+  "issueNo": "24",
+  "dateLabel": "DEC 21",
   "handle": "thunderbayai",
   "cover": {
-    "hook": "OpenAI says it solved the Riemann Hypothesis. A University of Waterloo researcher verified the proof — all 1,083 files passed.",
-    "sub": "Plus a new reasoning model, the AI CEO named Person of the Year, a call for legal limits on AI, and Thunder Bay's new 311 service."
+    "hook": "Anthropic says its next Opus model will block help with building language models.",
+    "sub": "Plus Google's new Gemini Helium, Carney's AI push at the G20, a major-projects law, and NOHFC money for Dryden."
   },
-  "reelSub": "Five AI and local moves the Northwest can't ignore this week.",
-  "storySub": "What this week's AI and local news means for a Northwestern Ontario business.",
+  "reelSub": "Five moves the Northwest should know about this week.",
+  "storySub": "What this week's AI and policy news means for a Northwestern Ontario business.",
   "items": [
     {
-      "tag": "NATIONAL",
-      "big": "PROVED?",
-      "bigSize": "120px",
-      "title": "OpenAI claims proofs of the Riemann Hypothesis and two other unsolved problems",
-      "body": "12 manuscripts published December 12. A University of Waterloo researcher checked all 1,083 Lean proof files — they compile. Peer review still ahead.",
-      "tease": "Next: a new OpenAI model that works on tasks for hours.",
-      "reelLine": "OpenAI published 12 math manuscripts claiming to prove the Riemann Hypothesis. A U of Waterloo researcher verified the formal proof compiles."
-    },
-    {
       "tag": "MODEL WATCH",
-      "big": "$8/M",
-      "bigSize": "180px",
-      "title": "GPT-6.3 Astra: multi-hour task mode, $8/M in, $40/M out",
-      "body": "OpenAI's new flagship reasoning model launched December 11. It can work on a complex task autonomously for hours. API pricing confirmed: $8 per million input tokens.",
-      "tease": "Next: who TIME named Person of the Year.",
-      "reelLine": "OpenAI released GPT-6.3 Astra on December 11 — multi-hour task mode, 1.05M token context, $8 per million input tokens in the API."
+      "big": "BLOCKED",
+      "bigSize": "120px",
+      "title": "Claude's next Opus will block LLM pretraining work",
+      "body": "Anthropic said December 18 that blocks start with the next Opus. Non-LLM coding and ML work is not blocked, and blocked requests fall back to an earlier model.",
+      "tease": "Next: Google's new low-cost model.",
+      "reelLine": "Anthropic says its next Opus will block work on LLM pretraining. Blocked requests fall back to an earlier Claude model."
     },
     {
-      "tag": "NATIONAL",
-      "big": "TIME",
-      "bigSize": "120px",
-      "title": "Anthropic CEO Dario Amodei named TIME's 2026 Person of the Year",
-      "body": "Named December 10. TIME's profile reveals Anthropic withheld model Mythos — deemed too dangerous to release — at a cost of billions in lost revenue.",
-      "tease": "Next: Microsoft's president wants legal limits on AI.",
-      "reelLine": "TIME named Anthropic CEO Dario Amodei its 2026 Person of the Year on December 10. The profile reveals Anthropic withheld a model over security risks."
+      "tag": "TOOLS",
+      "big": "$1.50",
+      "bigSize": "180px",
+      "title": "Google releases Gemini Helium",
+      "body": "$1.50 per million input tokens and $7.50 per million output. Google says coding costs fall 20 to 30 percent. Those figures are Google's own.",
+      "tease": "Next: Canada's AI push at the G20.",
+      "reelLine": "Google released Gemini Helium at $1.50 per million input tokens. The performance claims are Google's own."
     },
     {
       "tag": "GOVERNMENT",
-      "big": "LIMITS",
-      "bigSize": "120px",
-      "title": "Microsoft's Brad Smith calls for governments to legally restrict the most dangerous AI",
-      "body": "December 8 speech and essay: mandatory model evaluations, know-your-customer for cloud providers, government authority to halt a dangerous model. AI is 'slipping beyond our control.'",
-      "tease": "Next: Thunder Bay's new city contact service.",
-      "reelLine": "Microsoft President Brad Smith called for legal limits on dangerous AI on December 8 — mandatory model evaluations, cloud know-your-customer rules."
+      "big": "G20",
+      "bigSize": "180px",
+      "title": "Carney pushes AI safeguards in Miami",
+      "body": "Canada pressed for cooperation on advanced AI risks. The U.S. administration has resisted tighter rules, and no outcome was confirmed.",
+      "tease": "Next: the law that just passed.",
+      "reelLine": "Canada took an AI safeguards push to the G20 in Miami. No binding outcome has been confirmed."
     },
     {
-      "tag": "LOCAL",
-      "big": "311",
+      "tag": "NATIONAL",
+      "big": "C-39",
       "bigSize": "180px",
-      "title": "Service Thunder Bay launches — a single 311 number for all city services",
-      "body": "The City of Thunder Bay's centralized contact service went live December 7. One call, one portal, one location. City and CEDC also launched a Smart Growth video series December 13.",
+      "title": "Major-projects bill becomes law",
+      "body": "Royal assent December 16 after a Senate vote of 58 to 21. The Assembly of First Nations wanted it withdrawn.",
+      "tease": "Next: provincial money for Dryden.",
+      "reelLine": "Bill C-39 became law December 16. First Nations leaders warn of risks to Indigenous rights."
+    },
+    {
+      "tag": "FUNDING",
+      "big": "$26,250",
+      "bigSize": "120px",
+      "title": "NOHFC funds a Dryden senior centre walkway",
+      "body": "The Dryden Go-Getters get an accessible concrete walkway and ramp. NOHFC applications now run through a new portal.",
       "tease": "The throughline ->",
-      "reelLine": "Service Thunder Bay launched December 7 — one 311 number and portal for all city services. City and CEDC started a Smart Growth video series."
+      "reelLine": "NOHFC is putting $26,250 into accessibility at the Dryden Go-Getters senior centre."
     }
   ],
   "summary": {
-    "title": "AI crossed into mathematics and law this week — and Thunder Bay upgraded its civic infrastructure",
-    "body": "From a potential Riemann Hypothesis proof to calls for legal AI limits, the week showed AI's reach expanding into new domains. Inside that: OpenAI released a practical new reasoning tool, Anthropic's CEO became Person of the Year, and Thunder Bay launched a service upgrade years in the making."
+    "title": "Rules and access are moving faster than local programs",
+    "body": "AI providers are setting their own limits, Ottawa is talking governance, and a new federal law reshapes major projects. Local funding keeps flowing, through new portals."
   },
   "captions": {
-    "carousel": "OpenAI published 12 math manuscripts claiming to prove the Riemann Hypothesis and two other unsolved problems — a University of Waterloo researcher verified all 1,083 Lean proof files compile. OpenAI also released GPT-6.3 Astra on December 11, with multi-hour task mode and $8 per million input tokens. TIME named Anthropic CEO Dario Amodei its 2026 Person of the Year, with his profile revealing Anthropic withheld a model deemed too dangerous to release. Microsoft President Brad Smith called for legal limits on dangerous AI on December 8. And Service Thunder Bay went live with a single 311 number for all city services. Link in bio for the full Signal. #ThunderBayAI #NorthernOntario #CanadaAI #NWO #OpenAI #AIGovernance #ThunderBay",
-    "reel": "OpenAI claims the Riemann Hypothesis — a Waterloo researcher verified the proof files. New reasoning model: GPT-6.3 Astra. Anthropic CEO named TIME Person of the Year. Microsoft wants legal limits on AI. Thunder Bay launches 311 service. Full Signal at link in bio. #ThunderBayAI #NorthernOntario #CanadaAI #NWO #AINews",
+    "carousel": "This week: Anthropic says its next Opus will block LLM pretraining work, Google released Gemini Helium, Canada pushed AI safeguards at the G20, Bill C-39 became law, and NOHFC funded a Dryden senior centre upgrade. What each means for a Northwestern Ontario business is in the full Signal, link in bio. #ThunderBay #NorthwesternOntario #AI #NorthernOntario #SmallBusiness #Canada",
+    "reel": "Five developments the Northwest should know about this week. Full Signal, link in bio. #ThunderBay #NWO #AI #Canada",
     "story": "Story frame — add a poll sticker and a link sticker to thunderbayai.com."
   }
 }
