@@ -1,5 +1,11 @@
 [
   {
+    "iso": "2026-12-22",
+    "pillar": "How-To",
+    "hook": "A Northwestern Ontario tradesperson, landlord or shop owner can now point a phone camera at a real problem and talk it through with ChatGPT in real time, a free upgrade OpenAI only shipped this month",
+    "image": "/social/2026-12-22.webp"
+  },
+  {
     "iso": "2026-12-21",
     "pillar": "",
     "hook": "Cisco just put $9 million behind a new AI research hub in Edmonton, led by a Turing Award winner, the kind of dedicated agentic AI research investment Northwestern Ontario has never seen a dollar of",
@@ -352,11 +358,5 @@
     "pillar": "How-To",
     "hook": "Two of the biggest AI companies just cut their prices in the same week - here's how to tell if switching actually saves your business money",
     "image": "/social/2026-10-01.webp"
-  },
-  {
-    "iso": "2026-09-30",
-    "pillar": "AI for Business",
-    "hook": "An AI video tool can now take one ad that's already working and spit out 100 new versions of it, including versions built for other countries",
-    "image": "/social/2026-09-30.webp"
   }
 ]
