@@ -1,5 +1,11 @@
 [
   {
+    "iso": "2026-12-23",
+    "pillar": "Local Spotlight",
+    "hook": "Domtar's sawmills in Thunder Bay and Atikokan are using AI to grade lumber board by board, catching defects like fire related insect holes that are hard for a person to catch every single time",
+    "image": "/social/2026-12-23.webp"
+  },
+  {
     "iso": "2026-12-22",
     "pillar": "How-To",
     "hook": "A Northwestern Ontario tradesperson, landlord or shop owner can now point a phone camera at a real problem and talk it through with ChatGPT in real time, a free upgrade OpenAI only shipped this month",
@@ -352,11 +358,5 @@
     "pillar": "Tips",
     "hook": "4 things this week's AI agent security incidents mean for your own business",
     "image": "/social/2026-10-02.webp"
-  },
-  {
-    "iso": "2026-10-01",
-    "pillar": "How-To",
-    "hook": "Two of the biggest AI companies just cut their prices in the same week - here's how to tell if switching actually saves your business money",
-    "image": "/social/2026-10-01.webp"
   }
 ]
