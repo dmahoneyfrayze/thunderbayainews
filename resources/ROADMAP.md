@@ -526,6 +526,45 @@ than a standalone result) rather than something a content or SEO fix can move, a
 fourth pass without new evidence. Per-post custom OG cards, a Lighthouse/perf pass, and a
 contrast/focus-state accessibility sweep remain open SITE-level items from prior cycles.
 
+### DONE 2026-12-24 — site-wide keyboard focus-visible states (commit `a29410e`)
+The 2026-12-19 brief's GSC striking-distance was empty again, and the other open signals from
+that brief weren't yet re-check-worthy: `/blog/nrc-irap-rd-funding-advisory-...` (102im, 1.0%
+CTR, pos31.6) had an internal-linking pass just 7 days prior (2026-12-17) — too early for that
+lever to show movement. `/about/` (58im, 0% CTR, pos6.9) has had three fixes (title/meta,
+internal-linking, canonical) already and per the 2026-12-17 FOLLOW-UP isn't worth a fourth pass
+without new evidence. The recurring split-row GSC quirk for `ontario-ai-rules-municipalities-
+ipc-ohrc-nwo` (two rows again this brief) was checked against `src/data/posts.js` — only one
+slug matches that prefix, confirming it's a single real page, not a site-side duplicate-URL bug
+(the 2026-10-08 canonical fix already covers it) — so per the explicit 2026-12-17 caution this
+was left alone rather than blind-re-running that fix without a raw GSC export to diagnose the
+split. The one fresh zero-CTR/good-position candidate (`ai-diabetic-retinopathy-screening-...`,
+24im, 0% CTR, pos5.7) was checked and already has both a <=52-char `seoTitle` and a <=155-char
+`metaDescription` — the root cause the title/meta lever fixes doesn't apply here, and forcing a
+cosmetic rewrite with no diagnosed cause would be exactly the kind of unfounded edit the autopilot
+protocol should avoid. Per protocol, fell back to the backlog: accessibility backlog item 6
+("contrast, focus states...") has been open since the original backlog and was only half-closed
+by the 2026-11-26 reduced-motion fix, which explicitly left focus states as the other open half.
+A `grep -rn "focus" src/index.css` confirmed zero `:focus-visible` rules existed anywhere except
+`.form-input:focus` (which already has its own visible box-shadow ring) — every other interactive
+element (nav links, buttons, the funding-radar search/filter controls) relied purely on each
+browser's own default outline against this site's custom card/button surfaces, and one control
+(`FundingRadar.jsx`'s search input) had an inline `outline: 'none'` silently removing even that.
+Added a site-wide `:focus-visible` rule (`a`, `button`, `input`, `textarea`, `select`,
+`[tabindex]`) using the existing accessible `--primary-cyan` token for the ring, plus a
+`.dark-band` override using `--cyan-bright` so it still reads against the Weekly Brief/footer's
+`#0B1020` background — both colors already in use elsewhere in the design system, no new tokens.
+Removed the inline `outline: 'none'` on the funding-radar search input so the new rule reaches it.
+Uses `:focus-visible` (not `:focus`) so the ring shows for keyboard navigation only, not mouse
+clicks — no visual change for most visitors. No content, copy, or layout changed. Verified:
+`npm run lint` clean (pre-existing `no-useless-escape` warnings only), `npm run build` succeeded,
+and `dist/assets/*.css` contains the new `:focus-visible` rule.
+**FOLLOW-UP:** remaining open SITE-level items: per-post custom OG cards, a Lighthouse/perf pass,
+and the contrast half of the accessibility sweep (color-contrast audit across text-muted/button
+states, not yet done). Re-check the 2026-12-17 IRAP internal-linking pass and the recurring
+ontario-ai-rules split-row in 2-3 more briefs; if the split row persists and a raw GSC export
+ever becomes available, use it to confirm whether it's a device/query aggregation artifact (most
+likely) before touching the canonical fix again.
+
 ## Autonomous improvement protocol (the monthly agent MUST follow)
 1. Read this ROADMAP, the STRATEGY thesis, and the current site. Pick the **single highest-value
    item from the top of the backlog** that is shippable this run (or a clear sub-step of it).
