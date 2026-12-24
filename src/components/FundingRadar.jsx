@@ -637,7 +637,6 @@ const styles = {
     background: 'none',
     border: 'none',
     color: 'hsl(var(--text-primary))',
-    outline: 'none',
     width: '100%',
     fontFamily: 'inherit',
     fontSize: '14px',

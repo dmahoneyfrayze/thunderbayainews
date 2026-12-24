@@ -314,6 +314,30 @@ h1, h2, h3, h4 {
   box-shadow: 0 0 0 3px hsla(192, 91%, 32%, 0.12);
 }
 
+/* Keyboard focus visibility (WCAG 2.4.7). Relying on each browser's own
+   default outline is inconsistent and easy to lose against this site's
+   custom card/button surfaces, so every natively-focusable element gets an
+   explicit ring in the accent cyan; the dark band (Weekly Brief + footer)
+   gets the brighter neon cyan so it still reads against #0B1020. Only
+   shows for keyboard focus (:focus-visible), not mouse clicks. */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible,
+[tabindex]:focus-visible {
+  outline: 2px solid hsl(var(--primary-cyan));
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+.dark-band a:focus-visible,
+.dark-band button:focus-visible,
+.dark-band input:focus-visible,
+.dark-band [tabindex]:focus-visible {
+  outline-color: hsl(var(--cyan-bright));
+}
+
 /* Responsive Grid/Flex layouts */
 .grid-2 {
   display: grid;
