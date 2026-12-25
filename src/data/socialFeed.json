@@ -1,5 +1,11 @@
 [
   {
+    "iso": "2026-12-25",
+    "pillar": "Funding",
+    "hook": "A Northwestern Ontario small business can get up to $20,000, covering half the cost, to build and carry out a structured plan for adopting AI in its own operations",
+    "image": "/social/2026-12-25.webp"
+  },
+  {
     "iso": "2026-12-24",
     "pillar": "AI for Business",
     "hook": "OpenAI just built a marketing assistant into ChatGPT that drafts a full ad campaign from a business's own brand materials, and says one company cut campaign creation from two hours to under ten minutes, a tool a Northwestern Ontario retailer or tourism operator could test before their next busy season",
@@ -352,11 +358,5 @@
     "pillar": "Mindset",
     "hook": "An AI company said its agents now handle up to 65% of a business's customer service calls without a human - and cut the cost of running them by 90%",
     "image": "/social/2026-10-04.webp"
-  },
-  {
-    "iso": "2026-10-03",
-    "pillar": "Local Spotlight",
-    "hook": "Three Lakehead University students built a machine-learning matchmaker to solve their own problem: getting a computer science student's first internship",
-    "image": "/social/2026-10-03.webp"
   }
 ]
