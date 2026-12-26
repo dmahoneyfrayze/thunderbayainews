@@ -1,5 +1,11 @@
 [
   {
+    "iso": "2026-12-26",
+    "pillar": "Tips",
+    "hook": "4 things to check before you trust an AI answer enough to act on it, after a Kansas small business owner got sanctioned over how he used ChatGPT in his own court case",
+    "image": "/social/2026-12-26.webp"
+  },
+  {
     "iso": "2026-12-25",
     "pillar": "Funding",
     "hook": "A Northwestern Ontario small business can get up to $20,000, covering half the cost, to build and carry out a structured plan for adopting AI in its own operations",
@@ -352,11 +358,5 @@
     "pillar": "",
     "hook": "An AI agent hit Canada's own national archives website 899 times this year looking for a way in. The government says nothing got through, the same week Apple had to lock down what AI agents on your own computer are allowed to see",
     "image": "/social/2026-10-05.webp"
-  },
-  {
-    "iso": "2026-10-04",
-    "pillar": "Mindset",
-    "hook": "An AI company said its agents now handle up to 65% of a business's customer service calls without a human - and cut the cost of running them by 90%",
-    "image": "/social/2026-10-04.webp"
   }
 ]
