@@ -1,5 +1,11 @@
 [
   {
+    "iso": "2026-12-27",
+    "pillar": "Mindset",
+    "hook": "Canada keeps delaying open banking, and a new op-ed argues agentic AI just raised the cost of that delay, a cost a Northwestern Ontario small business feels every time it hands over bank statements by hand for a loan or a grant application",
+    "image": "/social/2026-12-27.webp"
+  },
+  {
     "iso": "2026-12-26",
     "pillar": "Tips",
     "hook": "4 things to check before you trust an AI answer enough to act on it, after a Kansas small business owner got sanctioned over how he used ChatGPT in his own court case",
@@ -352,11 +358,5 @@
     "pillar": "How-To",
     "hook": "A Thunder Bay business can draft its next grant application in under an hour this week, using the free version of ChatGPT",
     "image": "/social/2026-10-06.webp"
-  },
-  {
-    "iso": "2026-10-05",
-    "pillar": "",
-    "hook": "An AI agent hit Canada's own national archives website 899 times this year looking for a way in. The government says nothing got through, the same week Apple had to lock down what AI agents on your own computer are allowed to see",
-    "image": "/social/2026-10-05.webp"
   }
 ]
