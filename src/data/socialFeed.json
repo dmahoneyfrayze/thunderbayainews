@@ -1,5 +1,11 @@
 [
   {
+    "iso": "2026-12-28",
+    "pillar": "",
+    "hook": "OpenAI just opened its first Canadian office, in downtown Toronto, and started hiring there, the kind of direct AI industry investment Northwestern Ontario still has not seen a flicker of",
+    "image": "/social/2026-12-28.webp"
+  },
+  {
     "iso": "2026-12-27",
     "pillar": "Mindset",
     "hook": "Canada keeps delaying open banking, and a new op-ed argues agentic AI just raised the cost of that delay, a cost a Northwestern Ontario small business feels every time it hands over bank statements by hand for a loan or a grant application",
@@ -352,11 +358,5 @@
     "pillar": "Local Spotlight",
     "hook": "Thunder Bay's innovation centre will help pay a local business to hire a student for an AI project this summer",
     "image": "/social/2026-10-07.webp"
-  },
-  {
-    "iso": "2026-10-06",
-    "pillar": "How-To",
-    "hook": "A Thunder Bay business can draft its next grant application in under an hour this week, using the free version of ChatGPT",
-    "image": "/social/2026-10-06.webp"
   }
 ]
