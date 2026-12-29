@@ -1,5 +1,11 @@
 [
   {
+    "iso": "2026-12-29",
+    "pillar": "How-To",
+    "hook": "A Thunder Bay contractor, landlord or shop owner running every job off a sticky note list can now hand that list straight to ChatGPT or Claude, through an update to a to do app a lot of people already use",
+    "image": "/social/2026-12-29.webp"
+  },
+  {
     "iso": "2026-12-28",
     "pillar": "",
     "hook": "OpenAI just opened its first Canadian office, in downtown Toronto, and started hiring there, the kind of direct AI industry investment Northwestern Ontario still has not seen a flicker of",
@@ -352,11 +358,5 @@
     "pillar": "AI for Business",
     "hook": "A Thunder Bay clothing retailer selling online is now competing with a dressing room that lives inside ChatGPT",
     "image": "/social/2026-10-08.webp"
-  },
-  {
-    "iso": "2026-10-07",
-    "pillar": "Local Spotlight",
-    "hook": "Thunder Bay's innovation centre will help pay a local business to hire a student for an AI project this summer",
-    "image": "/social/2026-10-07.webp"
   }
 ]
