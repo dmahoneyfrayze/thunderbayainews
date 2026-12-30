@@ -1,5 +1,11 @@
 [
   {
+    "iso": "2026-12-30",
+    "pillar": "Local Spotlight",
+    "hook": "Thunder Bay Regional Health Sciences Centre built an AI powered app that helps get a stroke patient to the right care fast across all of Northwestern Ontario's spread out hospital network",
+    "image": "/social/2026-12-30.webp"
+  },
+  {
     "iso": "2026-12-29",
     "pillar": "How-To",
     "hook": "A Thunder Bay contractor, landlord or shop owner running every job off a sticky note list can now hand that list straight to ChatGPT or Claude, through an update to a to do app a lot of people already use",
@@ -352,11 +358,5 @@
     "pillar": "Funding",
     "hook": "There's a federal program built specifically to help a Northern Ontario business adopt AI, and it covers up to 75% of what isn't hardware",
     "image": "/social/2026-10-09.webp"
-  },
-  {
-    "iso": "2026-10-08",
-    "pillar": "AI for Business",
-    "hook": "A Thunder Bay clothing retailer selling online is now competing with a dressing room that lives inside ChatGPT",
-    "image": "/social/2026-10-08.webp"
   }
 ]
