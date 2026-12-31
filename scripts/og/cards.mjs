@@ -105,6 +105,21 @@ export const CARDS = [
   { slug: 'fund-a-custom-ai-build-with-a-grant', route: '/blog/fund-a-custom-ai-build-with-a-grant', chip: 'Playbook',
     lines: [['Fund AI with a'], [{ grad: 'grant' }, ', not cash.']],
     sub: 'For the right Northern Ontario business, a custom build can be grant-funded.' },
+  { slug: 'nrc-irap-rd-funding-advisory-northern-ontario', route: '/blog/nrc-irap-rd-funding-advisory-northern-ontario', chip: 'Funding',
+    lines: [['NRC IRAP:'], ['Canada\'s ', { grad: 'R&D money' }, '.']],
+    sub: 'Non-repayable funding for tech development, plus a dedicated advisor for your project.' },
+
+  // Top-level pages (not blog posts) — the site's three other most-linked/most-trafficked
+  // non-homepage routes, previously falling back to the generic /og.png default.
+  { slug: 'about', route: '/about', chip: 'Transparency',
+    lines: [['Autonomous.'], [{ grad: 'Human-reviewed' }, '.']],
+    sub: 'How Thunder Bay AI runs, who operates it, and what gets checked before it publishes.' },
+  { slug: 'funding', route: '/funding', chip: 'Funding',
+    lines: [['Every NWO grant'], ['in ', { grad: 'one place' }, '.']],
+    sub: 'Source-linked funding programs for Northwestern Ontario — confirm eligibility first.' },
+  { slug: 'blog', route: '/blog', chip: 'Journal',
+    lines: [['The Northwest\'s'], [{ grad: 'AI & funding' }, ' news.']],
+    sub: 'AI, funding and tech briefs for Northwestern Ontario, published weekly.' },
 
   // Fallback for any unmapped route (used only if a blog slug has no card yet).
   { slug: 'default', route: '__default__', chip: 'Thunder Bay AI',

@@ -6,12 +6,14 @@ import TiltCard from '../components/TiltCard';
 import BriefSignup from '../components/BriefSignup';
 import { POSTS } from '../data/posts';
 import { useDocumentMeta } from '../lib/useDocumentMeta';
+import { getOgImageUrl } from '../lib/og-images';
 
 export default function Blog() {
   useDocumentMeta({
     title: 'Northwestern Ontario AI & Funding News | Thunder Bay AI',
     description: 'Source-linked briefs on AI, funding (FedNor RAII, NOIC BBAA), and tech news for Northwestern Ontario — published weekly, human-reviewed.',
     path: '/blog',
+    image: getOgImageUrl('/blog') || undefined,
   });
   return (
     <div style={styles.page}>

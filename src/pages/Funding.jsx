@@ -5,6 +5,7 @@ import { ArrowUpRight, ExternalLink } from 'lucide-react';
 import { GRANTS_DATA, formatVerified } from '../data';
 import { useDocumentMeta, canonicalUrl } from '../lib/useDocumentMeta';
 import { useJsonLd } from '../lib/useJsonLd';
+import { getOgImageUrl } from '../lib/og-images';
 import BriefSignup from '../components/BriefSignup';
 
 const SITE = 'https://thunderbayai.com';
@@ -17,6 +18,7 @@ export default function Funding() {
     title: `AI & business grants, Northwestern Ontario | Thunder Bay AI`,
     description: `A verified, source-linked list of ${count} AI, technology, and business funding programs open to Northwestern Ontario. Confirm eligibility with each program.`,
     path: '/funding',
+    image: getOgImageUrl('/funding') || undefined,
   });
 
   useJsonLd({

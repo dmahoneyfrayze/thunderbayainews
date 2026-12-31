@@ -4,6 +4,7 @@ import { motion } from 'framer-motion';
 import { Radar, FileText, Compass, ShieldCheck } from 'lucide-react';
 import { useDocumentMeta, canonicalUrl } from '../lib/useDocumentMeta';
 import { useJsonLd } from '../lib/useJsonLd';
+import { getOgImageUrl } from '../lib/og-images';
 
 const fadeUp = {
   initial: { opacity: 0, y: 24 },
@@ -18,6 +19,7 @@ export default function About() {
     description:
       'Thunder Bay AI tracks AI, funding, government and tech developments for Northwestern Ontario — autonomous monitoring, plain-language briefs, every claim sourced and human-reviewed before it publishes. See how it works and who operates it.',
     path: '/about',
+    image: getOgImageUrl('/about') || undefined,
   });
 
   useJsonLd({

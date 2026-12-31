@@ -37,6 +37,10 @@ export const ogImageMap = {
   '/blog/fednor-raii-who-qualifies-thunder-bay': { path: '/tbai-og/fednor-raii-who-qualifies-thunder-bay.webp', alt: 'FedNor RAII: who qualifies? | Thunder Bay AI' },
   '/blog/noic-costarter-accelerator-readiness': { path: '/tbai-og/noic-costarter-accelerator-readiness.webp', alt: 'Costarter: the accelerator. | Thunder Bay AI' },
   '/blog/fund-a-custom-ai-build-with-a-grant': { path: '/tbai-og/fund-a-custom-ai-build-with-a-grant.webp', alt: 'Fund AI with a grant, not cash. | Thunder Bay AI' },
+  '/blog/nrc-irap-rd-funding-advisory-northern-ontario': { path: '/tbai-og/nrc-irap-rd-funding-advisory-northern-ontario.webp', alt: 'NRC IRAP: Canada\'s R&D money. | Thunder Bay AI' },
+  '/about': { path: '/tbai-og/about.webp', alt: 'Autonomous. Human-reviewed. | Thunder Bay AI' },
+  '/funding': { path: '/tbai-og/funding.webp', alt: 'Every NWO grant in one place. | Thunder Bay AI' },
+  '/blog': { path: '/tbai-og/blog.webp', alt: 'The Northwest\'s AI & funding news. | Thunder Bay AI' },
 };
 
 // Normalize a route (trailing slash + query tolerant).
