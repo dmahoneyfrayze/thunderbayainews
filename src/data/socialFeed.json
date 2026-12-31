@@ -1,5 +1,11 @@
 [
   {
+    "iso": "2026-12-31",
+    "pillar": "AI for Business",
+    "hook": "OpenAI just gave big banks a new AI model built to read financial filings and screen companies, a preview of the kind of tool Northwestern Ontario's own lenders should have before a local business applying through them does",
+    "image": "/social/2026-12-31.webp"
+  },
+  {
     "iso": "2026-12-30",
     "pillar": "Local Spotlight",
     "hook": "Thunder Bay Regional Health Sciences Centre built an AI powered app that helps get a stroke patient to the right care fast across all of Northwestern Ontario's spread out hospital network",
@@ -352,11 +358,5 @@
     "pillar": "Tips",
     "hook": "5 things this week's AI news means for how a Northwestern Ontario business handles its own paperwork",
     "image": "/social/2026-10-10.webp"
-  },
-  {
-    "iso": "2026-10-09",
-    "pillar": "Funding",
-    "hook": "There's a federal program built specifically to help a Northern Ontario business adopt AI, and it covers up to 75% of what isn't hardware",
-    "image": "/social/2026-10-09.webp"
   }
 ]
