@@ -565,6 +565,49 @@ ontario-ai-rules split-row in 2-3 more briefs; if the split row persists and a r
 ever becomes available, use it to confirm whether it's a device/query aggregation artifact (most
 likely) before touching the canonical fix again.
 
+### DONE 2026-12-31 — per-post custom OG cards for /about, /funding, /blog, and the IRAP post (commit `98bf5f2`)
+The 2026-12-26 brief's GSC striking-distance was empty again. `/about/` (49im, 0% CTR, p7.7) is
+unchanged from the pattern already flagged exhausted on 2026-12-17/12-24 (three prior fixes, no
+movement) — not worth a fourth pass without new evidence. `/blog/nrc-irap-rd-funding-advisory-...`
+(80im, 1.2% CTR, p33.3) had its internal-linking fix only 9 days prior (2026-12-17) — too early
+to judge. The recurring `ontario-ai-rules-municipalities-ipc-ohrc-nwo` split-row reappeared again
+but per the 2026-12-17/12-24 caution this still isn't being re-touched without a raw GSC export.
+No fresh, diagnosable data-driven signal this cycle, so fell back to the backlog per protocol.
+Picked the top remaining open SITE-level item flagged in the last three FOLLOW-UPs: per-post
+custom OG cards. An audit found only 31 of 126 blog posts had a custom card (the rest, plus
+`/about`, `/funding`, and the `/blog` index itself, fell back to the generic site default
+`/og.png`). Rather than a 95-post batch in one run, scoped this pass to the four highest-value
+still-uncovered routes: the three top-level pages (`/about`, `/funding`, `/blog`) and
+`/blog/nrc-irap-rd-funding-advisory-northern-ontario` — the site's second-highest-impression page
+(80-102im/28d across recent briefs) and the highest-traffic post still on the default card.
+Added four entries to `scripts/og/cards.mjs` (the single source of truth), each headline/sub
+recomposed only from language already live on that page (About's disclosure copy, Funding's
+program-count framing, Blog's own meta description, the IRAP post's own `dek`) — no new claims,
+no invented program count (deliberately left the funding-programs count out of the card text so
+it can't go stale as `GRANTS_DATA` grows). Rendered with the existing Puppeteer template
+(`scripts/og/generate.mjs`, pointed at the already-cached Chrome from `npm install`'s postinstall
+rather than re-downloading), converted PNG→WebP at 1200x630 with ImageMagick `convert` (same
+dimensions/quality range as the existing 31 cards, 44-45KB each), and regenerated
+`src/lib/og-images.js` via `scripts/og/wire.mjs`. Also wired `image: getOgImageUrl(...)` into
+`About.jsx`/`Funding.jsx`/`Blog.jsx`'s `useDocumentMeta` calls — these three had never actually
+called `getOgImageUrl` at all (only `BlogPost.jsx` and `Home.jsx` did), so even a mapped card
+would have been silently ignored without this wiring. No content, copy, or layout changed.
+Verified in the prerendered output (`dist/about/index.html`, `dist/funding/index.html`,
+`dist/blog/index.html`, `dist/blog/nrc-irap-.../index.html` all show their own
+`og:image`/`og:image:alt`, not the default `/og.png`; the four new `.webp` files are present
+under `dist/tbai-og/`), `npm run lint` clean (pre-existing `no-useless-escape` warnings only),
+`npm run build` succeeded (prerendered all routes).
+**FOLLOW-UP:** 95 blog posts still fall back to the default OG card — if this lever is picked
+again, prioritize by GSC impressions/social-share relevance rather than batching all 95 at once.
+Remaining open SITE-level items: a Lighthouse/perf pass, and the contrast half of the
+accessibility sweep. Re-check `/about/`'s CTR for a genuinely new data point (now 4 fixes deep —
+title/meta, internal-linking, canonical, and this OG-image pass — though OG images affect social
+share/AI-citation previews, not Google SERP snippets, so this specific fix is unlikely to move
+organic CTR; don't count it toward the "exhausted" tally for that specific lever). Re-check the
+2026-12-17 IRAP internal-linking fix once a few more briefs accumulate (9 days is still too
+early). The recurring `ontario-ai-rules-municipalities-ipc-ohrc-nwo` split-row watch continues
+per the 2026-12-17/12-24 guidance.
+
 ## Autonomous improvement protocol (the monthly agent MUST follow)
 1. Read this ROADMAP, the STRATEGY thesis, and the current site. Pick the **single highest-value
    item from the top of the backlog** that is shippable this run (or a clear sub-step of it).
