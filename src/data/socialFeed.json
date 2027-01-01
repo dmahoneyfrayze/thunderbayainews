@@ -1,5 +1,11 @@
 [
   {
+    "iso": "2027-01-01",
+    "pillar": "Funding",
+    "hook": "A Northwestern Ontario business can get up to $500,000 in repayable funding from FedNor to adopt new technology, including AI, and grow",
+    "image": "/social/2027-01-01.webp"
+  },
+  {
     "iso": "2026-12-31",
     "pillar": "AI for Business",
     "hook": "OpenAI just gave big banks a new AI model built to read financial filings and screen companies, a preview of the kind of tool Northwestern Ontario's own lenders should have before a local business applying through them does",
@@ -352,11 +358,5 @@
     "pillar": "Mindset",
     "hook": "The gap between what Silicon Valley can run and what a Northwestern Ontario business can afford just got a lot smaller",
     "image": "/social/2026-10-11.webp"
-  },
-  {
-    "iso": "2026-10-10",
-    "pillar": "Tips",
-    "hook": "5 things this week's AI news means for how a Northwestern Ontario business handles its own paperwork",
-    "image": "/social/2026-10-10.webp"
   }
 ]
